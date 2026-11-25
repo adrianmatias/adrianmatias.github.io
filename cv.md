@@ -1,133 +1,114 @@
 # ADRIAN MATIAS
 
-aadrian.mat@gmail.com | +34 654 435 598 | [linkedin.com/in/adrianmatiasdiez](https://linkedin.com/in/adrianmatiasdiez) | [github.com/adrianmatias](https://github.com/adrianmatias) | [x.com/adrian2mat](https://x.com/adrian2mat) | [taoaieng.io](https://taoaieng.io/)
-*León, Spain*
+aadrian.mat@gmail.com | +34 654 435 598 | [taoaieng.io](https://taoaieng.io/) | [principles](https://taoaieng.io/principles/) | [pub](https://taoaieng.io/pub/) | [github](https://github.com/adrianmatias) | [linkedin](https://linkedin.com/in/adrianmatiasdiez)
+*León, Spain · Remote*
 
 ---
 
 ## PROFILE
 
-Data scientist and ML engineer with 11 years of experience taking machine learning from problem framing to production. In adtech: install-prediction models behind mobile user-acquisition bidding (Appodeal), ad ranking and Bayesian bandits on the DSP side (Chartboost), persona modelling and attribution for programmatic ads (Digilant). Also fraud detection, NLP (RavenPack), recommender systems and large-scale experimentation on Spark and Databricks. Most recent GenAI work: VET, an LLM-backed platform that evaluates enterprise software vendors, turning unstructured documents and expert-scored workshops into one assessment with cited provenance. Owned the typed output contract and the correctness gates, and built the workshop-scoring lane end to end.
+Machine learning and AI engineer with 11 years of experience taking systems from problem framing to production operation. Work spans classical ML, deep learning, NLP, and LLM/agentic systems across fintech, financial news, telecom risk, enterprise software evaluation, and mobile advertising. Practice centers on defining decision criteria before modelling, choosing the simplest reliable mechanism (deterministic logic, classical ML, deep learning, or generative models), enforcing domain schemas and modular boundaries, evaluating under sparse or absent ground truth, and maintaining offline/online parity and correctness gates.
 
 ---
 
 ## EXPERIENCE
 
 ### Senior AI Engineer
-**Big Four firm (via Cavendish)**  [cavendish-professionals](https://www.linkedin.com/company/cavendish-professionals/) | León, Spain – Remote | *May 2026 – Present*
+**Big Four firm (via Cavendish)** · [cavendish-professionals](https://www.linkedin.com/company/cavendish-professionals/) | León, Spain – Remote | May 2026 – Sep 2026
 
-Engagement with a Big Four professional-services firm, May – Sep 2026. One of three senior AI engineers on VET, a vendor-evaluation platform for enterprise software, with a PM and an associate product owner. Two lanes, both ending in a rich assessment: expert workshop scores over hierarchical dimensions, reconciled across evaluators, and the ingestion of unstructured documents.
+One of three senior AI engineers on VET, an enterprise software vendor-evaluation platform combining unstructured document ingestion and domain-expert scoring workshops.
 
-**Key Achievements**
+**Key Contributions**
 
-- Built the workshop-scoring lane end to end: parser for the domain experts' scoring templates, vendor matching, band placement, tier-weighted averaging and roll-up, reconciling workshops from different evaluators into one assessment.
-- Made provenance a property of the output: statements and metrics in the assessment quote and point back to the raw sources, so a score can be audited instead of trusted.
-- Introduced and owned schema-driven, domain-driven and spec-driven development: business requirements kept as a contract artifact that agentic development builds against.
-- Owned the typed output contract and the correctness gate set (type baselines per file and rule, a complexity ratchet, mutation tests, required status checks) and the validation workflows behind them.
-- Owned full epics end to end, contributed to every component of the architecture, and ran agentic coding on the production codebase as a measured practice: cost and turns per model tier, and, by my own count over ten weeks, 116 of my 147 pull requests merged (median 3.0 h) while I reviewed 52 % of the team's others.
+- Built the workshop-scoring and human-in-the-loop reconciliation lane: domain-expert template parser, vendor matching, band placement, tier-weighted averaging, and hierarchical roll-up reconciling evaluator scores against model outputs.
+- Made provenance a property of the output: generated assessment statements and metrics cite and point back to raw source documents for direct audit.
+- Introduced domain-driven, schema-driven, and spec-driven development: business requirements kept as a contract artifact, Pydantic wire schemas defining the domain boundary, and automated CI correctness gates (per-file type baselines, complexity ratchet, mutation tests, required status checks).
+- Operated agentic coding on the production codebase with cost and turns tracked per model tier; by my own count over ten weeks, 116 of 147 pull requests merged (median 3.0 h) while reviewing 52% of the team's others.
 
 ### Data Scientist → DS Technical Lead
-**Appodeal**: [appodeal.com](https://appodeal.com) | León, Spain – Remote | *Dec 2024 – Jan 2026*
+**Appodeal** · [appodeal.com](https://appodeal.com) | León, Spain – Remote | Dec 2024 – Jan 2026
 
-Developed install prediction models for mobile user acquisition: cold start, transformers, user embeddings, transfer learning, MLOps, production pipelines, parity, experimentation and monitoring. Promoted to DS technical lead in December 2025.
+Install-prediction systems for mobile user acquisition: unified transformer modelling, cold start, user embeddings, Bayesian evaluation, train/serve parity, and production pipelines. Promoted to DS Technical Lead in December 2025.
 
-**Key Achievements**
-- Unified separate per-advertiser and per-platform pipelines and models into one custom transformer architecture. The new CPI model absorbed the click model and the advertiser-specific models. Rolled out to all Android CPI, then iOS.
-- Implemented a Bayesian evaluation framework for models trained on scarce rewards, to compare them on business metrics with estimated risk instead of a point estimate. Proposed and owned the progressive promotion funnel with milestones, challenger to champion, that grew a model's traffic share to A/B.
-- Designed and deployed cold start for advertiser onboarding in two ways: transfer learning through an affinity tower trained on a wider set of interactions, and cold-advertiser masking validated on held-out cold entities. New advertisers bid from day one, with eCPI better than curated whitelists on inventory and demand segments. Custom PyTorch.
-- Resolved parity mismatches and calibration gaps: traced discrepancies in internal transformations until the models received identical inputs offline and online, then made parity a workflow with unit tests in Databricks.
-- Proposed and designed the user embedding system, built from users' interactions with apps; delivered with transfer learning: a separately trained tower whose embeddings enter the install model as extra attention tokens.
+**Key Contributions**
+
+- Unified fragmented per-advertiser and per-platform pipelines into a single custom PyTorch transformer architecture, rolled out across Android CPI and iOS.
+- Implemented a Bayesian evaluation framework for scarce rewards to compare candidates on expected business outcomes and risk spread rather than point estimates, paired with a staged challenger-to-champion promotion funnel.
+- Built advertiser cold-start onboarding via transfer learning (affinity tower trained on broader interactions) and cold-advertiser masking validated on held-out cold entities.
+- Resolved offline/online parity discrepancies and calibration gaps: traced internal transformation mismatches until training and serving received identical inputs, then codified parity as automated Databricks unit tests.
+- Designed a user-embedding tower trained on app interactions, entering the install model as attention tokens.
 
 <!-- pagebreak -->
 
 ### Senior Data Scientist
-**Quant AI Lab**: [quant.global](https://quant.global) | León, Spain – Remote | *Jul 2024 – Dec 2024*
+**Quant AI Lab** · [quant.global](https://quant.global) | León, Spain – Remote | Jul 2024 – Dec 2024
 
-Designed and delivered end-to-end ML solutions for international clients; reviewed technical scope, aligned with stakeholders, and supervised model productivization.
+Applied ML delivery, technical scoping, stakeholder alignment, and model productivization for international clients.
 
 **Key Contributions**
-- Led the turnaround of an underperforming client ML system for utility fraud detection and ranking: found the architectural faults, fixed them, and restored accuracy, efficiency and client satisfaction.
-- Found critical faults in the data-ingestion and feature-engineering pipelines.
-- Led development of a real-time credit card fraud classifier. The open version combines gradient boosting (CatBoost) with an unsupervised anomaly score (Isolation Forest): [github.com/adrianmatias/ml-sandbox/tree/master/tx_class](https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class)
+
+- Diagnosed and repaired an underperforming client utility-fraud detection and ranking system, fixing defects in data ingestion, feature engineering, and pipeline architecture.
+- Led development of a real-time credit card fraud classifier; the public implementation combines gradient boosting (CatBoost) with unsupervised anomaly scoring (Isolation Forest): [ml-sandbox/tx_class](https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class).
 
 ### Senior Data Scientist
-**Chartboost**: [chartboost.com](https://chartboost.com) | León, Spain – Remote | *Jun 2023 – Jun 2024*
+**Chartboost** · [chartboost.com](https://chartboost.com) | León, Spain – Remote | Jun 2023 – Jun 2024
 
-Developed ad ranking and reinforcement learning systems for in-app game advertising; improved DSP performance through large-scale experiments and behavioral analysis.
+Ad ranking and reinforcement learning for in-app mobile advertising.
 
-**Key Achievements**
-- Evolved and monitored a Bayesian-bandit RL system with policy-evaluation tools; designed online/offline evaluation frameworks for it.
-- Built a two-tower neural ranking model for ads.
-- Ran post-mortems on adversarial DSP dynamics and model feedback loops.
+**Key Contributions**
+
+- Extended and monitored a Bayesian-bandit ranking policy with offline/online evaluation tooling for delayed, sparse rewards.
+- Built a two-tower neural ranking model and conducted post-mortems on adversarial DSP dynamics and model feedback loops.
 
 ### Machine Learning Engineer
-**RavenPack** | León, Spain – Remote | *Mar 2022 – Jan 2023*
+**RavenPack** | León, Spain – Remote | Mar 2022 – Jan 2023
 
-Researched, implemented, and maintained text analytics, NLU, and semantic search products on massive financial news data; productionized prototypes with emphasis on MLOps and reproducibility.
+Text analytics, NLU, and semantic search over large-scale financial news; MLOps and reproducibility.
 
-**Key Achievements**
-- Few-shot search personalization: simplified architecture.
-- Active learning PoC for learn-to-rank: uncertainty sampling on a LightGBM ranker, measured as ranking gain per acquired label against a random baseline.
-- Long-text fingerprinting algorithm for duplicate content detection.
+**Key Contributions**
 
-#### Earlier Roles
+- Co-owned document similarity: implemented long-text fingerprinting for near-duplicate detection and constructed the golden evaluation set.
+- Built an active-learning proof of concept for learn-to-rank using uncertainty sampling on LightGBM, evaluated as ranking gain per acquired label against a random baseline.
+- Simplified a few-shot search personalization architecture.
+
+#### Earlier Roles & Freelance
 
 | | |
 |---|---|
-| **Numbrs** · *Machine Learning Engineer* *Aug 2020 – Oct 2021*<br>Extended Deep Learning / Active Learning for transaction processing; scaled classifier across countries with GDPR-compliant pipelines. | **IEBS School** · *Teacher* *Oct 2019 – Oct 2021*<br>Webinars and masterclasses on real-time Big Data, AI, and ML applications. |
-| **Stratio BD** · *Data Scientist* *Aug 2019 – Aug 2020*<br>Propensity/churn on Spark; BERT+graph email segmentation; multi-source weather DB (Elasticsearch/Flask). | **DOCOMO DIGITAL** · *Data Scientist* *Apr 2017 – Aug 2019*<br>Led unsupervised fraud detection (behaviour clustering, outlier scoring) and contributed to default-payment filtering; mentored juniors. |
-| **Digilant** · *Machine Learning Engineer* *Jun 2015 – Apr 2017*<br>Redesigned Consumer Persona ML model; Game Theory attribution prototype; co-directed Master's thesis. | **2007–2015** · *Tunnel Site Engineer & Maths & Sciences Tutor*<br>Civil/tunnel engineering; university teaching: Math, Physics, Chemistry. |
-#### Freelance
-
-**Freelance Data Scientist / ML Engineer** | *Mar 2022 – Jun 2025*
-
-On-demand projects in semantic search, time series forecasting, and portfolio optimization for financial analysis.
+| **Numbrs** · *Machine Learning Engineer* *Aug 2020 – Oct 2021*<br>Deep learning and active learning for financial transaction categorization; shadow validation and multi-country rollout. | **Stratio BD** · *Data Scientist* *Aug 2019 – Aug 2020*<br>Propensity and churn pipelines on Spark; joint work on BERT and graph enterprise email segmentation; Elasticsearch/Flask service. |
+| **DOCOMO Digital** · *Data Scientist* *Apr 2017 – Aug 2019*<br>Unsupervised fraud detection (behaviour clustering, outlier scoring) and contribution to default-payment scoring on Scala/Spark. | **Digilant** · *Machine Learning Engineer* *Jun 2015 – Apr 2017*<br>Lead author on Shapley-value multi-touch attribution; Consumer Persona modelling on Spark, Redshift, and AWS. |
+| **IEBS School** · *Teacher* *Oct 2019 – Oct 2021*<br>Masterclasses on Big Data, ML, and applied AI. | **Freelance** · *Data Scientist / ML Engineer* *Mar 2022 – Jun 2025*<br>Demand forecasting and applied ML projects. |
+| **Engineering & Teaching** *2007 – 2015*<br>Tunnel site engineering; university tutoring in Mathematics, Physics, and Chemistry. | |
 
 <!-- pagebreak -->
 
 ## SKILLS
 
-| **Core Technologies** | **Machine Learning & GenAI** |
+| **Core Technologies** | **ML, NLP & Agentic AI** |
 | --- | --- |
-| Python, FastAPI, Pydantic, PostgreSQL, PyTorch, Transformers, Azure OpenAI / Azure / AKS, AWS/S3, Databricks, PySpark, Pandas, SQL, Docker, MLflow, Git, GitHub Actions, AI-augmented tools (Ollama, llama.cpp, Hermes Agent) | LLMs, RAG, agentic systems, LangChain / LangGraph-style orchestration, document extraction & provenance, scoring engines, Deep Learning (attention, embeddings, transfer learning), Recommender Systems, NLP, RL / Bayesian Bandits, MLOps (parity, A/B, monitoring), Few-Shot / Active Learning, adtech ranking and install prediction for bidding (DSP, mobile UA) |
-| **Engineering Practices** | **Consulting & Soft Skills** |
-| Clean code, typed contracts as source of truth, CI drift gates, OOP & FP, TDD / local e2e harnesses, reproducible pipelines, Agile / XP, production ownership | Multi-client consulting, stakeholder communication, mentoring, correctness gatekeeping, simplification |
+| Python, SQL, PyTorch, LightGBM, FastAPI, Pydantic, PostgreSQL, PySpark, Databricks, Redshift, AWS/S3, Azure OpenAI / Azure / AKS, Docker, MLflow, Git, GitHub Actions, local inference (Ollama, llama.cpp) | Problem framing and baselines, LLMs, RAG, agentic workflows and orchestration, document extraction and provenance, structured outputs, evaluation without clean labels (golden sets, human-in-the-loop, hidden folds, calibration), deep learning (transformers, embeddings, transfer learning), NLP, ranking, fraud and anomaly detection, Bayesian bandits/RL, active learning, train/serve parity and monitoring |
+| **Architecture & Engineering** | **Delivery** |
+| Domain-Driven Design, typed wire schemas, AST-checked ontologies, Clean Architecture / OOP modular boundaries, deterministic CI correctness gates, mutation testing, reproducible pipelines, cross-family model review | Technical scoping, domain-expert alignment, stakeholder communication, code review, simplification, production handover |
 
 ---
 
-## SELECTED COURSES & CERTIFICATIONS
+## SELECTED PROJECTS & PUBLIC WRITING
+
+- **ini — Agentic engineering standard** ([github.com/adrianmatias/ini](https://github.com/adrianmatias/ini), [map](https://taoaieng.io/pub/infog/ini/)): Plain-file standard and Python CI harness enforcing domain schemas, OOP modular boundaries, an AST-rendered domain ontology, cross-family review, and 13 witness-proven deterministic gates.
+- **pub — Essays & technical maps** ([taoaieng.io/pub](https://taoaieng.io/pub/)): Self-contained technical writing and sourced maps, including *From Ambiguity to a Trusted AI System* (ML and agentic deployment playbook), *Closing Doors* (out-of-fold agent evaluation), and *Closed AI vs. Sovereign AI*.
+- **RAG Blog System** ([ml-sandbox/ragblog](https://github.com/adrianmatias/ml-sandbox/tree/master/ragblog)): Local-first RAG over a 15-year archive (52 posts, 904 chunks) on a single 16 GB GPU (Ollama, Qwen3, ChromaDB), evaluated with Ragas against a cloud frontier model.
+- **The Mirror** ([github.com/adrianmatias/the-mirror](https://github.com/adrianmatias/the-mirror)): Compiled Markdown knowledge repository (llm-wiki) maintaining persistent cross-session agent context.
+- **opo — AI-compiled exam preparation** ([opo.taoaieng.io](https://opo.taoaieng.io/)): Official legislation and past exams compiled into a cited corpus (28 topic pages, 660 official items) with a 40-item diagnostic and six witness-proven CI gates.
+- **tx_class & the-real-mle-challenge** ([tx_class](https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class), [the-real-mle-challenge](https://github.com/adrianmatias/the-real-mle-challenge)): Real-time credit card fraud API (CatBoost + Isolation Forest, FastAPI, Docker, RayServe) and dev-to-production ML refactor.
+- **not the tao** ([youtube.com/@notTheTaoWithAdrianMatias](https://youtube.com/@notTheTaoWithAdrianMatias)): Solo series on simplicity, ML systems, local AI, and ontology.
+
+---
+
+## EDUCATION & SELECTED COURSES
 
 | | |
 |---|---|
-| - Claude Code: A Highly Agentic Coding Assistant: Coursera (2026) | - Functional Programming in Scala Specialization: Coursera (9.2/10, 2017) |
-| - ML Engineering for Production (MLOps) Specialization: Coursera (2021) | - Bitcoin and Cryptocurrency Technologies: Coursera (9.5/10, 2017) |
-| - Deep Learning with PyTorch: Siamese Networks (2022) | - Algorithms & Data Structures with Java (I, II): Coursera (8.5/10, 2014) |
-| - Deep Learning Specialization: Coursera (2016) | - Analytics Edge: Data Science & Predictive Models: MITx (9.3/10, 2014) |
-| - Structuring Machine Learning Projects: Coursera (2018) | - Introduction to Programming & Data Science Using Python (I, II): MITx (8.7/10, 2014) |
-| - Apache Spark for Big Data & Scalable ML: Coursera (9.9/10, 2015) | |
-
----
-
-## SELECTED PROJECTS
-
-- **opo — AI-compiled exam preparation**: [opo.taoaieng.io](https://opo.taoaieng.io/)  
-  Live paid product for Spanish public-sector exams: official law and past papers compiled once into a cited corpus of 28 topic pages and 660 tagged official items, then a 40-item diagnostic allocates the student's hours by official weight × mastery deficit. Six proven CI gates block release; no claim ships without a citation.
-- **not the tao with adrian matias**: [youtube.com/@notTheTaoWithAdrianMatias](https://youtube.com/@notTheTaoWithAdrianMatias)  
-  Podcast exploring simplicity, consciousness, reality, machine learning, coding, sovereign AI.
-- **RAG Blog System**: [github.com/adrianmatias/ml-sandbox/tree/master/ragblog](https://github.com/adrianmatias/ml-sandbox/tree/master/ragblog)  
-  RAG over a personal blog archive with local open models: web crawling, vector embeddings and LLMs, evaluated with Ragas using separate generator and judge models.
-- **The Mirror**: https://github.com/adrianmatias/the-mirror  
-  Knowledge repository built on llm-wiki for a personal AI assistant: notes and synthesis that persist across sessions.
-- **Credit Card Transaction Fraud Classifier**: [github.com/adrianmatias/ml-sandbox/tree/master/tx_class](https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class)  
-  Real-time fraud detection API (classical + unsupervised signals). Deploy-ready: FastAPI, Docker, RayServe.
-
----
-
-## EDUCATION
-
-- **Master's in Geological Engineering**: University of Oviedo (2010–2012)
-- **Degree in Mining & Energy Engineering**: University of León (2012)
-- **Bachelor in Mining Engineering**: University of León (2003–2007)
+| **MSc Geological Engineering** · University of Oviedo (2010–2012)<br>**Degree in Mining & Energy Engineering** · University of León (2012)<br>**BSc Mining Engineering** · University of León (2003–2007) | Claude Code: Agentic Coding (2026) · MLOps Specialization (2021) · Deep Learning Specialization (2016) · Structuring ML Projects (2018) · PyTorch Siamese Networks (2022) · Apache Spark for Scalable ML (2015) · Functional Programming in Scala (2017) · MITx Analytics Edge &amp; Python CS (2014) |
 
 ---
 
