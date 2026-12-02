@@ -284,7 +284,7 @@
   <section id="about">
     <h2>About</h2>
     <p class="lead">
-      Machine learning and AI engineer with 11 years of experience taking systems from problem framing to production operation. Work spans classical ML, deep learning, NLP, and LLM/agentic systems across fintech, financial news, telecom risk, enterprise software evaluation, and mobile advertising.
+      Machine learning and AI engineer with 11 years of experience taking systems from problem framing to production operation. Work spans classical ML, deep learning, NLP, and LLM/agentic systems across fintech, financial news, telecom risk, enterprise software evaluation, press distribution, and mobile advertising.
     </p>
     <p>
       Practice centers on defining decision criteria before modelling, choosing the simplest reliable mechanism (deterministic logic, classical ML, deep learning, or generative models), enforcing domain schemas and modular boundaries, evaluating under sparse or absent ground truth, and maintaining offline/online parity and correctness gates.
@@ -317,10 +317,10 @@
         <p>One of three senior AI engineers on VET, an enterprise software vendor-evaluation platform combining unstructured document ingestion and domain-expert scoring workshops.</p>
         <div class="detail-label">Key contributions</div>
         <ul>
-          <li>Built the workshop-scoring and human-in-the-loop reconciliation lane: domain-expert template parser, vendor matching, band placement, tier-weighted averaging, and hierarchical roll-up reconciling evaluator scores against model outputs.</li>
+          <li>Built the workshop-scoring lane: domain-expert workbook parser, vendor matching, band placement, tier-weighted averaging, and a deterministic roll-up in which evaluator ratings replace model scores while the model summarizes where evaluators diverge.</li>
           <li>Made provenance a property of the output: generated assessment statements and metrics cite and point back to raw source documents for direct audit.</li>
           <li>Introduced domain-driven, schema-driven, and spec-driven development: business requirements kept as a contract artifact, Pydantic wire schemas defining the domain boundary, and automated CI correctness gates (per-file type baselines, complexity ratchet, mutation tests, required status checks).</li>
-          <li>Operated agentic coding on the production codebase with cost and turns tracked per model tier; by my own count over ten weeks, 116 of 147 pull requests merged (median 3.0 h) while reviewing 52% of the team's others.</li>
+          <li>Operated agentic coding on the shared codebase as a measured practice, with cost and turns tracked per model tier, pull requests kept small and reviewable, and reviews on about half of teammates' pull requests.</li>
         </ul>
       </div>
     </details>
@@ -335,11 +335,11 @@
         <p>Install-prediction systems for mobile user acquisition: unified transformer modelling, cold start, user embeddings, Bayesian evaluation, train/serve parity, and production pipelines. Promoted to DS Technical Lead in December 2025.</p>
         <div class="detail-label">Key contributions</div>
         <ul>
-          <li>Unified fragmented per-advertiser and per-platform pipelines into a single custom PyTorch transformer architecture, rolled out across Android CPI and iOS.</li>
+          <li>Unified fragmented per-advertiser and per-platform install models into a single custom PyTorch transformer architecture, rolled out across Android CPI and iOS, for about 30% better eCPI in 2025 Q2. The Spark feature pipeline also went from about 10 hours to 2.5.</li>
+          <li>Designed the model as composable projections: feature groups, the user embedding, and the frozen affinity-tower projection enter the transformer as tokens, so a new data source is added as new tokens.</li>
           <li>Implemented a Bayesian evaluation framework for scarce rewards to compare candidates on expected business outcomes and risk spread rather than point estimates, paired with a staged challenger-to-champion promotion funnel.</li>
-          <li>Built advertiser cold-start onboarding via transfer learning (affinity tower trained on broader interactions) and cold-advertiser masking validated on held-out cold entities.</li>
-          <li>Resolved offline/online parity discrepancies and calibration gaps: traced internal transformation mismatches until training and serving received identical inputs, then codified parity as automated Databricks unit tests.</li>
-          <li>Designed a user-embedding tower trained on app interactions, entering the install model as attention tokens.</li>
+          <li>Built advertiser cold-start onboarding two ways: cold-advertiser masking validated in a held-out-advertiser live ablation, and transfer learning through an affinity tower trained on broader install interactions. In a controlled single-advertiser live pilot the tower lowered eCPI by about a fifth and roughly doubled installs, with better calibration.</li>
+          <li>Diagnosed train/serve parity gaps between Databricks training and the Rust serving path: built an impression-replay validator and a discrepancy classifier that isolated the root causes (null handling before scaling, case-sensitive category lookups), then codified parity as automated Databricks unit tests.</li>
         </ul>
       </div>
     </details>
@@ -351,11 +351,11 @@
         <span class="role-meta">Quant AI Lab · León, Remote · Jul 2024 – Dec 2024</span>
       </summary>
       <div class="detail-body">
-        <p>Applied ML delivery, technical scoping, stakeholder alignment, and model productivization for international clients.</p>
+        <p>Applied ML delivery, technical scoping, stakeholder alignment, and model productivization for client projects.</p>
         <div class="detail-label">Key contributions</div>
         <ul>
           <li>Diagnosed and repaired an underperforming client utility-fraud detection and ranking system, fixing defects in data ingestion, feature engineering, and pipeline architecture.</li>
-          <li>Led development of a real-time credit card fraud classifier; the public implementation combines gradient boosting (CatBoost) with unsupervised anomaly scoring (Isolation Forest): <a href="https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class" rel="noopener">ml-sandbox/tx_class</a>.</li>
+          <li>Led development of a real-time credit card fraud classifier: variational autoencoder reconstruction error as the anomaly signal, combined with LightGBM on Dask. A public sample pipeline (CatBoost, Isolation Forest) is at <a href="https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class" rel="noopener">ml-sandbox/tx_class</a>.</li>
         </ul>
       </div>
     </details>
@@ -397,16 +397,17 @@
       <summary>
         <span class="role-title">Earlier roles &amp; freelance</span>
         <span class="hint">detail</span>
-        <span class="role-meta">2015 – 2025 · fintech, banking, telecom risk, attribution, teaching</span>
+        <span class="role-meta">2007 – 2025 · fintech, banking, telecom risk, attribution, forecasting, site engineering, teaching</span>
       </summary>
       <div class="detail-body">
         <div class="two">
-          <div class="mini"><strong>Numbrs</strong> · <em>Machine Learning Engineer</em><span>Aug 2020 – Oct 2021</span>Deep learning and active learning for financial transaction categorization; shadow validation and multi-country rollout.</div>
-          <div class="mini"><strong>Stratio BD</strong> · <em>Data Scientist</em><span>Aug 2019 – Aug 2020</span>Propensity and churn pipelines on Spark; joint work on BERT and graph enterprise email segmentation; Elasticsearch/Flask service.</div>
+          <div class="mini"><strong>Numbrs</strong> · <em>Machine Learning Engineer</em><span>Aug 2020 – Oct 2021</span>Reporting to the CTO, took ownership of the ML products built by a team of three data scientists: transaction categorization with deep learning and active learning, shadow validation, and multi-country rollout.</div>
+          <div class="mini"><strong>Stratio BD</strong> · <em>Data Scientist</em><span>Aug 2019 – Aug 2020</span>Consulting projects for banking and energy clients: propensity and churn pipelines on Spark; joint work on BERT and graph enterprise email segmentation; Elasticsearch/Flask service.</div>
           <div class="mini"><strong>DOCOMO Digital</strong> · <em>Data Scientist</em><span>Apr 2017 – Aug 2019</span>Unsupervised fraud detection (behaviour clustering, outlier scoring) and contribution to default-payment scoring on Scala/Spark.</div>
-          <div class="mini"><strong>Digilant</strong> · <em>Machine Learning Engineer</em><span>Jun 2015 – Apr 2017</span>Lead author on Shapley-value multi-touch attribution; Consumer Persona modelling on Spark, Redshift, and AWS.</div>
+          <div class="mini"><strong>Digilant</strong> · <em>Machine Learning Engineer</em><span>Jun 2015 – Apr 2017</span>Lead author on Shapley-value multi-touch attribution; Consumer Persona modelling on Scala/Spark, Redshift, and AWS.</div>
           <div class="mini"><strong>IEBS School</strong> · <em>Teacher</em><span>Oct 2019 – Oct 2021</span>Masterclasses on Big Data, ML, and applied AI.</div>
-          <div class="mini"><strong>Freelance</strong> · <em>Data Scientist / ML Engineer</em><span>Mar 2022 – Jun 2025</span>Demand forecasting and applied ML projects.</div>
+          <div class="mini"><strong>Freelance</strong> · <em>Data Scientist / ML Engineer</em><span>Mar 2022 – Jun 2025</span>Print-run forecasting for a magazine publisher: framed the problem with the operations team, then CatBoost quantile models with stockout risk, SHAP insights, and a Dockerized forecasting job.</div>
+          <div class="mini"><strong>Engineering &amp; Teaching</strong><span>2007 – 2015</span>Tunnel Site Engineer at Obras Subterráneas (2007-2009): NATM rail tunnels on EUR 40-80M projects; site planning and control, drill-and-blast design, crews of up to 20, daily work with contractors and third-party surveillance. Maths and science tutoring in London (2011-2015).</div>
         </div>
       </div>
     </details>
@@ -415,12 +416,21 @@
   <section id="projects">
     <h2>Selected Work &amp; Writing</h2>
     <div class="grid">
+      <a class="card" href="https://opo.taoaieng.io/" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">opo — Exam preparation product</span>
+          <span class="card-meta">opo.taoaieng.io</span>
+        </div>
+        <p>Live product for three Spanish civil-service exams, built and run alone. Official legislation and past exams are compiled into a cited corpus (no RAG); a diagnostic drives a personalised study plan; Stripe checkout triggers delivery from a self-hosted service with no operator. Each exam is a configuration on one factory; item-bank generation runs as human-gated LangGraph loops; internal tools moved from an MCP server to plain CLI; 14 deterministic CI gates, an end-to-end merge test, and a domain ontology rendered from the code.</p>
+        <div class="tags"><span class="tag">Product</span><span class="tag">Knowledge compilation</span><span class="tag">LangGraph</span><span class="tag">CI gates</span></div>
+      </a>
+
       <a class="card" href="https://github.com/adrianmatias/ini" rel="noopener" target="_blank">
         <div class="card-top">
           <span class="card-title">ini — Agentic engineering standard</span>
           <span class="card-meta">github.com/adrianmatias/ini</span>
         </div>
-        <p>Plain-file standard and Python CI harness enforcing domain schemas, OOP modular boundaries, an AST-rendered domain ontology, cross-family review, and 13 witness-proven deterministic gates (<code>--prove</code>).</p>
+        <p>Plain-file standard and Python CI harness distilled from opo: domain schemas, OOP modular boundaries, an AST-rendered domain ontology, cross-family review, and 13 witness-proven deterministic gates (<code>--prove</code>).</p>
         <div class="tags"><span class="tag">DDD / Ontology</span><span class="tag">Typed contracts</span><span class="tag">CI gates</span><span class="tag">Python</span></div>
       </a>
 
@@ -449,15 +459,6 @@
         </div>
         <p>Compiled Markdown knowledge repository (llm-wiki) maintaining persistent cross-session agent context.</p>
         <div class="tags"><span class="tag">LLM wiki</span><span class="tag">Agents</span><span class="tag">Markdown</span></div>
-      </a>
-
-      <a class="card" href="https://opo.taoaieng.io/" rel="noopener" target="_blank">
-        <div class="card-top">
-          <span class="card-title">opo — AI-compiled exam preparation</span>
-          <span class="card-meta">opo.taoaieng.io</span>
-        </div>
-        <p>Official legislation and past exams compiled into a cited corpus (28 topic pages, 660 official items) with a 40-item diagnostic and six witness-proven CI gates.</p>
-        <div class="tags"><span class="tag">Knowledge compilation</span><span class="tag">Evaluation</span><span class="tag">CI gates</span><span class="tag">Python</span></div>
       </a>
 
       <a class="card" href="https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class" rel="noopener" target="_blank">
@@ -494,11 +495,11 @@
     <div class="skill-grid">
       <div class="skill-block">
         <h4>Core technologies</h4>
-        <p>Python, SQL, PyTorch, LightGBM, FastAPI, Pydantic, PostgreSQL, PySpark, Databricks, Redshift, AWS/S3, Azure OpenAI / Azure / AKS, Docker, MLflow, Git, GitHub Actions, local inference (Ollama, llama.cpp)</p>
+        <p>Python, SQL, Scala, PyTorch, LightGBM, CatBoost, Polars, Dask, ONNX, FastAPI, Pydantic, PostgreSQL, Elasticsearch, PySpark, Databricks, Redshift, AWS (S3, EMR, SQS, DynamoDB), Azure / AKS, Docker, MLflow, Git, GitHub Actions, local inference (Ollama, llama.cpp)</p>
       </div>
       <div class="skill-block">
         <h4>ML, NLP &amp; agentic AI</h4>
-        <p>Problem framing and baselines, LLMs, RAG, agentic workflows and orchestration, document extraction and provenance, structured outputs, evaluation without clean labels (golden sets, human-in-the-loop, hidden folds, calibration), deep learning (transformers, embeddings, transfer learning), NLP, ranking, fraud and anomaly detection, Bayesian bandits/RL, active learning, train/serve parity and monitoring</p>
+        <p>Problem framing and baselines, LLMs, RAG, agentic workflows and orchestration (LangChain, LangGraph, MCP), document extraction and provenance, structured outputs, evaluation without clean labels (golden sets, Ragas, human-in-the-loop, hidden folds, calibration), deep learning (transformers, embeddings, autoencoders, transfer learning), NLP, ranking, fraud and anomaly detection, Bayesian bandits/RL, active learning, train/serve parity and monitoring</p>
       </div>
       <div class="skill-block">
         <h4>Architecture &amp; engineering</h4>
