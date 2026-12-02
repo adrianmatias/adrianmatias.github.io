@@ -9,8 +9,10 @@ Live: https://adrianmatias.github.io/
 | File | Role |
 |------|------|
 | `index.html` | Dark, single-file CV + portfolio (no build step) |
-| `cv.pdf` | Printable CV (linked from the site and vice versa) |
+| `adrian_matias_cv.pdf` | Printable CV, linked from the site |
+| `cv.pdf` | Same file, kept for links already shared |
 | `cv.md` | Markdown source of the CV |
+| `md2html.py`, `build.sh` | Build the PDF from `cv.md` (python3 + chromium) |
 
 ## Design
 
@@ -22,13 +24,13 @@ Live: https://adrianmatias.github.io/
 ## Local preview
 
 ```bash
-cd /home/mat/PycharmProjects/adrianmatias.github.io
+cd ~/pro/adrianmatias.github.io
 python3 -m http.server 8765
 ```
 
 ## Update flow
 
-1. Edit `/home/mat/Documents/obsidian/mat/adrian_matias_cv.md`
-2. Regenerate PDF via `md2html.py` + chromium
-3. Copy `adrian_matias_cv.pdf` → `cv.pdf` and sync bullets into `index.html`
+1. Edit `cv.md`
+2. `./build.sh` (writes `adrian_matias_cv.pdf` and `cv.pdf`; check it is still 3 pages)
+3. Sync the bullets into `index.html`
 4. Commit and push `master` (GitHub Pages from root)
