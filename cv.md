@@ -51,7 +51,7 @@ Applied ML delivery, technical scoping, stakeholder alignment, and model product
 - Co-led with a teammate the rescue of an underperforming client utility-fraud detection and ranking system: fixed data-ingestion, feature-engineering, and AWS EMR/Spark/Athena/S3 pipeline defects, trained a CatBoost ranker (0.89 out-of-time test AUC-ROC over a 4-month holdout, with confirmed field-inspection hit rate improving from 63% to 84% across roughly 350 inspections vs the prior ensemble), and built supervised residual error inspection isolating a live train/serve feature skew.
 - Built a real-time credit card fraud classifier combining a PyTorch deep autoencoder (HashingVectorizer count features and reconstruction error as anomaly signal) with LightGBM on Dask and FastAPI/Docker/Ray Serve for a client project (separate public sample pipeline with CatBoost and Isolation Forest at [ml-sandbox/tx_class](https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class)).
 
-### Data Scientist
+### Senior Data Scientist
 **Chartboost** · [chartboost.com](https://chartboost.com) | León, Spain · Remote | Jun 2023 - Jun 2024
 
 Ad ranking, evaluation, and recommender systems on the DSP Ad & Creative Ranking team.
