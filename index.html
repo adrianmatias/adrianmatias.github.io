@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Adrian Matias - Machine Learning &amp; AI Engineer. Problem framing, production ML, domain-driven AI systems, and evaluation. León, Spain, remote.">
+<meta name="description" content="Adrian Matias - Machine Learning &amp; AI Engineer. Production ML, the Sovereign Triad (ini, phi, wit), and reproducible evaluation. León, Spain, remote.">
 <meta name="theme-color" content="#0a0a0a">
 <title>Adrian Matias - Machine Learning &amp; AI Engineer</title>
 <link rel="canonical" href="https://taoaieng.io/">
@@ -284,10 +284,10 @@
   <section id="about">
     <h2>About</h2>
     <p class="lead">
-      Machine Learning and AI Engineer with 11 years of experience taking statistical ML, deep learning, NLP, and LLM systems from problem framing to working software. Works across ranking, forecasting, risk and fraud, semantic search, and structured LLM extraction.
+      Machine Learning and AI Engineer with 11 years of experience deciding what correct means before building: turning ambiguous business problems into lean software that teams can measure, verify, and run in production. Builds the open-source <a href="https://taoaieng.io/pub/infog/triad/">Sovereign Triad (ini, phi, wit)</a> for AI engineering: structured LLM extraction, Pydantic contracts, deterministic CI gates, custom agent harnesses, and reproducible evaluation.
     </p>
     <p>
-      Focuses on defining decision criteria before modeling, keeping architectures minimal and auditable, evaluating under sparse labels, and maintaining train/serve parity and automated correctness gates.
+      A decade of production ML includes install modeling as DS Technical Lead at Appodeal (about 30% better eCPI in 2025 Q2), a client fraud rescue and real-time card-fraud pipeline at Quant AI Lab, and ad ranking at Chartboost. Works directly with clients and executives across consulting, CTO reporting, and freelance delivery; operates a solo AI product (opo) and communicates technical work through teaching, essays, and a solo podcast.
     </p>
     <div class="epigraph">
       Working principle: remove what is not essential.
@@ -335,7 +335,7 @@
         <p>Install-prediction systems for mobile user acquisition: owned the click-install model line from April 2025 and promoted to DS Technical Lead in December 2025.</p>
         <div class="detail-label">Key contributions</div>
         <ul>
-          <li>Unified fragmented per-advertiser and per-platform install models into one custom PyTorch attention/transformer architecture over 90-day event history across Android CPI and iOS, delivering about 30% better eCPI in 2025 Q2 (verified via training-window ablation); also cut the Databricks Spark feature pipeline from about 10 hours to 2.5 hours.</li>
+          <li>Unified fragmented per-advertiser and per-platform install models into one custom PyTorch attention/transformer architecture over 90-day event history across Android CPI and iOS, delivering about 30% better eCPI in 2025 Q2 (verified via training-window ablation); also cut the Databricks Spark feature pipeline from about 10 hours to two and a half hours.</li>
           <li>Designed the model around composable projections (feature groups, user embeddings, and frozen affinity-tower tokens entering the transformer) so new data sources integrate as new tokens.</li>
           <li>Built a Bayesian Gamma/Beta evaluation framework and staged Challenger/Champion promotion protocol to compare candidates on expected business outcomes and risk spread under sparse rewards.</li>
           <li>Built advertiser cold-start onboarding via cold-advertiser masking ablations and a frozen affinity-tower transfer pilot that lowered eCPI by about a fifth and roughly doubled installs with tighter calibration (controlled single-advertiser pilot).</li>
@@ -355,7 +355,7 @@
         <p>Applied ML delivery, technical scoping, stakeholder alignment, and model productivization for client projects.</p>
         <div class="detail-label">Key contributions</div>
         <ul>
-          <li>Co-led with a teammate the rescue of an underperforming client utility-fraud detection and ranking system: fixed data-ingestion, feature-engineering, and AWS EMR/Spark/Athena/S3 pipeline defects, trained a CatBoost ranker (0.89 out-of-time test AUC-ROC over a 4-month holdout, with confirmed field-inspection hit rate improving from 63% to 84% across roughly 350 inspections vs the prior ensemble), and built supervised residual error inspection isolating a live train/serve feature skew.</li>
+          <li>Co-led with a teammate the rescue of an underperforming client utility-fraud detection and ranking system: fixed data-ingestion, feature-engineering, and AWS EMR/Spark/Athena/S3 pipeline defects, trained a CatBoost ranker (89% out-of-time test AUC-ROC over a 4-month holdout, with confirmed field-inspection hit rate improving from 63% to 84% across roughly 350 inspections vs the prior ensemble), and built supervised residual error inspection isolating a live train/serve feature skew.</li>
           <li>Built a real-time credit card fraud classifier combining a PyTorch deep autoencoder (HashingVectorizer count features and reconstruction error as anomaly signal) with LightGBM on Dask and FastAPI/Docker/Ray Serve for a client project (separate public sample pipeline with CatBoost and Isolation Forest at <a href="https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class" rel="noopener">ml-sandbox/tx_class</a>).</li>
         </ul>
       </div>
@@ -407,9 +407,8 @@
           <div class="mini"><strong>Stratio BD</strong> · <em>Data Scientist</em><span>Aug 2019 - Aug 2020</span>Consulting projects for banking and energy clients: propensity and churn pipelines on Spark; joint work on BERT and graph enterprise email segmentation; Elasticsearch/Flask service.</div>
           <div class="mini"><strong>DOCOMO Digital</strong> · <em>Data Scientist</em><span>Apr 2017 - Aug 2019</span>Unsupervised fraud detection (behaviour clustering, outlier scoring) and contribution to default-payment scoring on Scala/Spark.</div>
           <div class="mini"><strong>Digilant</strong> · <em>Machine Learning Engineer</em><span>Jun 2015 - Apr 2017</span>Lead author on Shapley-value multi-touch attribution; Consumer Persona modelling on Scala/Spark, Redshift, and AWS.</div>
-          <div class="mini"><strong>IEBS School</strong> · <em>Teacher</em><span>Oct 2019 - Oct 2021</span>Masterclasses on Big Data, ML, and applied AI.</div>
-          <div class="mini"><strong>Freelance</strong> · <em>Data Scientist / ML Engineer</em><span>Mar 2022 - Jun 2025</span>On-demand side projects: print-run demand forecasting for a magazine publisher (CatBoost quantile models, Beta stockout risk, SHAP, Docker), FAISS semantic search for a media platform, and Bayesian covariance / portfolio optimization research (PyMC Wishart-Bartlett) for a WealthTech firm.</div>
-          <div class="mini"><strong>Engineering &amp; Teaching</strong><span>2007 - 2015</span>Tunnel Site Engineer at Obras Subterráneas (2007-2009): NATM rail tunnels on EUR 40-80M projects; site planning and control, drill-and-blast design, crews of up to 20, daily work with contractors and third-party surveillance. Maths and science tutoring in London (2011-2015).</div>
+          <div class="mini"><strong>Engineering &amp; Teaching</strong><span>2007 - 2021</span>Tunnel Site Engineer at Obras Subterráneas (2007-2009): NATM rail tunnels on EUR 40-80M projects; site planning and control, drill-and-blast design, crews of up to 20. Teaching at IEBS School (2019-2021, Big Data/ML/AI); maths and science tutoring in London (2011-2015).</div>
+          <div class="mini"><strong>Freelance</strong> · <em>Data Scientist</em><span>Mar 2022 - Jun 2025</span>On-demand side projects: print-run demand forecasting for a magazine publisher (CatBoost quantile models, Beta stockout risk, SHAP, Docker), FAISS semantic search for a media platform, and Bayesian covariance / portfolio optimization research (PyMC Wishart-Bartlett) for a WealthTech firm.</div>
         </div>
       </div>
     </details>
@@ -418,6 +417,24 @@
   <section id="projects">
     <h2>Selected Work &amp; Writing</h2>
     <div class="grid">
+      <a class="card" href="https://taoaieng.io/pub/infog/triad/" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">The Sovereign Triad: ini, phi, wit</span>
+          <span class="card-meta">taoaieng.io/pub/infog/triad</span>
+        </div>
+        <p>Three decoupled open-source Python repositories pointing outward at production ML and agentic engineering under a distill-dont-link architecture: structure (ini), runtime (phi), and judgement (wit).</p>
+        <div class="tags"><span class="tag">Sovereign AI</span><span class="tag">Architecture</span><span class="tag">Open source</span><span class="tag">Agents</span></div>
+      </a>
+
+      <a class="card" href="https://github.com/adrianmatias/phi" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">phi: Open-source agent harness and benchmark</span>
+          <span class="card-meta">github.com/adrianmatias/phi</span>
+        </div>
+        <p>Near-native Python agent harness (2,803-LOC execution kernel, pydantic + rich, zero frameworks): one recursive invoke primitive over an isolated REPL, live AST graph, symbolic error-tail guard, and nine HTTP/CLI backends. Tied #1 of 5 at 5/8 on public Terminal-Bench (n=8, 0 exceptions) at 16% lower cost, #3 of 8 (119/160, tied #1 at 8/8 hard gates) on frozen blind repo audits (R8-J, n=8), with preprint v0.2 and 587 public runs.</p>
+        <div class="tags"><span class="tag">Agent harness</span><span class="tag">LLM-as-a-judge</span><span class="tag">Terminal-Bench</span><span class="tag">Python</span></div>
+      </a>
+
       <a class="card" href="https://opo.taoaieng.io/" rel="noopener" target="_blank">
         <div class="card-top">
           <span class="card-title">opo: Exam preparation product</span>
@@ -441,7 +458,7 @@
           <span class="card-title">pub: Essays &amp; technical maps</span>
           <span class="card-meta">taoaieng.io/pub</span>
         </div>
-        <p>Self-contained technical writing and sourced maps: <em>From Ambiguity to a Trusted AI System</em> (ML and agentic deployment playbook), <em>Closing Doors</em> (out-of-fold agent evaluation), <em>The Next Last Bottleneck</em>, <em>ini</em>, and <em>Closed AI vs. Sovereign AI</em>.</p>
+        <p>Self-contained technical writing and sourced maps: <em>The Sovereign Triad</em>, <em>phi: One Recursive Primitive Over a Framework</em>, <em>From Ambiguity to a Trusted AI System</em> (ML and agentic deployment playbook), <em>Closing Doors</em> (out-of-fold agent evaluation), <em>The Next Last Bottleneck</em>, <em>ini</em>, and <em>Closed AI vs. Sovereign AI</em>.</p>
         <div class="tags"><span class="tag">ML systems</span><span class="tag">Evaluation</span><span class="tag">Sovereign AI</span><span class="tag">Architecture</span></div>
       </a>
 
@@ -454,13 +471,13 @@
         <div class="tags"><span class="tag">RAG</span><span class="tag">Evaluation</span><span class="tag">Local AI</span><span class="tag">Python</span></div>
       </a>
 
-      <a class="card" href="https://github.com/adrianmatias/the-mirror" rel="noopener" target="_blank">
+      <a class="card" href="https://github.com/adrianmatias/wit" rel="noopener" target="_blank">
         <div class="card-top">
-          <span class="card-title">The Mirror</span>
-          <span class="card-meta">github.com/adrianmatias/the-mirror</span>
+          <span class="card-title">wit: Engineering-judgement graph</span>
+          <span class="card-meta">github.com/adrianmatias/wit</span>
         </div>
-        <p>Compiled Markdown knowledge repository (llm-wiki) maintaining persistent cross-session agent context.</p>
-        <div class="tags"><span class="tag">LLM wiki</span><span class="tag">Agents</span><span class="tag">Markdown</span></div>
+        <p>Zero-dependency Markdown and pure-stdlib BM25 claim graph: 122 nodes, 356 typed edges, 62 tensions, 12 question hubs, 15 graph gates and 13 code gates queried by agents before open-world decisions.</p>
+        <div class="tags"><span class="tag">Knowledge graph</span><span class="tag">BM25</span><span class="tag">Agents</span><span class="tag">Markdown</span></div>
       </a>
 
       <a class="card" href="https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class" rel="noopener" target="_blank">
@@ -501,7 +518,7 @@
       </div>
       <div class="skill-block">
         <h4>LLMs &amp; Agentic Systems</h4>
-        <p>Structured extraction (Pydantic), quote provenance verification, rubric-based LLM evaluation, LangGraph, MCP/CLI harnesses, golden sets, hidden-fold benchmarks, local inference (Ollama, llama.cpp, Qwen)</p>
+        <p>Agent harnesses (Python REPL, AST execution graph, composable hooks), structured extraction (Pydantic), quote provenance verification, LLM-as-a-judge benchmarks, rubric-based LLM evaluation, BM25 knowledge graphs, LangGraph, MCP/CLI harnesses, golden sets, hidden-fold benchmarks, local inference (Ollama, llama.cpp, Qwen)</p>
       </div>
       <div class="skill-block">
         <h4>Data &amp; Production Systems</h4>
