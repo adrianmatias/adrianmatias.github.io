@@ -34,3 +34,7 @@ python3 -m http.server 8765
 2. `./build.sh` (writes `adrian_matias_cv.pdf` and `cv.pdf`; check it is still 3 pages)
 3. Sync the bullets into `index.html`
 4. Commit and push `master` (GitHub Pages from root)
+
+## License
+
+MITNC-1.0 (see [LICENSE](LICENSE)).
