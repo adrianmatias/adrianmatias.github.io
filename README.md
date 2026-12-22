@@ -37,4 +37,4 @@ python3 -m http.server 8765
 
 ## License
 
-MITNC-1.0 (see [LICENSE](LICENSE)).
+MIT (see [LICENSE](LICENSE)).
