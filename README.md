@@ -16,4 +16,4 @@ Umbrella site and CV for **Adrian Matias** hosted at [taoaieng.io](https://taoai
 - CV: edit `cv.md` and run `./build.sh`, which rebuilds `adrian_matias_cv.pdf`, `cv.pdf`, and `cv/index.html` from one source. Check `Pages:` stays at 3 or fewer.
 - Booking link: set `BOOKING_URL` near the top of the `<script>` block in `index.html` to your Cal.com, Calendly, or Google Calendar appointment schedule URL; every `[data-book]` button then opens it in a new tab.
 
-Commit and push `master` (GitHub Pages serves from root).
+Commit and push `master` (GitHub Pages `build_type: workflow` deploys via `.github/workflows/pages.yml` on every push to `master`, or run `./push.sh`).
