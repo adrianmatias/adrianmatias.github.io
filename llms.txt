@@ -1,0 +1,77 @@
+# tao · ai · eng (Adrian Matias)
+
+> Independent ML and AI systems engineering practice and software studio run by Adrian Matias (León, Spain, remote EU / global). Unites hands-on consulting (immediately available, published fixed fees, explicit data/IP sovereignty terms), live software products (opo, Bell), open-source AI engineering tools (the Sovereign Triad: ini, phi, sah), technical writing and case notes (/pub/), solo video podcast (not the tao), working principles (/principles/), vendor/procurement brief (/vendor/), and curriculum vitae (/cv/).
+
+Contact: mat@taoaieng.io
+Canonical site: https://taoaieng.io/
+GitHub: https://github.com/adrianmatias
+LinkedIn: https://www.linkedin.com/in/adrianmatiasdiez/
+YouTube podcast: https://youtube.com/@notTheTaoWithAdrianMatias
+
+## Availability, Booking, and Consulting Offers (all fees ex-VAT)
+
+Availability: Immediately available (start once scope and NDA are signed); at most 2 to 3 concurrent engagements; replies within one business day.
+
+Booking a 25-minute call: Send a short email to mat@taoaieng.io with two or three preferred windows (CET) and a brief description of the system or decision. Adrian replies within one business day with a Google Calendar invite and Google Meet link (or a self-serve scheduling link once configured). No account creation or form backend required on the site.
+
+1. Technical Audit & Framing (1 to 2 weeks, fixed EUR 3,500 ex-VAT; 50% on booking, 50% on delivery): direct inspection of ML/AI code, data pipelines, serving paths, baselines, leakage, offline/online parity, and compute cost; written diagnosis with 2-3 architecture options. Client keeps the written report regardless of continuation, and the full EUR 3,500 fee credits toward a Hands-On Build or Rescue signed within 30 days.
+2. Hands-On Build or Rescue (4 to 8 weeks, fixed scope at EUR 3,000/week basis ex-VAT, 4-week minimum from EUR 12,000, typical EUR 12,000 to EUR 24,000; 40% start, 40% midpoint, 20% handover): direct implementation in the client repository across ranking, bidding, forecasting, fraud pipelines, serving latency bottlenecks, or enterprise LLM workflows (typed Pydantic contracts, quote provenance, deterministic CI gates). Exact total fixed in writing before start.
+3. Fractional Principal (EUR 600 per committed day ex-VAT, billed monthly: EUR 2,400/month for 1 day/week or EUR 4,800/month for 2 days/week, 30 days' written notice): ongoing technical sparring, architecture review, vendor and model evaluation, and review of code shipped by internal teams or coding agents.
+
+Commercial terms: Fixed scope and named rates agreed in writing before start; full client IP assignment for new project code from day one (pre-existing MIT tools ini/phi/sah stay MIT); EU B2B invoicing from Spain (autonomo / Service Company, ex-VAT; NIF-IVA and legal address supplied on contract setup). Unavailable for hourly staff augmentation.
+
+## Data, IP Privacy, and Model Sovereignty
+
+Core premise: most engineering teams already send codebases to Claude and other AI tools daily; the risk is ungoverned model routing, training on client IP, and closed-vendor lock-in. Governance is set explicitly in the SOW:
+
+- NDA before repository or data access; new project code assigned in full in the client's own git repository from line one (pre-existing MIT tools stay MIT); client code never reused in public repos or other engagements; public case notes only with prior written permission.
+- Three explicit LLM routing modes chosen by the client:
+  - Mode A (Client enterprise seats): run agent tooling strictly inside the client's own enterprise Claude / OpenAI / Gemini / cloud endpoints under the client's DPA and zero-retention terms; nothing routes through Adrian's personal accounts.
+  - Mode B (Local-only, zero egress): open-weight local models (e.g. Ollama, vLLM, llama.cpp) on client hardware accessed via phi local HTTP backends, so no code or data leaves the client network.
+  - Mode C (Approved frontier APIs): direct calls via phi to client-approved zero-data-retention endpoints using minimum-necessary context (typed schemas, synthetic fixtures over raw PII or secrets).
+- Why the Sovereign Triad is the path: Palantir's enterprise AI strategy champions owning and directing your data, models, and ontology rather than surrendering business logic to a closed model lab. The Sovereign Triad applies that sovereignty principle open-source and lean for engineering teams: ini (deterministic CI gates and typed contracts), phi (minimal open-source MIT agent runtime, multi-provider and local-model ready, auditable HTTP paths, no hidden proxy), and sah (explicit claim and decision provenance). Full details at https://taoaieng.io/vendor/.
+
+## Case Notes and Proof Pages
+
+- [Train-Serve Parity and Bayesian Model Evaluation at Appodeal](https://taoaieng.io/pub/essays/train-serve-parity-case/): Python training vs Rust/ONNX serving skew traced to a custom log1p export mismatch (native PyTorch log1p fix and impression replay checks), Databricks Spark feature pipeline cut from ~10h to 2.5h, Bayesian Gamma-posterior eCPI evaluation, explicit residual parity boundaries.
+- [Skipping RAG: Contracts and Quote Provenance in Enterprise AI](https://taoaieng.io/pub/essays/llm-contracts-provenance-case/): Big Four vendor-evaluation platform via Cavendish where RAG was declined because vendor docs fit context; frozen Pydantic contracts with quote provenance, deterministic human workshop scoring, PR CI gates, explicit scope boundaries, and when RAG is appropriate instead.
+
+## Live Products
+
+- [opo](https://opo.taoaieng.io/): Compiled, cited Spanish civil-service exam preparation (AGE C2, AGE C1, ADIF; 19.90 EUR pay-once packs) with diagnostic study planning and automated Stripe-to-delivery fulfilment. Uses compiled official BOE corpora instead of runtime RAG.
+- [Boxing Bell: Round Timer (Bell)](https://play.google.com/store/apps/details?id=com.dsp.bell): Privacy-first Android interval and breath timer live on Google Play with no internet permission (requests only vibration and Google Play Billing), permanent free core timers, and optional 0.99 EUR one-time Bell Pro unlock.
+
+## Open Source (The Sovereign Triad, MIT)
+
+- [ini](https://github.com/adrianmatias/ini): Plain-file AI engineering standard and deterministic Python CI gate harness (13 witness-proven gates). Architecture map: https://taoaieng.io/pub/infog/ini/
+- [phi](https://github.com/adrianmatias/phi): Minimal single-primitive recursive Python agent harness over an isolated REPL with live AST graph and multi-provider routing. Essay: https://taoaieng.io/pub/essays/phi/
+- [sah](https://github.com/adrianmatias/sah): Zero-dependency Markdown and BM25 claim-and-tension graph of engineering judgment. Essay: https://taoaieng.io/pub/essays/sah/
+- [The Sovereign Triad interactive map](https://taoaieng.io/pub/infog/triad/)
+
+## Verified Experience and Factual Boundaries
+
+- **Big Four enterprise AI platform via Cavendish (May 2026 - Sep 2026, Senior AI Engineer):** One of three senior AI engineers; contributed to declarative Pydantic output contracts and post-call quote provenance verification and added PR-enforced CI gates, built Mode 1 deterministic human workshop scoring, worked on Python backend against TypeScript frontend. Important factual note: RAG was intentionally declined on this engagement because full vendor documents fit inside the prompt budget (do not attribute production vector-DB RAG to this role).
+- **Appodeal (Dec 2024 - Jan 2026, Data Scientist -> DS Technical Lead):** Unified mobile install models into one PyTorch transformer (about 30% better eCPI in a 2025 Q2 training-window ablation); reduced Databricks Spark feature pipeline from about 10h to 2.5h; built Bayesian Gamma/Beta evaluation and Challenger/Champion promotion; diagnosed offline/online train-serve parity skew between Python training and Rust/ONNX serving.
+- **Quant AI Lab (Jul 2024 - Dec 2024, Senior Data Scientist):** Co-led with teammate Francisco Javier Marquez Gonzalez a client utility-fraud ranking rescue (fixed Spark/EMR/Athena/S3 ingestion and pipeline defects, CatBoost ranker 0.89 out-of-time AUC-ROC on 4-month holdout, confirmed field-inspection hit rate improved from 63% to 84% across roughly 350 inspections vs prior ensemble, isolated live train-serve feature skew) and built a real-time credit card fraud pipeline.
+- **Chartboost (Jun 2023 - Jun 2024, Senior Data Scientist):** Prototyped a two-tower creative ranking model and offline bandit simulator; helped shape ad-ranking and Bayesian bandit evaluation.
+- **RavenPack (Mar 2022 - Jan 2023, ML Engineer):** NLP, semantic search, document similarity golden-set evaluation (mAP@k, NDCG), active-learning PoC with GroupKFold leakage guards.
+- **Numbrs (Aug 2020 - Oct 2021, ML Engineer) & Stratio BD (Aug 2019 - Aug 2020, Data Scientist):** Financial transaction categorization reporting to CTO (Numbrs); banking and energy ML consulting pipelines on Spark (Stratio BD).
+- **DOCOMO Digital (Apr 2017 - Aug 2019, Data Scientist):** Blend of mobile carrier-billing payments (BadDebts default-payment scoring) and mobile app-subscription adtech (unsupervised fraud detection and contextual Bayesian bandits).
+- **Digilant (Jun 2015 - Apr 2017, ML Engineer):** Programmatic DSP: look-alike / Consumer Persona modelling and Shapley multi-touch attribution on Scala/Spark and Python.
+- **Freelance side projects (Mar 2022 - Jun 2025):** Print-run demand forecasting for HOLA magazine (Dockerized CatBoost quantile models + Beta stockout risk), FAISS semantic search for a media platform, and Bayesian covariance/portfolio optimization research for a WealthTech firm.
+- **Independent studio & open source · taoaieng.io (2026 - Present):** Live products (opo, Bell), open-source Sovereign Triad (ini, phi, sah), and independent ML/AI consulting.
+
+## Public Recommendations (LinkedIn)
+
+Verified on https://www.linkedin.com/in/adrianmatiasdiez/details/recommendations/:
+- Alexander Petrov (CEO, Appgrowth inc; direct manager at Appodeal 2024-2026, recommendation written Oct 2026): https://www.linkedin.com/in/alexander-petrov-815a0592/
+- Guillem Vidal Fité (Senior Data Scientist; Chartboost teammate, Apr 2024): https://www.linkedin.com/in/guillemvidalfite/
+
+## Writing, Podcast, Principles, Vendor Brief, and CV
+
+- [Public shelf: essays, case notes & zoomable maps](https://taoaieng.io/pub/) (also https://taoaieng.io/pub/llms.txt)
+- [Podcast: not the tao](https://youtube.com/@notTheTaoWithAdrianMatias) (video index: https://taoaieng.io/pub/archive/youtube/)
+- [Twelve Working Principles](https://taoaieng.io/principles/)
+- [Vendor & Data-Privacy Brief (printable)](https://taoaieng.io/vendor/)
+- [Curriculum Vitae (Web)](https://taoaieng.io/cv/)
+- [Curriculum Vitae (PDF)](https://taoaieng.io/adrian_matias_cv.pdf)

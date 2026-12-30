@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vendor &amp; Data-Privacy Brief · Adrian Matias (tao · ai · eng)</title>
+<meta name="description" content="Procurement, contracting, IP ownership, LLM data-routing modes, and sample audit deliverables for independent ML and AI systems consulting with Adrian Matias.">
+<link rel="canonical" href="https://taoaieng.io/vendor/">
+<meta property="og:title" content="Vendor &amp; Data-Privacy Brief · Adrian Matias">
+<meta property="og:description" content="Procurement terms, IP assignment, LLM data-routing modes, and sample audit deliverables for Adrian Matias's independent ML/AI practice.">
+<meta property="og:url" content="https://taoaieng.io/vendor/">
+<style>
+  :root {
+    --bg: #0b0b0c;
+    --surface: #121214;
+    --surface-2: #17171a;
+    --line: #242428;
+    --line-strong: #38383f;
+    --fg: #eeebe4;
+    --fg-2: #c2bdb3;
+    --fg-3: #a29c92;
+    --gold: #d4ad3a;
+    --gold-hover: #e5c35b;
+    --gold-soft: rgba(212, 173, 58, 0.09);
+    --btn-primary-fg: #0b0b0c;
+    --sea: #5cc4b9;
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    --max: 960px;
+    --measure: 62ch;
+    --radius: 4px;
+  }
+  [data-theme="light"] {
+    --bg: #f6f4ef;
+    --surface: #ffffff;
+    --surface-2: #ece8df;
+    --line: #d6d0c4;
+    --line-strong: #9f988a;
+    --fg: #181715;
+    --fg-2: #3d3a34;
+    --fg-3: #5b564e;
+    --gold: #6c4f08;
+    --gold-hover: #523b05;
+    --gold-soft: rgba(108, 79, 8, 0.07);
+    --btn-primary-fg: #ffffff;
+    --sea: #19645e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body {
+    background: var(--bg); color: var(--fg-2); font-family: var(--font);
+    font-size: 16px; line-height: 1.64; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  }
+  a { color: var(--gold); text-decoration: none; transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease; }
+  a:hover { color: var(--gold-hover); }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+    outline: 2px solid var(--gold); outline-offset: 2px;
+  }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  .nav {
+    position: sticky; top: 0; z-index: 40;
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    max-width: var(--max); margin: 0 auto; padding: 13px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .brand { font-family: var(--mono); font-size: 0.86rem; letter-spacing: 0.08em; color: var(--fg); font-weight: 600; white-space: nowrap; }
+  .brand span { color: var(--gold); }
+  .nav-right { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
+  .nav-links {
+    display: flex; align-items: center; gap: 13px; flex-wrap: wrap;
+    font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  .nav-links a { color: var(--fg-3); }
+  .nav-links a:hover { color: var(--fg); }
+  .nav-sep { color: var(--line-strong); user-select: none; }
+  .theme-btn {
+    background: var(--surface); border: 1px solid var(--line-strong); color: var(--fg-2);
+    font-family: var(--mono); font-size: 0.72rem; padding: 4px 10px; border-radius: var(--radius); cursor: pointer; letter-spacing: 0.04em;
+  }
+  .theme-btn:hover { border-color: var(--gold); color: var(--fg); }
+  .hero { padding: 68px 0 48px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font-family: var(--mono); font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+  .avail-pill {
+    display: inline-flex; align-items: center; gap: 8px; margin-bottom: 16px;
+    padding: 4px 11px; border-radius: 999px; border: 1px solid var(--sea);
+    font-family: var(--mono); font-size: 0.74rem; color: var(--sea); background: var(--surface);
+  }
+  .avail-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sea); display: inline-block; }
+  .hero h1 { color: var(--fg); font-size: clamp(2rem, 4.5vw, 3.05rem); font-weight: 650; letter-spacing: -0.03em; line-height: 1.12; max-width: 21ch; margin-bottom: 18px; }
+  .hero-lead { font-size: 1.06rem; line-height: 1.68; color: var(--fg-2); max-width: var(--measure); margin-bottom: 14px; }
+  .feint { font-size: 0.94rem; color: var(--fg-3); max-width: var(--measure); margin-bottom: 28px; }
+  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; margin-bottom: 32px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px;
+    font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.04em; border-radius: var(--radius);
+    border: 1px solid transparent; font-weight: 600; cursor: pointer;
+  }
+  .btn-primary { background: var(--gold); border-color: var(--gold); color: var(--btn-primary-fg); }
+  .btn-primary:hover { background: var(--gold-hover); border-color: var(--gold-hover); color: var(--btn-primary-fg); }
+  .btn-ghost { background: var(--surface); color: var(--fg); border-color: var(--line-strong); font-weight: 550; }
+  .btn-ghost:hover { background: var(--surface-2); border-color: var(--gold); color: var(--fg); }
+  .umbrella { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding-top: 22px; border-top: 1px solid var(--line); }
+  .umb-item {
+    display: flex; flex-direction: column; gap: 4px; padding: 12px 14px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); color: inherit;
+  }
+  .umb-item:hover { border-color: var(--gold); color: inherit; }
+  .umb-k { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); }
+  .umb-v { font-size: 0.86rem; color: var(--fg-2); line-height: 1.44; }
+  section { padding: 54px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: none; }
+  .sec-label { display: inline-block; font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 9px; }
+  .sec-title { color: var(--fg); font-size: clamp(1.38rem, 2.5vw, 1.82rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 11px; max-width: 38ch; }
+  .sec-intro { max-width: var(--measure); margin-bottom: 26px; color: var(--fg-2); font-size: 0.97rem; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px; display: flex; flex-direction: column; gap: 12px;
+  }
+  .card.featured { border-color: var(--gold); background: linear-gradient(180deg, var(--gold-soft), var(--surface) 44%); }
+  .card-head { display: flex; flex-direction: column; gap: 5px; padding-bottom: 11px; border-bottom: 1px solid var(--line); }
+  .tag { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+  .tag.sea { color: var(--sea); }
+  .card h3 { color: var(--fg); font-size: 1.08rem; font-weight: 610; letter-spacing: -0.01em; line-height: 1.3; }
+  .cadence { font-family: var(--mono); font-size: 0.75rem; color: var(--fg-3); }
+  .fee { font-family: var(--mono); font-size: 1.04rem; font-weight: 700; color: var(--fg); padding: 6px 0 2px; }
+  .fee-sub { font-family: var(--mono); font-size: 0.75rem; color: var(--fg-3); line-height: 1.45; }
+  .card p { font-size: 0.92rem; color: var(--fg-2); }
+  .card-foot {
+    margin-top: auto; padding-top: 11px; border-top: 1px solid var(--line);
+    font-family: var(--mono); font-size: 0.75rem; color: var(--fg-3);
+    display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center;
+  }
+  .card-foot a { font-weight: 600; }
+  .subhead { font-family: var(--mono); font-size: 0.73rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg-3); margin: 26px 0 12px; }
+  .note-bar {
+    margin-top: 18px; padding: 16px 20px; background: var(--surface-2); border: 1px solid var(--line);
+    border-radius: var(--radius); font-size: 0.91rem; color: var(--fg-2);
+  }
+  .note-bar strong { color: var(--fg); font-weight: 600; }
+  .quote-card {
+    background: var(--surface); border: 1px solid var(--line); border-left: 2px solid var(--gold);
+    border-radius: var(--radius); padding: 20px 22px; display: flex; flex-direction: column; gap: 12px;
+  }
+  .quote-card blockquote { font-size: 0.93rem; color: var(--fg); line-height: 1.65; }
+  .quote-meta { margin-top: auto; display: flex; flex-direction: column; gap: 3px; font-size: 0.83rem; color: var(--fg-3); }
+  .quote-meta strong { color: var(--fg-2); font-weight: 600; }
+  .quote-links { display: flex; flex-wrap: wrap; gap: 8px 12px; margin-top: 4px; font-family: var(--mono); font-size: 0.74rem; }
+  .track-strip { margin-bottom: 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .track-item {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 18px; display: flex; flex-direction: column; gap: 8px;
+  }
+  .track-item h3 { color: var(--fg); font-size: 0.96rem; font-weight: 600; }
+  .track-item p { font-size: 0.88rem; color: var(--fg-2); }
+  .case-link { font-family: var(--mono); font-size: 0.75rem; font-weight: 600; margin-top: auto; padding-top: 6px; }
+  .uppercut { padding: 44px 0; border-bottom: 1px solid var(--line); }
+  .uppercut-box { max-width: 58ch; padding-left: 20px; border-left: 2px solid var(--gold); }
+  .uppercut-box blockquote { color: var(--fg); font-size: clamp(1.18rem, 2.2vw, 1.46rem); font-weight: 500; line-height: 1.42; letter-spacing: -0.015em; margin-bottom: 10px; }
+  .uppercut-box cite { font-style: normal; font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.06em; color: var(--fg-3); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 22px; align-items: start; }
+  .contact-copy { display: flex; flex-direction: column; gap: 14px; }
+  .email-row {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 13px 15px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  }
+  .email-addr { font-family: var(--mono); font-size: 0.94rem; color: var(--fg); margin-right: auto; }
+  .copy-btn {
+    background: var(--surface-2); border: 1px solid var(--line-strong); color: var(--fg);
+    font-family: var(--mono); font-size: 0.74rem; padding: 5px 11px; border-radius: var(--radius); cursor: pointer;
+  }
+  .copy-btn:hover { border-color: var(--gold); color: var(--gold); }
+  .quiet-links { display: flex; flex-wrap: wrap; gap: 10px 16px; font-family: var(--mono); font-size: 0.78rem; }
+  .quiet-links a { color: var(--fg-3); border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+  .quiet-links a:hover { color: var(--gold); border-color: var(--gold); }
+  .brief-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px; display: flex; flex-direction: column; gap: 13px;
+  }
+  .brief-card h3 { font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+  .field { display: flex; flex-direction: column; gap: 5px; }
+  .field label { font-family: var(--mono); font-size: 0.74rem; color: var(--fg-3); }
+  .field select, .field textarea {
+    width: 100%; background: var(--bg); color: var(--fg); border: 1px solid var(--line-strong);
+    border-radius: var(--radius); padding: 9px 11px; font-family: var(--font); font-size: 0.91rem; line-height: 1.5;
+  }
+  .field textarea { min-height: 74px; resize: vertical; }
+  .brief-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .brief-note { font-size: 0.8rem; color: var(--fg-3); }
+  footer { border-top: 1px solid var(--line); padding: 26px 0 40px; font-family: var(--mono); font-size: 0.75rem; color: var(--fg-3); }
+  .foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 14px; }
+  .foot-links a { color: var(--fg-3); }
+  .foot-links a:hover { color: var(--fg); }
+  @media (max-width: 860px) {
+    .umbrella, .grid-3, .grid-2, .grid-4, .track-strip, .contact-grid { grid-template-columns: 1fr; }
+    .hero { padding: 46px 0 36px; }
+    section { padding: 42px 0; }
+  }
+  @media (max-width: 600px) {
+    .nav { position: static; }
+    .wrap, .nav-inner { padding-left: 18px; padding-right: 18px; }
+    .nav-inner { align-items: flex-start; flex-direction: column; gap: 10px; padding-top: 12px; padding-bottom: 12px; }
+    .nav-right { width: 100%; justify-content: space-between; gap: 10px; }
+    .nav-links { gap: 9px 11px; font-size: 0.72rem; }
+  }
+  @media print {
+    .nav, .theme-btn, .brief-card, .hero-actions { display: none; }
+    body { background: #ffffff; color: #111111; }
+    .card, .quote-card, .track-item, .note-bar { border-color: #cccccc; background: #ffffff; break-inside: avoid; }
+  }
+
+  .v-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; background: var(--surface); border: 1px solid var(--line); margin-bottom: 18px; }
+  .v-table th, .v-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .v-table th { color: var(--fg); font-weight: 600; background: var(--surface-2); }
+  .toc-list { counter-reset: item; list-style: none; display: flex; flex-direction: column; gap: 12px; }
+  .toc-list li { counter-increment: item; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px 14px 48px; position: relative; }
+  .toc-list li::before { content: counter(item); position: absolute; left: 16px; top: 14px; font-family: var(--mono); font-weight: 700; color: var(--gold); }
+  .toc-list strong { color: var(--fg); display: block; margin-bottom: 3px; }
+  @media print {
+    body { font-size: 11pt; line-height: 1.45; }
+    .hero { padding: 12px 0; }
+    section { padding: 14px 0; border-bottom: 1px solid #ccc; }
+    .v-table th, .v-table td { border-color: #bbb; }
+    a { color: #111; text-decoration: underline; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="https://taoaieng.io/">tao <span>·</span> ai <span>·</span> eng</a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="https://taoaieng.io/#consulting">Consulting</a>
+        <a href="https://taoaieng.io/cv/">CV</a>
+        <a href="https://taoaieng.io/#contact">Contact</a>
+      </div>
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle color theme">light</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+  <header class="hero" style="padding:44px 0 34px">
+    <div class="eyebrow">Procurement &amp; Security Brief · Print or Save as PDF from Browser</div>
+    <h1 style="max-width:24ch;font-size:clamp(1.8rem,4vw,2.6rem)">Vendor, data-privacy, and deliverables brief.</h1>
+    <p class="hero-lead" style="margin-bottom:0">
+      A reference for procurement, security, and engineering leads onboarding Adrian Matias for a fixed-scope ML or AI engagement.
+    </p>
+  </header>
+
+  <section style="padding:36px 0">
+    <span class="sec-label">1 / Contracting &amp; Commercial Terms</span>
+    <table class="v-table">
+      <tr><th style="width:30%">Consultant</th><td>Adrian Matias Diez (independent ML and AI systems engineer), León, Spain (CET, UTC+1/+2). Remote delivery for EU and international clients.</td></tr>
+      <tr><th>Legal &amp; tax form</th><td>Self-employed professional (autónomo) / Service Company invoicing from Spain under EU B2B VAT rules (intra-EU reverse charge where applicable; fees quoted ex-VAT). Registered NIF-IVA, legal address, and certificate of tax status supplied on contract setup or first invoice on request.</td></tr>
+      <tr><th>Contact &amp; response</th><td>Email <a href="mailto:mat@taoaieng.io">mat@taoaieng.io</a> · LinkedIn <a href="https://www.linkedin.com/in/adrianmatiasdiez/" rel="noopener">adrianmatiasdiez</a>. Replies within one business day; available immediately to start on signed scope.</td></tr>
+      <tr><th>Scheduling</th><td>25-minute technical scoping call via Google Meet with a Google Calendar invite, or self-serve scheduling link once configured.</td></tr>
+      <tr><th>Fee schedule (ex-VAT)</th><td><strong>Technical Audit &amp; Framing:</strong> €3,500 fixed (1 to 2 weeks; 50% on booking to reserve dates, 50% on delivery; full fee credited toward a Build or Rescue signed within 30 days).<br><strong>Hands-On Build or Rescue:</strong> fixed scope at €3,000/week basis, 4-week minimum (from €12,000; typical 4 to 8 weeks = €12,000 to €24,000; 40% start, 40% midpoint, 20% handover).<br><strong>Fractional Principal:</strong> €600 per committed day, billed monthly (1 day/week = €2,400/month; 2 days/week = €4,800/month), 30 days' written notice.</td></tr>
+      <tr><th>Contract paper</th><td>Works under a client Statement of Work and mutual NDA (client's standard template welcome) or a concise mutual NDA plus SOW provided on request. No exclusivity, no non-compete on the client's industry beyond direct conflict, no hourly staff augmentation.</td></tr>
+      <tr><th>Change control</th><td>Fixed-scope engagements state explicit in-scope deliverables and acceptance checks before start. Out-of-scope requests pause for a short written change note (scope, days, price) before work continues.</td></tr>
+    </table>
+  </section>
+
+  <section style="padding:36px 0">
+    <span class="sec-label">2 / IP Ownership, Security &amp; Model Routing</span>
+    <table class="v-table">
+      <tr><th style="width:30%">IP assignment</th><td>New code, prompts, feature pipelines, evaluation suites, CI gates, and written deliverables created under the SOW are written inside the client's git repository and assigned to the client in full from day one; pre-existing MIT-licensed harness components remain MIT as listed below. No open-source license contamination is introduced without explicit approval.</td></tr>
+      <tr><th>Client confidentiality</th><td>Client code, data, prompts, and internal findings are never committed to public repositories or reused in other engagements. Any public mention, logo, or case study requires prior written client consent.</td></tr>
+      <tr><th>Pre-existing tools</th><td>General-purpose open-source harness components (<code>ini</code>, <code>phi</code>, <code>sah</code>, MIT licensed) remain open source under MIT, so client teams receive them freely with no proprietary lock-in.</td></tr>
+      <tr><th>GDPR &amp; personal data</th><td>Data processing agreements (DPA) signed where personal data is involved. Analysis runs against client-hosted infrastructure, anonymised extracts, or synthetic fixtures whenever feasible so personal records stay inside the client boundary.</td></tr>
+    </table>
+
+    <h2 class="sec-title" style="font-size:1.2rem;margin-top:22px">LLM data-routing matrix (chosen in the SOW before work)</h2>
+    <table class="v-table">
+      <tr><th>Mode</th><th>Where prompts &amp; context go</th><th>When to choose it</th></tr>
+      <tr>
+        <td><strong>A. Client enterprise seats</strong></td>
+        <td>Runs exclusively inside the client's own enterprise AI subscriptions or cloud endpoints (e.g. Anthropic Enterprise/Team with zero-retention terms, Azure OpenAI, Amazon Bedrock, Google Vertex AI) under the client's own DPA.</td>
+        <td>Default for most teams already using Claude or ChatGPT. Keeps billing, logs, and retention settings under the client's existing vendor agreements.</td>
+      </tr>
+      <tr>
+        <td><strong>B. Local-only, zero egress</strong></td>
+        <td>Open-weight models (e.g. Qwen-family local deployments via Ollama, vLLM, or llama.cpp) served on client hardware or an isolated offline environment, accessed through <code>phi</code> local HTTP backends.</td>
+        <td>Air-gapped or strict data-residency policies where no source file, query, or record may touch an external API.</td>
+      </tr>
+      <tr>
+        <td><strong>C. Approved frontier APIs</strong></td>
+        <td>Direct HTTP calls via <code>phi</code> to client-approved frontier endpoints with zero-data-retention/no-training settings, using minimum-necessary context (typed schemas, synthetic fixtures, minimal failing snippets).</td>
+        <td>Tasks needing frontier reasoning on non-personal engineering context where Mode A is unavailable.</td>
+      </tr>
+    </table>
+    <p style="font-size:0.88rem;color:var(--fg-3)">Notes: <code>phi</code> is an open-source MIT Python runtime whose HTTP request paths are readable in the repository, with no hidden proxy server in between. No unattended training or fine-tuning on client repositories is performed.</p>
+  </section>
+
+  <section style="padding:36px 0">
+    <span class="sec-label">3 / Sample Deliverable: Technical Audit Report Structure</span>
+    <p style="margin-bottom:16px;font-size:0.95rem">
+      A client commissioning a €3,500 fixed-fee Technical Audit &amp; Framing receives a concise decision document (typically 8 to 15 pages plus reproducible notebooks or parity scripts inside the client repo) structured along these lines:
+    </p>
+    <ol class="toc-list">
+      <li><strong>Verdict and stop-doing list</strong>Five plain findings naming what works, what is consuming budget without evidence, what to delete immediately, and the single highest-leverage fix.</li>
+      <li><strong>Baselines and negative-knowledge checks</strong>Simple baseline vs current model/system results, leakage audit (target/snapshot/time-travel checks), and A/A or null-test evidence where experiment infrastructure is in scope.</li>
+      <li><strong>Train-serve and pipeline parity map</strong>Exact divergence points between offline feature generation and online serving (with file paths and reproducible failing inputs), quantified by how many rows or features diverge and by how much.</li>
+      <li><strong>Serving latency and unit-cost breakdown</strong>Cost per 1,000 inferences or predictions decomposed into feature computation, model scoring, serialization, and cloud orchestration, with measured percentiles on client hardware.</li>
+      <li><strong>Options and decision matrix</strong>Two or three concrete paths (for example: fix transforms and prune pipeline; replace with a leaner model or rule; defer investment), each with estimated effort, expected impact, and operational risk.</li>
+      <li><strong>Appendix: reproduction kit and follow-on scope</strong>Runnable scripts inside the client repository so any internal engineer can reproduce every table in the report, plus an optional fixed-scope proposal for Offer 02 if the client wishes to proceed.</li>
+    </ol>
+  </section>
+
+  <section style="padding:20px 0 40px;border-bottom:none">
+    <div class="email-row">
+      <a class="email-addr" href="mailto:mat@taoaieng.io">mat@taoaieng.io</a>
+      <a class="btn btn-primary" href="https://taoaieng.io/#contact">Book a 25-minute call</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <span>tao · ai · eng · Adrian Matias · Vendor Brief · Updated 2026-12-30</span>
+    <div class="foot-links">
+      <a href="https://taoaieng.io/">Home</a>
+      <a href="https://taoaieng.io/cv/">CV</a>
+      <a href="https://taoaieng.io/adrian_matias_cv.pdf">CV (PDF)</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var toggle = document.getElementById('themeToggle');
+  var saved = null;
+  try { saved = localStorage.getItem('tao_theme'); } catch (e) {}
+  if (saved === 'light') {
+    root.setAttribute('data-theme', 'light');
+    toggle.textContent = 'dark';
+  }
+  toggle.addEventListener('click', function () {
+    var isLight = root.getAttribute('data-theme') === 'light';
+    if (isLight) {
+      root.removeAttribute('data-theme');
+      toggle.textContent = 'light';
+      try { localStorage.setItem('tao_theme', 'dark'); } catch (e) {}
+    } else {
+      root.setAttribute('data-theme', 'light');
+      toggle.textContent = 'dark';
+      try { localStorage.setItem('tao_theme', 'light'); } catch (e) {}
+    }
+  });
+})();
+</script>
+</body>
+</html>

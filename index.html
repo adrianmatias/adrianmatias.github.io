@@ -2,601 +2,917 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Adrian Matias - Machine Learning &amp; AI Engineer. Production ML, the Sovereign Triad (ini, phi, sah), and reproducible evaluation. León, Spain, remote.">
-<meta name="theme-color" content="#0a0a0a">
-<title>Adrian Matias - Machine Learning &amp; AI Engineer</title>
+<title>tao · ai · eng · Adrian Matias · ML &amp; AI Systems, Products &amp; Open Source</title>
+<meta name="description" content="Independent ML and AI systems consulting (immediately available, transparent fixed fees), live products (opo, Bell), open-source Sovereign Triad (ini, phi, sah), writing (/pub/) and podcast (not the tao).">
+<meta name="theme-color" content="#0b0b0c">
 <link rel="canonical" href="https://taoaieng.io/">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM index">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml" title="Sitemap">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="tao · ai · eng">
+<meta property="og:title" content="tao · ai · eng · Adrian Matias">
+<meta property="og:description" content="Independent ML and AI systems consulting, live products (opo, Bell), open-source Sovereign Triad (ini, phi, sah), writing (/pub/) and podcast (not the tao).">
+<meta property="og:url" content="https://taoaieng.io/">
+<meta property="og:image" content="https://taoaieng.io/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://taoaieng.io/#person",
+      "name": "Adrian Matias",
+      "alternateName": "Adrián Matías",
+      "jobTitle": "Independent ML & AI Systems Engineer",
+      "url": "https://taoaieng.io/",
+      "email": "mat@taoaieng.io",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "León, Spain"
+      },
+      "knowsAbout": [
+        "Machine Learning Systems",
+        "Real-Time Bidding and DSP Architecture",
+        "Payments and Fraud Detection",
+        "Demand Forecasting",
+        "Bayesian Evaluation and Bandits",
+        "Enterprise LLM Systems",
+        "Agentic Coding Harnesses",
+        "Deterministic CI Verification"
+      ],
+      "sameAs": [
+        "https://github.com/adrianmatias",
+        "https://www.linkedin.com/in/adrianmatiasdiez/",
+        "https://x.com/adrian2mat",
+        "https://youtube.com/@notTheTaoWithAdrianMatias"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://taoaieng.io/#practice",
+      "name": "tao · ai · eng",
+      "url": "https://taoaieng.io/",
+      "email": "mat@taoaieng.io",
+      "founder": {
+        "@id": "https://taoaieng.io/#person"
+      },
+      "areaServed": [
+        "EU",
+        "Global (Remote)"
+      ],
+      "description": "Independent ML and AI systems consulting, live software products (opo, Bell), open-source AI engineering tools (ini, phi, sah), technical writing (/pub/), and podcast (not the tao).",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Consulting Engagements",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Technical Audit & Framing",
+            "url": "https://taoaieng.io/#consulting",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "3500",
+              "priceCurrency": "EUR",
+              "valueAddedTaxIncluded": false
+            },
+            "description": "1 to 2 weeks, fixed fee EUR 3,500 ex-VAT. Client owns the written report; full fee credits toward a follow-on Build signed within 30 days."
+          },
+          {
+            "@type": "Offer",
+            "name": "Hands-On Build or Rescue",
+            "url": "https://taoaieng.io/#consulting",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "12000",
+              "priceCurrency": "EUR",
+              "minPrice": "12000",
+              "maxPrice": "24000",
+              "unitText": "4 to 8 weeks at EUR 3000 per week fixed-scope basis ex-VAT",
+              "valueAddedTaxIncluded": false
+            },
+            "description": "Fixed scope at EUR 3,000 per week basis, 4-week minimum (from EUR 12,000 ex-VAT), typical 4 to 8 weeks."
+          },
+          {
+            "@type": "Offer",
+            "name": "Fractional Principal",
+            "url": "https://taoaieng.io/#consulting",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "600",
+              "priceCurrency": "EUR",
+              "unitText": "per committed day (EUR 2,400/month for 1 day/week or EUR 4,800/month for 2 days/week) ex-VAT",
+              "valueAddedTaxIncluded": false
+            },
+            "description": "EUR 600 per committed day ex-VAT, billed monthly on 1 or 2 committed days per week, with 30 days written notice."
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://opo.taoaieng.io/#app",
+      "name": "opo",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web",
+      "url": "https://opo.taoaieng.io/",
+      "author": {
+        "@id": "https://taoaieng.io/#person"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "19.90",
+        "priceCurrency": "EUR"
+      },
+      "description": "Compiled, cited Spanish civil-service exam preparation with diagnostic study plans and automated delivery."
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://play.google.com/store/apps/details?id=com.dsp.bell",
+      "name": "Boxing Bell: Round Timer",
+      "alternateName": "Bell",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Android",
+      "url": "https://play.google.com/store/apps/details?id=com.dsp.bell",
+      "author": {
+        "@id": "https://taoaieng.io/#person"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free tier",
+          "price": "0",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "name": "Bell Pro (one-time unlock)",
+          "price": "0.99",
+          "priceCurrency": "EUR"
+        }
+      ],
+      "description": "Privacy-first Android interval and breath timer on Google Play with no internet permission, permanent free tier, and optional one-time Pro unlock."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "ini",
+      "codeRepository": "https://github.com/adrianmatias/ini",
+      "programmingLanguage": "Python",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
+        "@id": "https://taoaieng.io/#person"
+      },
+      "description": "Plain-file AI engineering standard and deterministic Python CI gate harness."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "phi",
+      "codeRepository": "https://github.com/adrianmatias/phi",
+      "programmingLanguage": "Python",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
+        "@id": "https://taoaieng.io/#person"
+      },
+      "description": "Minimal recursive Python agent harness built around one execution primitive, an isolated REPL, and a live AST graph."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "sah",
+      "codeRepository": "https://github.com/adrianmatias/sah",
+      "programmingLanguage": "Python",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
+        "@id": "https://taoaieng.io/#person"
+      },
+      "description": "Zero-dependency Markdown and BM25 engineering claim-and-tension graph."
+    },
+    {
+      "@type": "CreativeWorkSeries",
+      "@id": "https://youtube.com/@notTheTaoWithAdrianMatias#series",
+      "name": "not the tao",
+      "url": "https://youtube.com/@notTheTaoWithAdrianMatias",
+      "author": {
+        "@id": "https://taoaieng.io/#person"
+      },
+      "description": "Solo video podcast walking through live ML and AI repositories, engineering assumptions, simplicity, and removal."
+    }
+  ]
+}
+</script>
 <style>
   :root {
-    --bg: #0a0a0a;
-    --fg: #e8e6e3;
-    --muted: #8a8680;
-    --dim: #5c5955;
-    --accent: #c9a227;
-    --accent-dim: #8a7020;
-    --accent-soft: rgba(201, 162, 39, 0.12);
-    --border: #1e1e1e;
-    --card: #111111;
-    --card-hover: #161616;
-    --font: "Segoe UI", system-ui, -apple-system, sans-serif;
-    --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
-    --max: 820px;
-    --ease: cubic-bezier(.2,.7,.2,1);
+    --bg: #0b0b0c;
+    --surface: #121214;
+    --surface-2: #17171a;
+    --line: #242428;
+    --line-strong: #38383f;
+    --fg: #eeebe4;
+    --fg-2: #c2bdb3;
+    --fg-3: #a29c92;
+    --gold: #d4ad3a;
+    --gold-hover: #e5c35b;
+    --gold-soft: rgba(212, 173, 58, 0.09);
+    --btn-primary-fg: #0b0b0c;
+    --sea: #5cc4b9;
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    --max: 960px;
+    --measure: 62ch;
+    --radius: 4px;
+  }
+  [data-theme="light"] {
+    --bg: #f6f4ef;
+    --surface: #ffffff;
+    --surface-2: #ece8df;
+    --line: #d6d0c4;
+    --line-strong: #9f988a;
+    --fg: #181715;
+    --fg-2: #3d3a34;
+    --fg-3: #5b564e;
+    --gold: #6c4f08;
+    --gold-hover: #523b05;
+    --gold-soft: rgba(108, 79, 8, 0.07);
+    --btn-primary-fg: #ffffff;
+    --sea: #19645e;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
   body {
-    background: var(--bg);
-    color: var(--fg);
-    font-family: var(--font);
-    font-size: 16px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
+    background: var(--bg); color: var(--fg-2); font-family: var(--font);
+    font-size: 16px; line-height: 1.64; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
   }
-  a { color: var(--accent); text-decoration: none; transition: color .15s var(--ease); }
-  a:hover { color: #e0bc45; }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
-
-  /* top nav */
+  a { color: var(--gold); text-decoration: none; transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease; }
+  a:hover { color: var(--gold-hover); }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+    outline: 2px solid var(--gold); outline-offset: 2px;
+  }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
   .nav {
     position: sticky; top: 0; z-index: 40;
-    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-    background: rgba(10,10,10,.82);
-    border-bottom: 1px solid transparent;
-    transition: border-color .2s;
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
   }
-  .nav.scrolled { border-color: var(--border); }
   .nav-inner {
-    max-width: var(--max); margin: 0 auto; padding: 12px 22px;
+    max-width: var(--max); margin: 0 auto; padding: 13px 24px;
     display: flex; align-items: center; justify-content: space-between; gap: 16px;
   }
-  .nav-brand { font-weight: 700; letter-spacing: .04em; color: var(--fg); font-size: .92rem; }
-  .nav-brand:hover { color: var(--accent); text-decoration: none; }
-  .nav-links { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .78rem; font-family: var(--mono); }
-  .nav-links a { color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
-  .nav-links a:hover, .nav-links a.active { color: var(--accent); text-decoration: none; }
-  .nav-toggle {
-    display: none; background: none; border: 1px solid var(--border);
-    color: var(--fg); padding: 6px 10px; border-radius: 4px; font-family: var(--mono); font-size: .75rem; cursor: pointer;
+  .brand { font-family: var(--mono); font-size: 0.86rem; letter-spacing: 0.08em; color: var(--fg); font-weight: 600; white-space: nowrap; }
+  .brand span { color: var(--gold); }
+  .nav-right { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
+  .nav-links {
+    display: flex; align-items: center; gap: 13px; flex-wrap: wrap;
+    font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.06em; text-transform: uppercase;
   }
-
-  /* hero */
-  header.hero { padding: 56px 0 36px; border-bottom: 1px solid var(--border); }
-  .eyebrow {
-    font-family: var(--mono); font-size: .72rem; color: var(--accent);
-    letter-spacing: .14em; text-transform: uppercase; margin-bottom: 14px;
+  .nav-links a { color: var(--fg-3); }
+  .nav-links a:hover { color: var(--fg); }
+  .nav-sep { color: var(--line-strong); user-select: none; }
+  .theme-btn {
+    background: var(--surface); border: 1px solid var(--line-strong); color: var(--fg-2);
+    font-family: var(--mono); font-size: 0.72rem; padding: 4px 10px; border-radius: var(--radius); cursor: pointer; letter-spacing: 0.04em;
   }
-  header h1 {
-    font-size: clamp(2rem, 5vw, 2.6rem); font-weight: 700;
-    letter-spacing: -.03em; line-height: 1.1; margin-bottom: 10px;
+  .theme-btn:hover { border-color: var(--gold); color: var(--fg); }
+  .hero { padding: 68px 0 48px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font-family: var(--mono); font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+  .avail-pill {
+    display: inline-flex; align-items: center; gap: 8px; margin-bottom: 16px;
+    padding: 4px 11px; border-radius: 999px; border: 1px solid var(--sea);
+    font-family: var(--mono); font-size: 0.74rem; color: var(--sea); background: var(--surface);
   }
-  .subtitle { color: var(--muted); font-size: 1.05rem; margin-bottom: 18px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
-  .chip {
-    font-family: var(--mono); font-size: .72rem; color: var(--muted);
-    border: 1px solid var(--border); background: var(--card);
-    padding: 4px 10px; border-radius: 999px;
-  }
-  .links { display: flex; flex-wrap: wrap; gap: 10px 16px; font-size: .88rem; }
-  .links a {
-    color: var(--fg); border-bottom: 1px solid var(--border); padding-bottom: 1px;
-  }
-  .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
-
-  /* sections */
-  section { padding: 44px 0; border-bottom: 1px solid var(--border); }
-  section:last-of-type { border-bottom: none; }
-  h2 {
-    font-size: .85rem; font-weight: 700; letter-spacing: .14em;
-    text-transform: uppercase; color: var(--fg); margin-bottom: 18px;
-    display: flex; align-items: baseline; gap: 12px;
-  }
-  h2::after {
-    content: ""; flex: 1; height: 1px; background: var(--border); position: relative; top: -2px;
-  }
-  h3 { font-size: 1.02rem; font-weight: 600; color: var(--fg); margin: 0 0 6px; }
-  p { color: var(--muted); margin-bottom: 12px; }
-  p.lead { color: var(--fg); font-size: 1.02rem; line-height: 1.7; }
-  p:last-child { margin-bottom: 0; }
-
-  /* detail disclosure */
-  details.block {
-    background: var(--card); border: 1px solid var(--border);
-    border-radius: 8px; margin-bottom: 12px; overflow: hidden;
-    transition: border-color .2s var(--ease), background .2s var(--ease);
-  }
-  details.block:hover { border-color: #2a2a2a; background: var(--card-hover); }
-  details.block[open] { border-color: var(--accent-dim); }
-  details.block > summary {
-    list-style: none; cursor: pointer; padding: 16px 18px;
-    display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; align-items: start;
-    user-select: none;
-  }
-  details.block > summary::-webkit-details-marker { display: none; }
-  details.block > summary .role-title { font-weight: 600; color: var(--fg); font-size: 1rem; }
-  details.block > summary .role-meta {
-    font-family: var(--mono); font-size: .72rem; color: var(--dim); grid-column: 1;
-  }
-  details.block > summary .hint {
-    font-family: var(--mono); font-size: .68rem; color: var(--dim);
-    letter-spacing: .06em; text-transform: uppercase; align-self: center;
-    transition: color .15s;
-  }
-  details.block[open] > summary .hint { color: var(--accent); }
-  details.block > summary .hint::before { content: "+ "; }
-  details.block[open] > summary .hint::before { content: "– "; }
-  .detail-body { padding: 0 18px 18px; border-top: 1px solid var(--border); }
-  .detail-body > :first-child { margin-top: 14px; }
-  .detail-body ul { list-style: none; margin: 10px 0 0; }
-  .detail-body li {
-    position: relative; padding-left: 14px; margin-bottom: 7px;
-    font-size: .92rem; color: var(--muted);
-  }
-  .detail-body li::before {
-    content: "▸"; position: absolute; left: 0; color: var(--accent-dim); font-size: .7rem; top: 3px;
-  }
-  .detail-label {
-    font-family: var(--mono); font-size: .68rem; letter-spacing: .1em;
-    text-transform: uppercase; color: var(--dim); margin: 14px 0 6px;
-  }
-
-  /* projects */
-  .grid { display: grid; gap: 12px; }
-  .card {
-    display: block; background: var(--card); border: 1px solid var(--border);
-    border-radius: 8px; padding: 18px; transition: border-color .2s var(--ease), transform .2s var(--ease);
-    color: inherit;
-  }
-  a.card:hover { border-color: var(--accent-dim); text-decoration: none; transform: translateY(-1px); }
-  .card-top { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; margin-bottom: 8px; }
-  .card-title { font-weight: 600; color: var(--fg); }
-  .card-meta { font-family: var(--mono); font-size: .7rem; color: var(--dim); }
-  .card p { font-size: .9rem; margin: 0; }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-  .tag {
-    font-family: var(--mono); font-size: .68rem; color: var(--muted);
-    background: var(--bg); border: 1px solid var(--border);
-    padding: 2px 8px; border-radius: 4px;
-  }
-
-  /* skills */
-  .skill-grid {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
-  }
-  .skill-block {
-    background: var(--card); border: 1px solid var(--border);
-    border-radius: 8px; padding: 14px 16px;
-  }
-  .skill-block h4 {
-    font-family: var(--mono); font-size: .68rem; letter-spacing: .1em;
-    text-transform: uppercase; color: var(--accent); margin-bottom: 8px;
-  }
-  .skill-block p { font-size: .86rem; margin: 0; line-height: 1.55; }
-
-  /* two col compact */
-  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; }
-  .mini {
-    font-size: .88rem; color: var(--muted); padding: 10px 0;
-    border-bottom: 1px solid var(--border);
-  }
-  .mini strong { color: var(--fg); display: block; font-size: .92rem; }
-  .mini span { font-family: var(--mono); font-size: .7rem; color: var(--dim); }
-
-  .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .avail-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sea); display: inline-block; }
+  .hero h1 { color: var(--fg); font-size: clamp(2rem, 4.5vw, 3.05rem); font-weight: 650; letter-spacing: -0.03em; line-height: 1.12; max-width: 21ch; margin-bottom: 18px; }
+  .hero-lead { font-size: 1.06rem; line-height: 1.68; color: var(--fg-2); max-width: var(--measure); margin-bottom: 14px; }
+  .feint { font-size: 0.94rem; color: var(--fg-3); max-width: var(--measure); margin-bottom: 28px; }
+  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; margin-bottom: 32px; }
   .btn {
-    display: inline-block; padding: 9px 16px;
-    border: 1px solid var(--accent); color: var(--accent);
-    font-family: var(--mono); font-size: .78rem; border-radius: 4px;
-    transition: background .15s, color .15s;
+    display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px;
+    font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.04em; border-radius: var(--radius);
+    border: 1px solid transparent; font-weight: 600; cursor: pointer;
   }
-  .btn:hover { background: var(--accent); color: var(--bg); text-decoration: none; }
-  .btn.ghost { border-color: var(--border); color: var(--muted); }
-  .btn.ghost:hover { border-color: var(--accent); color: var(--accent); background: transparent; }
-
-  .epigraph {
-    margin: 28px 0 0; padding: 18px 20px;
-    border-left: 3px solid var(--accent-dim);
-    background: var(--card); color: var(--muted);
-    font-style: italic; font-size: .92rem; line-height: 1.7;
+  .btn-primary { background: var(--gold); border-color: var(--gold); color: var(--btn-primary-fg); }
+  .btn-primary:hover { background: var(--gold-hover); border-color: var(--gold-hover); color: var(--btn-primary-fg); }
+  .btn-ghost { background: var(--surface); color: var(--fg); border-color: var(--line-strong); font-weight: 550; }
+  .btn-ghost:hover { background: var(--surface-2); border-color: var(--gold); color: var(--fg); }
+  .umbrella { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding-top: 22px; border-top: 1px solid var(--line); }
+  .umb-item {
+    display: flex; flex-direction: column; gap: 4px; padding: 12px 14px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); color: inherit;
   }
-
-  footer {
-    padding: 36px 0 56px; text-align: center;
-    font-size: .8rem; color: var(--dim); font-family: var(--mono);
+  .umb-item:hover { border-color: var(--gold); color: inherit; }
+  .umb-k { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); }
+  .umb-v { font-size: 0.86rem; color: var(--fg-2); line-height: 1.44; }
+  section { padding: 54px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: none; }
+  .sec-label { display: inline-block; font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 9px; }
+  .sec-title { color: var(--fg); font-size: clamp(1.38rem, 2.5vw, 1.82rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 11px; max-width: 38ch; }
+  .sec-intro { max-width: var(--measure); margin-bottom: 26px; color: var(--fg-2); font-size: 0.97rem; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px; display: flex; flex-direction: column; gap: 12px;
   }
-  footer a { color: var(--muted); }
-
-  /* expand all control */
-  .level-bar {
-    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
-    margin-bottom: 16px; font-family: var(--mono); font-size: .72rem; color: var(--dim);
+  .card.featured { border-color: var(--gold); background: linear-gradient(180deg, var(--gold-soft), var(--surface) 44%); }
+  .card-head { display: flex; flex-direction: column; gap: 5px; padding-bottom: 11px; border-bottom: 1px solid var(--line); }
+  .tag { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+  .tag.sea { color: var(--sea); }
+  .card h3 { color: var(--fg); font-size: 1.08rem; font-weight: 610; letter-spacing: -0.01em; line-height: 1.3; }
+  .cadence { font-family: var(--mono); font-size: 0.75rem; color: var(--fg-3); }
+  .fee { font-family: var(--mono); font-size: 1.04rem; font-weight: 700; color: var(--fg); padding: 6px 0 2px; }
+  .fee-sub { font-family: var(--mono); font-size: 0.75rem; color: var(--fg-3); line-height: 1.45; }
+  .card p { font-size: 0.92rem; color: var(--fg-2); }
+  .card-foot {
+    margin-top: auto; padding-top: 11px; border-top: 1px solid var(--line);
+    font-family: var(--mono); font-size: 0.75rem; color: var(--fg-3);
+    display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center;
   }
-  .level-bar button {
-    background: var(--card); border: 1px solid var(--border); color: var(--muted);
-    font-family: inherit; font-size: inherit; padding: 4px 10px; border-radius: 4px;
-    cursor: pointer; transition: border-color .15s, color .15s;
+  .card-foot a { font-weight: 600; }
+  .subhead { font-family: var(--mono); font-size: 0.73rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg-3); margin: 26px 0 12px; }
+  .note-bar {
+    margin-top: 18px; padding: 16px 20px; background: var(--surface-2); border: 1px solid var(--line);
+    border-radius: var(--radius); font-size: 0.91rem; color: var(--fg-2);
   }
-  .level-bar button:hover, .level-bar button.on {
-    border-color: var(--accent-dim); color: var(--accent);
+  .note-bar strong { color: var(--fg); font-weight: 600; }
+  .quote-card {
+    background: var(--surface); border: 1px solid var(--line); border-left: 2px solid var(--gold);
+    border-radius: var(--radius); padding: 20px 22px; display: flex; flex-direction: column; gap: 12px;
   }
-
-  @media (max-width: 680px) {
-    .skill-grid, .two { grid-template-columns: 1fr; }
-    .nav-toggle { display: block; }
-    .nav-links {
-      display: none; position: absolute; left: 0; right: 0; top: 100%;
-      background: rgba(10,10,10,.96); border-bottom: 1px solid var(--border);
-      padding: 12px 22px 16px; flex-direction: column; gap: 10px;
-    }
-    .nav-links.open { display: flex; }
-    header.hero { padding-top: 36px; }
+  .quote-card blockquote { font-size: 0.93rem; color: var(--fg); line-height: 1.65; }
+  .quote-meta { margin-top: auto; display: flex; flex-direction: column; gap: 3px; font-size: 0.83rem; color: var(--fg-3); }
+  .quote-meta strong { color: var(--fg-2); font-weight: 600; }
+  .quote-links { display: flex; flex-wrap: wrap; gap: 8px 12px; margin-top: 4px; font-family: var(--mono); font-size: 0.74rem; }
+  .track-strip { margin-bottom: 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .track-item {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 18px; display: flex; flex-direction: column; gap: 8px;
   }
-
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    * { transition: none !important; }
+  .track-item h3 { color: var(--fg); font-size: 0.96rem; font-weight: 600; }
+  .track-item p { font-size: 0.88rem; color: var(--fg-2); }
+  .case-link { font-family: var(--mono); font-size: 0.75rem; font-weight: 600; margin-top: auto; padding-top: 6px; }
+  .uppercut { padding: 44px 0; border-bottom: 1px solid var(--line); }
+  .uppercut-box { max-width: 58ch; padding-left: 20px; border-left: 2px solid var(--gold); }
+  .uppercut-box blockquote { color: var(--fg); font-size: clamp(1.18rem, 2.2vw, 1.46rem); font-weight: 500; line-height: 1.42; letter-spacing: -0.015em; margin-bottom: 10px; }
+  .uppercut-box cite { font-style: normal; font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.06em; color: var(--fg-3); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 22px; align-items: start; }
+  .contact-copy { display: flex; flex-direction: column; gap: 14px; }
+  .email-row {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 13px 15px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  }
+  .email-addr { font-family: var(--mono); font-size: 0.94rem; color: var(--fg); margin-right: auto; }
+  .copy-btn {
+    background: var(--surface-2); border: 1px solid var(--line-strong); color: var(--fg);
+    font-family: var(--mono); font-size: 0.74rem; padding: 5px 11px; border-radius: var(--radius); cursor: pointer;
+  }
+  .copy-btn:hover { border-color: var(--gold); color: var(--gold); }
+  .quiet-links { display: flex; flex-wrap: wrap; gap: 10px 16px; font-family: var(--mono); font-size: 0.78rem; }
+  .quiet-links a { color: var(--fg-3); border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+  .quiet-links a:hover { color: var(--gold); border-color: var(--gold); }
+  .brief-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px; display: flex; flex-direction: column; gap: 13px;
+  }
+  .brief-card h3 { font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+  .field { display: flex; flex-direction: column; gap: 5px; }
+  .field label { font-family: var(--mono); font-size: 0.74rem; color: var(--fg-3); }
+  .field select, .field textarea {
+    width: 100%; background: var(--bg); color: var(--fg); border: 1px solid var(--line-strong);
+    border-radius: var(--radius); padding: 9px 11px; font-family: var(--font); font-size: 0.91rem; line-height: 1.5;
+  }
+  .field textarea { min-height: 74px; resize: vertical; }
+  .brief-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .brief-note { font-size: 0.8rem; color: var(--fg-3); }
+  footer { border-top: 1px solid var(--line); padding: 26px 0 40px; font-family: var(--mono); font-size: 0.75rem; color: var(--fg-3); }
+  .foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 14px; }
+  .foot-links a { color: var(--fg-3); }
+  .foot-links a:hover { color: var(--fg); }
+  @media (max-width: 860px) {
+    .umbrella, .grid-3, .grid-2, .grid-4, .track-strip, .contact-grid { grid-template-columns: 1fr; }
+    .hero { padding: 46px 0 36px; }
+    section { padding: 42px 0; }
+  }
+  @media (max-width: 600px) {
+    .nav { position: static; }
+    .wrap, .nav-inner { padding-left: 18px; padding-right: 18px; }
+    .nav-inner { align-items: flex-start; flex-direction: column; gap: 10px; padding-top: 12px; padding-bottom: 12px; }
+    .nav-right { width: 100%; justify-content: space-between; gap: 10px; }
+    .nav-links { gap: 9px 11px; font-size: 0.72rem; }
+  }
+  @media print {
+    .nav, .theme-btn, .brief-card, .hero-actions { display: none; }
+    body { background: #ffffff; color: #111111; }
+    .card, .quote-card, .track-item, .note-bar { border-color: #cccccc; background: #ffffff; break-inside: avoid; }
   }
 </style>
 </head>
 <body>
-<nav class="nav" id="nav">
+
+<nav class="nav" aria-label="Primary">
   <div class="nav-inner">
-    <a class="nav-brand" href="#top">AM</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Menu">menu</button>
-    <div class="nav-links" id="navLinks">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Work</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="/pub/">Writing</a>
-      <a href="/principles/">Principles</a>
-      <a href="adrian_matias_cv.pdf">PDF</a>
-      <a href="#contact">Contact</a>
+    <a class="brand" href="#top">tao <span>·</span> ai <span>·</span> eng</a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="#consulting">Consulting</a>
+        <a href="#privacy">Data &amp; IP</a>
+        <a href="#references">Background</a>
+        <a href="#studio">Studio</a>
+        <span class="nav-sep" aria-hidden="true">/</span>
+        <a href="https://taoaieng.io/cv/">CV</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle color theme">light</button>
     </div>
   </div>
 </nav>
 
-<div class="wrap" id="top">
+<main class="wrap" id="top">
   <header class="hero">
-    <div class="eyebrow">Senior ML &amp; AI Engineer · León, Spain · Remote</div>
-    <h1>Adrian Matias</h1>
-    <p class="subtitle">Problem framing · Production ML · Domain-driven AI &amp; evaluation</p>
-    <div class="chips">
-      <span class="chip">Python · PyTorch · Spark/Databricks</span>
-      <span class="chip">LLMs · RAG · Agents</span>
-      <span class="chip">Domain schemas · Eval · MLOps</span>
-      <span class="chip">11 years</span>
+    <div class="eyebrow">Adrian Matias · León, Spain · Remote (EU / Global)</div>
+    <div class="avail-pill"><span class="avail-dot" aria-hidden="true"></span>Available immediately</div>
+    <h1>Applied ML, AI systems, and independent software.</h1>
+    <p class="hero-lead">
+      Independent engineering practice and software studio. I help teams audit, build, and simplify production ML and AI systems, alongside shipping open-source tooling and my own products.
+    </p>
+    <p class="feint">
+      Most ML bottlenecks look like a shortage of model power until you inspect the pipeline and see what can be removed.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" data-book href="#contact">Book a 25-minute call</a>
+      <a class="btn btn-ghost" href="#consulting">Fees &amp; offers</a>
+      <a class="btn btn-ghost" href="#contact">mat@taoaieng.io</a>
     </div>
-    <div class="links">
-      <a href="mailto:aadrian.mat@gmail.com">aadrian.mat@gmail.com</a>
-      <a href="https://linkedin.com/in/adrianmatiasdiez" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/adrianmatias" rel="noopener">GitHub</a>
-      <a href="/pub/">Writing (/pub)</a>
-      <a href="/principles/">Principles</a>
-      <a href="https://youtube.com/@notTheTaoWithAdrianMatias" rel="noopener">Podcast</a>
-      <a href="https://x.com/adrian2mat" rel="noopener">X</a>
-      <a href="adrian_matias_cv.pdf">CV (PDF)</a>
+    <div class="umbrella">
+      <a class="umb-item" href="#consulting">
+        <span class="umb-k">Consulting</span>
+        <span class="umb-v">Fixed-fee audits, hands-on builds and rescues, fractional principal.</span>
+      </a>
+      <a class="umb-item" href="#studio">
+        <span class="umb-k">Products &amp; OSS</span>
+        <span class="umb-v">opo, Bell on Play, and the Sovereign Triad (ini, phi, sah).</span>
+      </a>
+      <a class="umb-item" href="#shelf">
+        <span class="umb-k">Writing &amp; Podcast</span>
+        <span class="umb-v">Essays and maps (/pub) plus the not the tao video series.</span>
+      </a>
+      <a class="umb-item" href="https://taoaieng.io/cv/">
+        <span class="umb-k">Record &amp; CV</span>
+        <span class="umb-v">Production ML/AI since 2015, public references, full CV (/cv).</span>
+      </a>
     </div>
   </header>
 
-  <section id="about">
-    <h2>About</h2>
-    <p class="lead">
-      Machine Learning and AI Engineer with 11 years of experience deciding what correct means before building: turning ambiguous business problems into lean software that teams can measure, verify, and run in production. Builds the open-source <a href="https://taoaieng.io/pub/infog/triad/">Sovereign Triad (ini, phi, sah)</a> for AI engineering: structured LLM extraction, Pydantic contracts, deterministic CI gates, custom agent harnesses, and reproducible evaluation.
+  <section id="consulting">
+    <span class="sec-label">01 / Consulting</span>
+    <h2 class="sec-title">Direct senior engineering on production ML and AI systems.</h2>
+    <p class="sec-intro">
+      Production ML and AI engineering since 2015 across real-time adtech and DSPs, payments and fraud, demand forecasting, and enterprise LLM systems. One senior engineer directly in your repository, with deterministic tests and verifiable tooling. New project code assigned to you in full.
     </p>
-    <p>
-      A decade of production ML includes install modeling as DS Technical Lead at Appodeal (about 30% better eCPI in 2025 Q2), a client fraud rescue and real-time card-fraud pipeline at Quant AI Lab, and ad ranking at Chartboost. Works directly with clients and executives across consulting, CTO reporting, and freelance delivery; operates a solo AI product (opo) and communicates technical work through teaching, essays, and a solo podcast.
+    <div class="grid-3">
+      <article class="card featured">
+        <div class="card-head">
+          <span class="tag">01 · Audit</span>
+          <h3>Technical Audit &amp; Framing</h3>
+          <span class="cadence">1 to 2 weeks · Fixed fee</span>
+        </div>
+        <div>
+          <div class="fee">€3,500 fixed</div>
+          <div class="fee-sub">ex-VAT · 50% to reserve, 50% on delivery</div>
+        </div>
+        <p>
+          Direct code, pipeline, serving, and evaluation review: baselines, label leakage, train-serve parity, and compute costs. Delivered as a written diagnosis with concrete options and zero obligation to continue.
+        </p>
+        <div class="card-foot">Report stays yours. Full fee credits toward a Build signed within 30 days. <a href="/vendor/">Sample report outline</a></div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <span class="tag">02 · Delivery</span>
+          <h3>Hands-On Build or Rescue</h3>
+          <span class="cadence">4 to 8 weeks · Fixed scope</span>
+        </div>
+        <div>
+          <div class="fee">€3,000 / week</div>
+          <div class="fee-sub">ex-VAT · 4-week minimum (from €12,000)</div>
+        </div>
+        <p>
+          Direct implementation in your repo for a bounded bottleneck: ranking, bidding, fraud, or forecasting pipelines; inference latency and cloud cost; or enterprise LLM workflows needing typed contracts, quote provenance, and CI gates.
+        </p>
+        <div class="card-foot">Exact total fixed in writing before start. Milestone billing.</div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <span class="tag">03 · Advisory</span>
+          <h3>Fractional Principal</h3>
+          <span class="cadence">1 to 2 days/week · Monthly</span>
+        </div>
+        <div>
+          <div class="fee">€600 / day</div>
+          <div class="fee-sub">ex-VAT · €2,400/mo (1d/wk) · €4,800/mo (2d/wk)</div>
+        </div>
+        <p>
+          Ongoing technical sparring for founders, CTOs, and engineering leads: architecture reviews, build-vs-buy and vendor checks, modelling direction, and independent review of what internal engineers or coding agents ship.
+        </p>
+        <div class="card-foot">30 days' written notice. Standalone or follow-on.</div>
+      </article>
+    </div>
+
+    <div class="note-bar">
+      <strong>Availability and terms:</strong> Available immediately to start once scope and NDA are signed. Replies within one business day. Fixed scope and fees agreed in writing before work begins; I take at most two or three concurrent engagements and work directly in your repository. EU B2B invoicing from Spain (all fees ex-VAT). Fits teams with a concrete system decision and an owner able to act; unavailable for hourly staff augmentation. Procurement details and sample deliverable structure: <a href="/vendor/">Vendor &amp; data-privacy brief</a>.
+    </div>
+  </section>
+
+  <section id="privacy">
+    <span class="sec-label">02 / Data, IP &amp; model sovereignty</span>
+    <h2 class="sec-title">Your code already talks to AI. Make sure the rules are yours.</h2>
+    <p class="sec-intro">
+      Most engineering teams send codebases and documents to Claude, ChatGPT, and Copilot every day through their developers' tools. Refusing AI on paper does nothing. What protects your business is governing where tokens travel, owning what gets built, and keeping your models and logic portable instead of locked inside one vendor.
     </p>
-    <div class="epigraph">
-      Working principle: remove what is not essential.
-    </div>
-    <div class="btn-row">
-      <a class="btn" href="adrian_matias_cv.pdf" download="adrian_matias_cv.pdf">Download PDF CV</a>
-      <a class="btn ghost" href="/pub/">Read writing &amp; maps</a>
-      <a class="btn ghost" href="#experience">Experience</a>
+    <div class="grid-2">
+      <article class="card">
+        <div class="card-head">
+          <span class="tag sea">Legal &amp; IP boundary</span>
+          <h3>NDA before access, IP assigned from line one</h3>
+        </div>
+        <p>
+          I sign an NDA before seeing a single repository file or dataset (your paper or a standard mutual NDA). New code, prompts, evaluation suites, gates, and reports written for you are created inside your repository and assigned to you in full; pre-existing MIT-licensed tools (ini, phi, sah) stay MIT and are listed in your SOW. Client code and prompts never enter my public repos or other engagements; any public case note requires prior written permission.
+        </p>
+      </article>
+      <article class="card">
+        <div class="card-head">
+          <span class="tag sea">Data routing</span>
+          <h3>Three explicit model modes, chosen in your SOW</h3>
+        </div>
+        <ul style="padding-left:18px;font-size:0.92rem;display:flex;flex-direction:column;gap:7px;color:var(--fg-2)">
+          <li><strong>Your enterprise seats:</strong> I run agent tooling under your own enterprise Claude, OpenAI, Gemini, or cloud endpoints and your zero-retention agreement. Nothing routes through my personal accounts.</li>
+          <li><strong>Local-only, zero egress:</strong> open-weight models on your hardware via <code>phi</code> local HTTP backends, so no source file or record leaves your network.</li>
+          <li><strong>Approved frontier APIs:</strong> minimum-necessary context (typed schemas and synthetic fixtures over raw PII or secrets) sent only to endpoints your security team approves.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="card-head">
+          <span class="tag">The Sovereign Triad path</span>
+          <h3>Open-source control over rented black boxes</h3>
+        </div>
+        <p>
+          Palantir's enterprise strategy champions a principle worth taking seriously: your data, models, and business logic are strategic assets you should own and direct rather than surrender to a closed model lab. My route to the same sovereignty for engineering teams is open source: <a href="https://github.com/adrianmatias/ini">ini</a> holds deterministic CI gates and typed contracts, <a href="https://github.com/adrianmatias/phi">phi</a> is a minimal agent runtime you can read and run locally against any model, and <a href="https://github.com/adrianmatias/sah">sah</a> keeps decision provenance explicit.
+        </p>
+      </article>
+      <article class="card">
+        <div class="card-head">
+          <span class="tag">Handover &amp; continuity</span>
+          <h3>No lock-in when the engagement ends</h3>
+        </div>
+        <p>
+          Everything lives in plain files in your git repository with written runbooks and tests your team can run offline. Because the harness and gates are MIT-licensed and model-agnostic, switching model providers later changes configuration rather than requiring a rewrite.
+        </p>
+        <div class="card-foot"><a href="/vendor/">Read the Vendor &amp; data-privacy brief</a> · <a href="https://taoaieng.io/pub/essays/sovereign-ai/">Sovereign AI essay</a></div>
+      </article>
     </div>
   </section>
 
-  <section id="experience">
-    <h2>Experience</h2>
-    <div class="level-bar">
-      <span>detail</span>
-      <button type="button" id="expandAll" class="on">expanded</button>
-      <button type="button" id="collapseAll">summary</button>
+  <section id="references">
+    <span class="sec-label">03 / Background, case notes &amp; references</span>
+    <h2 class="sec-title">Production track record, case notes, and public recommendations.</h2>
+    <div class="track-strip">
+      <div class="track-item">
+        <span class="tag sea">Adtech, DSP &amp; Payments</span>
+        <h3>Appodeal, Chartboost, DOCOMO &amp; Digilant</h3>
+        <p>
+          Data Scientist then DS Technical Lead at Appodeal (unified PyTorch install transformer delivering ~30% better eCPI in a 2025 Q2 training-window ablation, cut Databricks Spark feature pipeline from ~10h to 2.5h, Bayesian evaluation and promotion, diagnosed Python-to-Rust ONNX parity skew). Chartboost (two-tower ranking prototype, offline bandit simulator). DOCOMO Digital (mobile carrier-billing BadDebts payments plus mobile subscription adtech fraud and contextual Bayesian bandits). Digilant DSP (2015-2017, look-alike modelling and Shapley attribution).
+        </p>
+        <a class="case-link" href="https://taoaieng.io/pub/essays/train-serve-parity-case/">Read case note: Train-serve parity &amp; evaluation &rarr;</a>
+      </div>
+      <div class="track-item">
+        <span class="tag sea">Fraud, Risk &amp; Forecasting</span>
+        <h3>Quant AI Lab, Numbrs &amp; Freelance</h3>
+        <p>
+          Co-led a client utility-fraud ranking turnaround at Quant AI Lab with teammate Francisco Javier Marquez Gonzalez (fixed Spark/EMR ingestion and pipeline defects, improved confirmed field-inspection hit rate from 63% to 84% across roughly 350 inspections, isolated live train-serve feature skew) and built a real-time card-fraud pipeline. Earlier financial ML at Numbrs, Stratio BD, and RavenPack, plus freelance demand forecasting (including Dockerized CatBoost quantile and Beta stockout-risk models for HOLA print runs), semantic search, and Bayesian portfolio research.
+        </p>
+      </div>
+      <div class="track-item">
+        <span class="tag sea">Enterprise LLM Systems</span>
+        <h3>Big Four platform (via Cavendish)</h3>
+        <p>
+          One of three senior AI engineers on an enterprise software vendor-evaluation platform: contributed to declarative Pydantic output contracts and post-call quote provenance verification over full vendor document context (declining RAG where full text fit inside context), built deterministic human workshop scoring, and added PR-enforced CI gates.
+        </p>
+        <a class="case-link" href="https://taoaieng.io/pub/essays/llm-contracts-provenance-case/">Read case note: Skipping RAG &amp; provenance &rarr;</a>
+      </div>
     </div>
 
-    <details class="block" open>
-      <summary>
-        <span class="role-title">Senior AI Engineer</span>
-        <span class="hint">detail</span>
-        <span class="role-meta">Big Four firm (via Cavendish) · León, Remote · May 2026 - Sep 2026</span>
-      </summary>
-      <div class="detail-body">
-        <p>One of three senior AI engineers on VET, an internal enterprise software vendor-evaluation platform combining unstructured document ingestion and domain-expert scoring workshops.</p>
-        <div class="detail-label">Key contributions</div>
-        <ul>
-          <li>Contributed to declarative Pydantic output contracts and post-call quote provenance verification over full vendor document context, declining a RAG layer where full text fit inside the prompt budget.</li>
-          <li>Built the Mode 1 workshop-scoring lane: domain-expert workbook parser, vendor matching, band placement, deterministic human-score rollup replacing model scores, and evaluator-divergence summaries; excluded No-Supporting-Data entries from deterministic weighted averages.</li>
-          <li>Anchored business requirements as verifiable repository contracts and added PR-enforced CI gates (contract alias checks, complexity and coverage checks, mutation pilot) to prevent specification drift across AI-assisted development.</li>
-          <li>Shipped in small reviewable PRs with per-tier AI coding cost tracking, reviewing roughly half of teammates' pull requests.</li>
-          <li>Worked on the backend against VET's TypeScript-based frontend, where the typed Pydantic contracts and per-component surface checks aligned with the frontend types.</li>
-        </ul>
-      </div>
-    </details>
-
-    <details class="block" open>
-      <summary>
-        <span class="role-title">Data Scientist → DS Technical Lead</span>
-        <span class="hint">detail</span>
-        <span class="role-meta">Appodeal · León, Remote · Dec 2024 - Jan 2026</span>
-      </summary>
-      <div class="detail-body">
-        <p>Install-prediction systems for mobile user acquisition: owned the click-install model line from April 2025 and promoted to DS Technical Lead in December 2025.</p>
-        <div class="detail-label">Key contributions</div>
-        <ul>
-          <li>Unified fragmented per-advertiser and per-platform install models into one custom PyTorch attention/transformer architecture over 90-day event history across Android CPI and iOS, delivering about 30% better eCPI in 2025 Q2 (verified via training-window ablation); also cut the Databricks Spark feature pipeline from about 10 hours to two and a half hours.</li>
-          <li>Designed the model around composable projections (feature groups, user embeddings, and frozen affinity-tower tokens entering the transformer) so new data sources integrate as new tokens.</li>
-          <li>Built a Bayesian Gamma/Beta evaluation framework and staged Challenger/Champion promotion protocol to compare candidates on expected business outcomes and risk spread under sparse rewards.</li>
-          <li>Built advertiser cold-start onboarding via cold-advertiser masking ablations and a frozen affinity-tower transfer pilot that lowered eCPI by about a fifth and roughly doubled installs with tighter calibration (controlled single-advertiser pilot).</li>
-          <li>Diagnosed offline/online train-serve parity skew between Databricks Python training and the Rust ONNX serving path via impression-replay validation and automated parity tests.</li>
-          <li>Onboarded junior and senior new hires through recorded technical sessions (AdTech ecosystem, install model and transformer migration, data/feature/deployment pipelines, relationship with win-rate and revenue models, and live test-campaign experimentation) and authored reusable Confluence/wiki onboarding checklist plans.</li>
-        </ul>
-      </div>
-    </details>
-
-    <details class="block" open>
-      <summary>
-        <span class="role-title">Senior Data Scientist</span>
-        <span class="hint">detail</span>
-        <span class="role-meta">Quant AI Lab · León, Remote · Jul 2024 - Dec 2024</span>
-      </summary>
-      <div class="detail-body">
-        <p>Applied ML delivery, technical scoping, stakeholder alignment, and model productivization for client projects.</p>
-        <div class="detail-label">Key contributions</div>
-        <ul>
-          <li>Co-led with a teammate the rescue of an underperforming client utility-fraud detection and ranking system: fixed data-ingestion, feature-engineering, and AWS EMR/Spark/Athena/S3 pipeline defects, trained a CatBoost ranker (89% out-of-time test AUC-ROC over a 4-month holdout, with confirmed field-inspection hit rate improving from 63% to 84% across roughly 350 inspections vs the prior ensemble), and built supervised residual error inspection isolating a live train/serve feature skew.</li>
-          <li>Built a real-time credit card fraud classifier combining a PyTorch deep autoencoder (HashingVectorizer count features and reconstruction error as anomaly signal) with LightGBM on Dask and FastAPI/Docker/Ray Serve for a client project (separate public sample pipeline with CatBoost and Isolation Forest at <a href="https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class" rel="noopener">ml-sandbox/tx_class</a>).</li>
-        </ul>
-      </div>
-    </details>
-
-    <details class="block">
-      <summary>
-        <span class="role-title">Senior Data Scientist</span>
-        <span class="hint">detail</span>
-        <span class="role-meta">Chartboost · León, Remote · Jun 2023 - Jun 2024</span>
-      </summary>
-      <div class="detail-body">
-        <p>Ad ranking, evaluation, and recommender systems on the DSP Ad &amp; Creative Ranking team.</p>
-        <div class="detail-label">Key contributions</div>
-        <ul>
-          <li>Prototyped a two-tower creative ranking model in TensorFlow Ranking and TensorFlow Recommenders and helped shape ad-ranking, Bayesian bandit evaluation, and recommender-system designs.</li>
-          <li>Proposed and implemented an offline bandit simulator using past and future installs under simulated impression exploration and exploitation, and proposed policy-siloed histories to avoid mixing arm exploration across online experiments.</li>
-          <li>Onboarded junior and senior new hires onto the DSP ranking stack and experimentation workflows.</li>
-        </ul>
-      </div>
-    </details>
-
-    <details class="block">
-      <summary>
-        <span class="role-title">Machine Learning Engineer</span>
-        <span class="hint">detail</span>
-        <span class="role-meta">RavenPack · León, Remote · Mar 2022 - Jan 2023</span>
-      </summary>
-      <div class="detail-body">
-        <p>Text analytics, NLU, and semantic search over large-scale financial news; MLOps and reproducibility.</p>
-        <div class="detail-label">Key contributions</div>
-        <ul>
-          <li>Owned and validated the few-shot personalized search system handed over by the outgoing ML lead (accountable for evaluation feedback loops and production readiness), proposing a decoupled simplification using pretrained sentence-transformers and cosine similarity over accepted and rejected feedback.</li>
-          <li>Co-owned document similarity: designed self-supervised disturbance datasets, sentence-transformers embedding pipelines, and a golden-set retrieval/ranking evaluation harness (mAP@k, NDCG, Spearman) on DVC and ZenML.</li>
-          <li>Built an active-learning proof of concept for learning-to-rank (LightGBM LambdaRank, uncertainty sampling, GroupKFold query-id leakage guards) measuring NDCG@10 gain per acquired label against random baselines.</li>
-        </ul>
-      </div>
-    </details>
-
-    <details class="block">
-      <summary>
-        <span class="role-title">Earlier roles &amp; freelance</span>
-        <span class="hint">detail</span>
-        <span class="role-meta">2007 - 2025 · fintech, banking, telecom risk, attribution, forecasting, site engineering, teaching</span>
-      </summary>
-      <div class="detail-body">
-        <div class="two">
-          <div class="mini"><strong>Numbrs</strong> · <em>Machine Learning Engineer</em><span>Aug 2020 - Oct 2021</span>Reporting to the CTO, took ownership of the ML products built by a team of three data scientists: transaction categorization with deep learning and active learning, shadow validation, and multi-country rollout.</div>
-          <div class="mini"><strong>Stratio BD</strong> · <em>Data Scientist</em><span>Aug 2019 - Aug 2020</span>Consulting projects for banking and energy clients: propensity and churn pipelines on Spark; joint work on BERT and graph enterprise email segmentation; Elasticsearch/Flask service.</div>
-          <div class="mini"><strong>DOCOMO Digital</strong> · <em>Data Scientist</em><span>Apr 2017 - Aug 2019</span>Unsupervised fraud detection (behaviour clustering, outlier scoring) and contribution to default-payment scoring on Scala/Spark.</div>
-          <div class="mini"><strong>Digilant</strong> · <em>Machine Learning Engineer</em><span>Jun 2015 - Apr 2017</span>Lead author on Shapley-value multi-touch attribution; Consumer Persona modelling on Scala/Spark, Redshift, and AWS.</div>
-          <div class="mini"><strong>Engineering &amp; Teaching</strong><span>2007 - 2021</span>Tunnel Site Engineer at Obras Subterráneas (2007-2009): NATM rail tunnels on EUR 40-80M projects; site planning and control, drill-and-blast design, crews of up to 20. Teaching at IEBS School (2019-2021, Big Data/ML/AI); maths and science tutoring in London (2011-2015).</div>
-          <div class="mini"><strong>Freelance</strong> · <em>Data Scientist</em><span>Mar 2022 - Jun 2025</span>On-demand side projects: print-run demand forecasting for a magazine publisher (CatBoost quantile models, Beta stockout risk, SHAP, Docker), FAISS semantic search for a media platform, and Bayesian covariance / portfolio optimization research (PyMC Wishart-Bartlett) for a WealthTech firm.</div>
+    <div class="grid-2">
+      <article class="quote-card">
+        <blockquote>
+          "He brought technical depth and thoughtful problem-solving to several important machine learning projects. [...] He always made sure models received the correct inputs in both offline and online environments and that their outputs matched [...]. I appreciated Adrian's ability to connect new ideas with practical implementation details."
+        </blockquote>
+        <div class="quote-meta">
+          <strong>Alexander Petrov</strong>
+          <span>CEO, Appgrowth inc · Direct manager at Appodeal, 2024-2026 (LinkedIn, Oct 2026)</span>
+          <div class="quote-links">
+            <a href="https://www.linkedin.com/in/adrianmatiasdiez/details/recommendations/" rel="noopener">View recommendation on LinkedIn</a>
+            <a href="https://www.linkedin.com/in/alexander-petrov-815a0592/" rel="noopener">Author profile</a>
+          </div>
         </div>
-      </div>
-    </details>
-  </section>
+      </article>
 
-  <section id="projects">
-    <h2>Selected Work &amp; Writing</h2>
-    <div class="grid">
-      <a class="card" href="https://taoaieng.io/pub/infog/triad/" rel="noopener" target="_blank">
-        <div class="card-top">
-          <span class="card-title">The Sovereign Triad: ini, phi, sah</span>
-          <span class="card-meta">taoaieng.io/pub/infog/triad</span>
+      <article class="quote-card">
+        <blockquote>
+          "I had the privilege of witnessing Adrian's meticulous analyses firsthand, and they consistently set a high standard. His code reflects both sharpness and efficiency, demonstrating his exceptional coding abilities. Adrian's ability to swiftly develop an important offline simulator highlights his impressive skills, and his intuition in navigating complex investigations has proven correct time and again."
+        </blockquote>
+        <div class="quote-meta">
+          <strong>Guillem Vidal Fité</strong>
+          <span>Senior Data Scientist · Teammate at Chartboost (Apr 2024)</span>
+          <div class="quote-links">
+            <a href="https://www.linkedin.com/in/adrianmatiasdiez/details/recommendations/" rel="noopener">View recommendation on LinkedIn</a>
+            <a href="https://www.linkedin.com/in/guillemvidalfite/" rel="noopener">Author profile</a>
+          </div>
         </div>
-        <p>Three decoupled open-source Python repositories pointing outward at production ML and agentic engineering under a distill-dont-link architecture: structure (ini), runtime (phi), and judgement (sah).</p>
-        <div class="tags"><span class="tag">Sovereign AI</span><span class="tag">Architecture</span><span class="tag">Open source</span><span class="tag">Agents</span></div>
-      </a>
-
-      <a class="card" href="https://github.com/adrianmatias/phi" rel="noopener" target="_blank">
-        <div class="card-top">
-          <span class="card-title">phi: Open-source agent harness and benchmark</span>
-          <span class="card-meta">github.com/adrianmatias/phi</span>
-        </div>
-        <p>Near-native Python agent harness (2,803-LOC execution kernel, pydantic + rich, zero frameworks): one recursive invoke primitive over an isolated REPL, live AST graph, symbolic error-tail guard, and nine HTTP/CLI backends. Tied #1 of 5 at 5/8 on public Terminal-Bench (n=8, 0 exceptions) at 16% lower cost, #3 of 8 (119/160, tied #1 at 8/8 hard gates) on frozen blind repo audits (R8-J, n=8), with preprint v0.2 and 587 public runs.</p>
-        <div class="tags"><span class="tag">Agent harness</span><span class="tag">LLM-as-a-judge</span><span class="tag">Terminal-Bench</span><span class="tag">Python</span></div>
-      </a>
-
-      <a class="card" href="https://opo.taoaieng.io/" rel="noopener" target="_blank">
-        <div class="card-top">
-          <span class="card-title">opo: Exam preparation product</span>
-          <span class="card-meta">opo.taoaieng.io</span>
-        </div>
-        <p>Live product for three Spanish civil-service exams, built and run alone. Official legislation and past exams are compiled into a cited corpus (no RAG); a diagnostic drives a personalised study plan; Stripe checkout triggers delivery from a self-hosted service with no operator. Each exam is a configuration on one factory; item-bank generation runs as human-gated LangGraph loops; internal tools moved from an MCP server to plain CLI; 14 deterministic CI gates, an end-to-end merge test, and a domain ontology rendered from the code.</p>
-        <div class="tags"><span class="tag">Product</span><span class="tag">Knowledge compilation</span><span class="tag">LangGraph</span><span class="tag">CI gates</span></div>
-      </a>
-
-      <a class="card" href="https://github.com/adrianmatias/ini" rel="noopener" target="_blank">
-        <div class="card-top">
-          <span class="card-title">ini: Agentic engineering standard</span>
-          <span class="card-meta">github.com/adrianmatias/ini</span>
-        </div>
-        <p>Plain-file standard and Python CI harness distilled from opo: domain schemas, OOP modular boundaries, an AST-rendered domain ontology, cross-family review, and 13 witness-proven deterministic gates (<code>--prove</code>).</p>
-        <div class="tags"><span class="tag">DDD / Ontology</span><span class="tag">Typed contracts</span><span class="tag">CI gates</span><span class="tag">Python</span></div>
-      </a>
-
-      <a class="card" href="/pub/">
-        <div class="card-top">
-          <span class="card-title">pub: Essays &amp; technical maps</span>
-          <span class="card-meta">taoaieng.io/pub</span>
-        </div>
-        <p>Self-contained technical writing and sourced maps: <em>The Sovereign Triad</em>, <em>phi: One Recursive Primitive Over a Framework</em>, <em>From Ambiguity to a Trusted AI System</em> (ML and agentic deployment playbook), <em>Closing Doors</em> (out-of-fold agent evaluation), <em>The Next Last Bottleneck</em>, <em>ini</em>, and <em>Closed AI vs. Sovereign AI</em>.</p>
-        <div class="tags"><span class="tag">ML systems</span><span class="tag">Evaluation</span><span class="tag">Sovereign AI</span><span class="tag">Architecture</span></div>
-      </a>
-
-      <a class="card" href="https://github.com/adrianmatias/ml-sandbox/tree/master/ragblog" rel="noopener" target="_blank">
-        <div class="card-top">
-          <span class="card-title">RAG Blog System</span>
-          <span class="card-meta">ml-sandbox/ragblog</span>
-        </div>
-        <p>Local-first RAG over a 15-year archive (52 posts, 904 chunks) on a single 16 GB GPU (Ollama, Qwen3, ChromaDB), evaluated with Ragas against a cloud frontier model.</p>
-        <div class="tags"><span class="tag">RAG</span><span class="tag">Evaluation</span><span class="tag">Local AI</span><span class="tag">Python</span></div>
-      </a>
-
-      <a class="card" href="https://github.com/adrianmatias/sah" rel="noopener" target="_blank">
-        <div class="card-top">
-          <span class="card-title">sah: Engineering-judgement graph</span>
-          <span class="card-meta">github.com/adrianmatias/sah</span>
-        </div>
-        <p>Zero-dependency Markdown and pure-stdlib BM25 claim graph (formerly wit): 129 nodes, 378 typed edges, 65 tensions, 12 question themes, 15 graph gates and 13 code gates queried by agents before open-world decisions.</p>
-        <div class="tags"><span class="tag">Knowledge graph</span><span class="tag">BM25</span><span class="tag">Agents</span><span class="tag">Markdown</span></div>
-      </a>
-
-      <a class="card" href="https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class" rel="noopener" target="_blank">
-        <div class="card-top">
-          <span class="card-title">Credit Card Fraud Classifier</span>
-          <span class="card-meta">ml-sandbox/tx_class</span>
-        </div>
-        <p>Real-time fraud detection API combining CatBoost classification with Isolation Forest anomaly scoring. FastAPI, Docker, RayServe.</p>
-        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Docker</span><span class="tag">Anomaly</span><span class="tag">RayServe</span></div>
-      </a>
-
-      <a class="card" href="https://github.com/adrianmatias/the-real-mle-challenge" rel="noopener" target="_blank">
-        <div class="card-top">
-          <span class="card-title">The Real MLE Challenge</span>
-          <span class="card-meta">github.com/adrianmatias/the-real-mle-challenge</span>
-        </div>
-        <p>Dev-to-production ML refactor: typed schemas, inference pipelines, price-prediction API, Docker, and automated checks.</p>
-        <div class="tags"><span class="tag">MLOps</span><span class="tag">FastAPI</span><span class="tag">Docker</span><span class="tag">Python</span></div>
-      </a>
-
-      <a class="card" href="https://youtube.com/@notTheTaoWithAdrianMatias" rel="noopener" target="_blank">
-        <div class="card-top">
-          <span class="card-title">not the tao: Podcast</span>
-          <span class="card-meta">YouTube</span>
-        </div>
-        <p>Solo series on simplicity, ML systems, local AI, and ontology.</p>
-        <div class="tags"><span class="tag">Podcast</span><span class="tag">ML</span><span class="tag">Ontology</span></div>
-      </a>
+      </article>
     </div>
   </section>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skill-grid">
-      <div class="skill-block">
-        <h4>ML &amp; Deep Learning</h4>
-        <p>PyTorch (transformers, embeddings, autoencoders, transfer learning), LightGBM, CatBoost, TensorFlow Ranking, Bayesian evaluation and bandits, ranking and recommender systems, forecasting, fraud and anomaly detection, active learning, NLP (sentence-transformers, BERT, FAISS)</p>
-      </div>
-      <div class="skill-block">
-        <h4>LLMs &amp; Agentic Systems</h4>
-        <p>Agent harnesses (Python REPL, AST execution graph, composable hooks), structured extraction (Pydantic), quote provenance verification, LLM-as-a-judge benchmarks, rubric-based LLM evaluation, BM25 knowledge graphs, LangGraph, MCP/CLI harnesses, golden sets, hidden-fold benchmarks, local inference (Ollama, llama.cpp, Qwen)</p>
-      </div>
-      <div class="skill-block">
-        <h4>Data &amp; Production Systems</h4>
-        <p>Python, TypeScript (frontend integration), SQL, Scala, PySpark, Databricks, Polars, Dask, ONNX train/serve parity, FastAPI, Ray Serve, PostgreSQL, Elasticsearch, Docker, MLflow, GitHub Actions, AWS (S3, EMR, Athena, SQS, DynamoDB), Azure/AKS</p>
-      </div>
-      <div class="skill-block">
-        <h4>Architecture, Engineering &amp; Delivery</h4>
-        <p>Problem framing, Domain-Driven Design, typed wire contracts, AST-checked ontologies, deterministic CI correctness gates, mutation testing, reproducible pipelines, code review, technical onboarding and knowledge transfer</p>
-      </div>
+  <section id="studio">
+    <span class="sec-label">04 / Products &amp; open source</span>
+    <h2 class="sec-title">Software run in public, and the open-source tools behind it.</h2>
+
+    <div class="subhead">Live products</div>
+    <div class="grid-2">
+      <article class="card">
+        <div class="card-head">
+          <span class="tag sea">Web product · Live</span>
+          <h3>opo · Spanish civil-service exam prep</h3>
+          <span class="cadence">19.90 EUR pay-once packs · opo.taoaieng.io</span>
+        </div>
+        <p>
+          Compiled, cited study packs built from official BOE legislation and historic exams (AGE C2, AGE C1, ADIF) with an evidence-aware diagnostic planner and unattended Stripe-to-delivery fulfilment.
+        </p>
+        <div class="card-foot">
+          <a href="https://opo.taoaieng.io/">Visit opo.taoaieng.io</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <span class="tag sea">Android app · Google Play</span>
+          <h3>Bell · Interval &amp; breath timer</h3>
+          <span class="cadence">Free tier + optional 0.99 EUR one-time Pro unlock</span>
+        </div>
+        <p>
+          Privacy-first interval and breath timer for boxing, HIIT, Tabata, and meditation. No internet permission, no accounts, no analytics (requests only vibration and Google Play Billing for the optional Pro unlock).
+        </p>
+        <div class="card-foot">
+          <a href="https://play.google.com/store/apps/details?id=com.dsp.bell">View on Google Play</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="subhead">Open source · The Sovereign Triad (MIT, local-first, zero vendor lock-in)</div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="card-head">
+          <span class="tag">Structure</span>
+          <h3>ini</h3>
+          <span class="cadence">Deterministic standard &amp; CI gates</span>
+        </div>
+        <p>
+          Plain-file repository standard and Python CI gate harness (contracts, boundaries, complexity, dead code, ontology), with every gate proven able to catch a planted defect.
+        </p>
+        <div class="card-foot">
+          <a href="https://github.com/adrianmatias/ini">GitHub</a>
+          <a href="https://taoaieng.io/pub/infog/ini/">Map</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <span class="tag">Runtime</span>
+          <h3>phi</h3>
+          <span class="cadence">Single-primitive Python agent harness</span>
+        </div>
+        <p>
+          Minimal code-mode harness around one recursive invoke primitive, an isolated Python REPL, live AST execution graph, and multi-provider HTTP/CLI routing.
+        </p>
+        <div class="card-foot">
+          <a href="https://github.com/adrianmatias/phi">GitHub</a>
+          <a href="https://taoaieng.io/pub/essays/phi/">Essay</a>
+          <a href="https://github.com/adrianmatias/phi/tree/main/paper">Preprint</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <span class="tag">Judgment</span>
+          <h3>sah</h3>
+          <span class="cadence">Traversable claim-and-tension graph</span>
+        </div>
+        <p>
+          Zero-dependency Markdown and pure-stdlib BM25 graph of dated engineering claims, principles, and held tensions queried before open-world design choices.
+        </p>
+        <div class="card-foot">
+          <a href="https://github.com/adrianmatias/sah">GitHub</a>
+          <a href="https://taoaieng.io/pub/essays/sah/">Essay</a>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section id="education">
-    <h2>Education &amp; courses</h2>
-    <div class="two">
-      <div class="mini"><strong>MSc Geological Engineering</strong><span>University of Oviedo · 2010-2012</span></div>
-      <div class="mini"><strong>Degree in Mining &amp; Energy Engineering</strong><span>University of León · 2012</span></div>
-      <div class="mini"><strong>BSc Mining Engineering</strong><span>University of León · 2003-2007</span></div>
-      <div class="mini"><strong>Selected courses</strong><span>Coursera / MITx</span>Claude Code: Agentic Coding (2026) · MLOps Specialization · Deep Learning Specialization · Structuring ML Projects · PyTorch Siamese Networks · Spark for Scalable ML · FP in Scala · MITx Analytics Edge &amp; Python CS</div>
+  <section id="shelf">
+    <span class="sec-label">05 / Writing, podcast &amp; CV</span>
+    <h2 class="sec-title">Where the thinking lives in the open.</h2>
+    <div class="grid-2">
+      <article class="card">
+        <div class="card-head">
+          <span class="tag">Public shelf · /pub</span>
+          <h3>Essays, case notes &amp; zoomable maps</h3>
+          <span class="cadence">Static HTML, sourced, MIT · taoaieng.io/pub</span>
+        </div>
+        <p>
+          Long-form technical essays, hands-on case notes from production engagements, and interactive zoomable maps on taking ML from ambiguity to production, sovereign AI, Goodhart drift, and why minimal harnesses outlast heavy agent frameworks.
+        </p>
+        <div class="card-foot">
+          <a href="https://taoaieng.io/pub/">Browse /pub</a>
+          <a href="https://taoaieng.io/pub/infog/triad/">Triad map</a>
+          <a href="https://taoaieng.io/pub/essays/ambiguity-to-production/">Deployment playbook</a>
+          <a href="https://taoaieng.io/principles/">Principles</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <span class="tag">Video podcast · YouTube</span>
+          <h3>not the tao with Adrian Matias</h3>
+          <span class="cadence">Live repo walkthroughs &amp; The ML Manifesto</span>
+        </div>
+        <p>
+          Unscripted technical episodes questioning default ML and AI assumptions, walking directly through real repositories, local-first setups, transfer learning, and building by removal.
+        </p>
+        <div class="card-foot">
+          <a href="https://youtube.com/@notTheTaoWithAdrianMatias" rel="noopener">Watch on YouTube</a>
+          <a href="https://taoaieng.io/pub/archive/youtube/">Episode index</a>
+        </div>
+      </article>
+    </div>
+    <div class="note-bar">
+      <strong>Full record:</strong> Read the complete employment history, skills, and education on the <a href="https://taoaieng.io/cv/">web CV (/cv)</a> or download the <a href="https://taoaieng.io/adrian_matias_cv.pdf">PDF CV</a>.
     </div>
   </section>
+
+  <div class="uppercut" aria-label="Closing principle">
+    <div class="uppercut-box">
+      <blockquote>
+        "Data science opens doors. Machine learning engineering closes almost all of them."
+      </blockquote>
+      <cite>Adrian Matias · <a href="https://taoaieng.io/pub/infog/closing-doors/">Closing Doors (/pub)</a></cite>
+    </div>
+  </div>
 
   <section id="contact">
-    <h2>Contact</h2>
-    <p class="lead">
-      Open to senior ML engineering, applied AI, and agentic systems roles.
-      Remote from León, Spain.
-    </p>
-    <div class="btn-row">
-      <a class="btn" href="mailto:aadrian.mat@gmail.com">Email</a>
-      <a class="btn ghost" href="https://linkedin.com/in/adrianmatiasdiez" rel="noopener">LinkedIn</a>
-      <a class="btn ghost" href="https://github.com/adrianmatias" rel="noopener">GitHub</a>
-      <a class="btn ghost" href="adrian_matias_cv.pdf">PDF CV</a>
+    <span class="sec-label">06 / Contact &amp; booking</span>
+    <h2 class="sec-title">Book a 25-minute call or send a short note.</h2>
+    <div class="contact-grid">
+      <div class="contact-copy">
+        <p>
+          <strong>Available immediately.</strong> Send a short note about the system or decision in front of you, with two or three windows that suit you (CET). I reply within one business day with a Google Calendar invite and Google Meet link, or a plain yes/no on fit.
+        </p>
+        <p>
+          Prefer to write first? Start with two lines. NDA can be signed before you share repository names, architecture diagrams, or data samples.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <a class="btn btn-primary" data-book href="#contact">Request a 25-min slot</a>
+        </div>
+        <div class="email-row">
+          <a class="email-addr" href="mailto:mat@taoaieng.io">mat@taoaieng.io</a>
+          <button type="button" class="copy-btn" id="copyEmail">copy email</button>
+        </div>
+        <div class="quiet-links">
+          <a href="https://www.linkedin.com/in/adrianmatiasdiez/" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/adrianmatias" rel="noopener">GitHub</a>
+          <a href="https://x.com/adrian2mat" rel="noopener">X</a>
+          <a href="https://youtube.com/@notTheTaoWithAdrianMatias" rel="noopener">Podcast</a>
+          <a href="https://taoaieng.io/pub/">/pub</a>
+          <a href="https://taoaieng.io/adrian_matias_cv.pdf">CV (PDF)</a>
+          <a href="/llms.txt">llms.txt</a>
+        </div>
+      </div>
+
+      <form class="brief-card" id="briefForm">
+        <h3>Draft a note or call request (opens your mail client)</h3>
+        <div class="field">
+          <label for="engagement">Closest fit</label>
+          <select id="engagement" name="engagement">
+            <option value="Technical Audit &amp; Framing (EUR 3,500 fixed)">Technical Audit &amp; Framing (€3,500 fixed)</option>
+            <option value="Hands-On Build or Rescue (EUR 3,000/week fixed scope, from EUR 12,000)">Hands-On Build or Rescue (from €12,000 fixed scope)</option>
+            <option value="Fractional Principal (EUR 600/day on committed days)">Fractional Principal (€600/day, 1 or 2 days/week)</option>
+            <option value="25-minute technical call first (unsure yet)">25-minute technical call first (unsure yet)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="problem">1. What system or decision are you working on?</label>
+          <textarea id="problem" name="problem" placeholder="Brief summary of the ML/AI system, pipeline, or bottleneck."></textarea>
+        </div>
+        <div class="field">
+          <label for="slot">2. Preferred 25-minute call windows (CET) and your role</label>
+          <textarea id="slot" name="slot" placeholder="Example: Wed or Thu between 10:00 and 13:00 CET, or Fri afternoon. Role: CTO / VP Eng."></textarea>
+        </div>
+        <div class="brief-actions">
+          <button type="submit" class="btn btn-primary">Open in email client</button>
+          <span class="brief-note">Opens your own email client. Nothing is stored here.</span>
+        </div>
+      </form>
     </div>
   </section>
+</main>
 
-  <footer>
-    <p>taoaieng.io · web CV and downloadable PDF</p>
-    <p><a href="mailto:aadrian.mat@gmail.com">aadrian.mat@gmail.com</a> · León, Spain</p>
-  </footer>
-</div>
+<footer>
+  <div class="wrap foot-inner">
+    <span>tao · ai · eng · Adrian Matias · León, Spain (CET) · Remote · Zero trackers, one small script.</span>
+    <div class="foot-links">
+      <a href="https://taoaieng.io/pub/">/pub</a>
+      <a href="https://taoaieng.io/principles/">/principles</a>
+      <a href="/vendor/">/vendor</a>
+      <a href="https://taoaieng.io/cv/">/cv</a>
+      <a href="/llms.txt">/llms.txt</a>
+    </div>
+  </div>
+</footer>
 
 <script>
 (function () {
-  const nav = document.getElementById('nav');
-  const toggle = document.getElementById('navToggle');
-  const links = document.getElementById('navLinks');
-  const blocks = () => document.querySelectorAll('details.block');
+  // Optional self-serve scheduling link (Cal.com, Calendly, or Google Calendar appointment schedule).
+  // Paste the URL below and every [data-book] button opens it directly in a new tab.
+  var BOOKING_URL = "";
 
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 8);
-  }, { passive: true });
-
-  toggle.addEventListener('click', () => links.classList.toggle('open'));
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
-
-  const exp = document.getElementById('expandAll');
-  const col = document.getElementById('collapseAll');
-  function setOpen(v) {
-    blocks().forEach(d => { d.open = v; });
-    exp.classList.toggle('on', v);
-    col.classList.toggle('on', !v);
+  var root = document.documentElement;
+  var toggle = document.getElementById('themeToggle');
+  var saved = null;
+  try { saved = localStorage.getItem('tao_theme'); } catch (e) {}
+  if (saved === 'light') {
+    root.setAttribute('data-theme', 'light');
+    toggle.textContent = 'dark';
   }
-  exp.addEventListener('click', () => setOpen(true));
-  col.addEventListener('click', () => setOpen(false));
-
-  // active section highlight
-  const secs = [...document.querySelectorAll('section[id]')];
-  const navAs = [...links.querySelectorAll('a[href^="#"]')];
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
-      const id = e.target.id;
-      navAs.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+  if (toggle) {
+    toggle.addEventListener('click', function () {
+      var isLight = root.getAttribute('data-theme') === 'light';
+      if (isLight) {
+        root.removeAttribute('data-theme');
+        toggle.textContent = 'light';
+        try { localStorage.setItem('tao_theme', 'dark'); } catch (e) {}
+      } else {
+        root.setAttribute('data-theme', 'light');
+        toggle.textContent = 'dark';
+        try { localStorage.setItem('tao_theme', 'light'); } catch (e) {}
+      }
     });
-  }, { rootMargin: '-40% 0px -50% 0px', threshold: 0 });
-  secs.forEach(s => io.observe(s));
+  }
+
+  var bookBtns = document.querySelectorAll('[data-book]');
+  for (var i = 0; i < bookBtns.length; i++) {
+    if (BOOKING_URL) {
+      bookBtns[i].setAttribute('href', BOOKING_URL);
+      bookBtns[i].setAttribute('target', '_blank');
+      bookBtns[i].setAttribute('rel', 'noopener');
+    } else {
+      bookBtns[i].addEventListener('click', function (ev) {
+        ev.preventDefault();
+        var contact = document.getElementById('contact');
+        if (contact) contact.scrollIntoView({ behavior: 'smooth' });
+        var slot = document.getElementById('slot');
+        if (slot) setTimeout(function () { slot.focus(); }, 350);
+      });
+    }
+  }
+
+  var copyBtn = document.getElementById('copyEmail');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('mat@taoaieng.io').then(function () {
+          copyBtn.textContent = 'copied';
+          setTimeout(function () { copyBtn.textContent = 'copy email'; }, 1800);
+        });
+      }
+    });
+  }
+
+  var form = document.getElementById('briefForm');
+  if (form) {
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var eng = document.getElementById('engagement').value;
+      var prob = document.getElementById('problem').value.trim();
+      var slot = document.getElementById('slot').value.trim();
+      var subject = encodeURIComponent('[taoaieng] ' + eng);
+      var body = encodeURIComponent(
+        'Engagement: ' + eng + '\n\n' +
+        'System / problem:\n' + (prob || '(describe briefly)') + '\n\n' +
+        'Preferred 25-min call window (CET):\n' + (slot || '(my availability)') + '\n'
+      );
+      window.location.href = 'mailto:mat@taoaieng.io?subject=' + subject + '&body=' + body;
+    });
+  }
 })();
 </script>
 </body>

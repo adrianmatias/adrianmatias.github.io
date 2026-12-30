@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taoaieng.io/sitemap.xml
+Sitemap: https://taoaieng.io/pub/sitemap.xml
+# LLM entry index: https://taoaieng.io/llms.txt

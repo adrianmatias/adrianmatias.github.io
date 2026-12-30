@@ -1,40 +1,19 @@
 # adrianmatias.github.io
 
-Personal site / online CV for **Adrian Matias** — Senior AI Engineer.
+Umbrella site and CV for **Adrian Matias** hosted at [taoaieng.io](https://taoaieng.io/).
 
-Live: https://adrianmatias.github.io/
-
-## Contents
-
-| File | Role |
-|------|------|
-| `index.html` | Dark, single-file CV + portfolio (no build step) |
-| `adrian_matias_cv.pdf` | Printable CV, linked from the site |
-| `cv.pdf` | Same file, kept for links already shared |
-| `cv.md` | Markdown source of the CV |
-| `md2html.py`, `build.sh` | Build the PDF from `cv.md` (python3 + chromium) |
-
-## Design
-
-- Zero runtime dependencies (inline CSS/JS only)
-- Hierarchical detail: experience blocks expand/collapse
-- Dark theme, sticky nav, mobile menu
-- Same narrative as the PDF CV (Sr AI Eng / VET at a Big Four firm / GenAI)
-
-## Local preview
-
-```bash
-cd ~/pro/adrianmatias.github.io
-python3 -m http.server 8765
-```
+- `/` (`index.html`) — main umbrella: consulting (fees, booking, data/IP privacy), background, products & open source, writing & podcast
+- `/cv/` (`cv/index.html`) — web CV generated from `cv.md` by `./build.sh`
+- `/vendor/` (`vendor/index.html`) — printable vendor, IP and data-privacy brief with sample audit report outline
+- `/principles/` — working principles
+- `/adrian_matias_cv.pdf` and `/cv.pdf` — PDF CV built from `cv.md` (kept at root so existing links never break)
+- `/llms.txt`, `/sitemap.xml`, `/robots.txt` — LLM and crawler discovery
+- `/pub/` — served by the sibling repo `adrianmatias/pub` (GitHub Pages project site under `taoaieng.io/pub/`)
 
 ## Update flow
 
-1. Edit `cv.md`
-2. `./build.sh` (writes `adrian_matias_cv.pdf` and `cv.pdf`; check it is still 3 pages)
-3. Sync the bullets into `index.html`
-4. Commit and push `master` (GitHub Pages from root)
+- Umbrella home: edit `index.html` (and `llms.txt` / `sitemap.xml` if links or terms change).
+- CV: edit `cv.md` and run `./build.sh`, which rebuilds `adrian_matias_cv.pdf`, `cv.pdf`, and `cv/index.html` from one source. Check `Pages:` stays at 3 or fewer.
+- Booking link: set `BOOKING_URL` near the top of the `<script>` block in `index.html` to your Cal.com, Calendly, or Google Calendar appointment schedule URL; every `[data-book]` button then opens it in a new tab.
 
-## License
-
-MIT (see [LICENSE](LICENSE)).
+Commit and push `master` (GitHub Pages serves from root).
