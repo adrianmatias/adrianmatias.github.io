@@ -2,185 +2,618 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<link rel="icon" href="/favicon.ico">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CV · Adrian Matias</title>
-<meta name="description" content="Full curriculum vitae of Adrian Matias, independent ML and AI systems engineer.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="../favicon.ico">
+<meta name="description" content="Adrian Matias - Machine Learning &amp; AI Engineer. Production ML, the Sovereign Triad (ini, phi, sah), and reproducible evaluation. León, Spain, remote.">
+<meta name="theme-color" content="#0a0a0a">
+<title>CV · Adrian Matias - Machine Learning &amp; AI Engineer</title>
 <link rel="canonical" href="https://taoaieng.io/cv/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="CV · Adrian Matias - Machine Learning &amp; AI Engineer">
+<meta property="og:description" content="Interactive CV of Adrian Matias: production ML, agentic systems and the open-source Sovereign Triad. Static PDF available for download.">
+<meta property="og:url" content="https://taoaieng.io/cv/">
+<meta property="og:image" content="https://taoaieng.io/og.png">
 <style>
-  @page { size: A4; margin: 1.5cm 1.7cm 1.4cm 1.7cm; }
-  @media print { body { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-    font-size: 10.5pt; line-height: 1.48; color: #1a1a1a;
+  :root {
+    --bg: #0a0a0a;
+    --fg: #e8e6e3;
+    --muted: #8a8680;
+    --dim: #5c5955;
+    --accent: #c9a227;
+    --accent-dim: #8a7020;
+    --accent-soft: rgba(201, 162, 39, 0.12);
+    --border: #1e1e1e;
+    --card: #111111;
+    --card-hover: #161616;
+    --font: "Segoe UI", system-ui, -apple-system, sans-serif;
+    --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+    --max: 820px;
+    --ease: cubic-bezier(.2,.7,.2,1);
   }
-  .pgbr { page-break-before: always; }
-  h1 { font-size: 21pt; font-weight: 700; letter-spacing: 2pt; color: #2c3e50;
-       text-align: center; text-transform: uppercase; margin: 0 0 4pt 0; }
-  h2 { font-size: 9.5pt; font-weight: 700; text-transform: uppercase;
-       letter-spacing: 1.2pt; color: #2c3e50; border-bottom: 1pt solid #2c3e50;
-       padding-bottom: 2pt; margin: 10pt 0 6pt 0; }
-  h3 { font-size: 10pt; font-weight: 700; color: #1a1a1a; margin: 8pt 0 1pt 0; }
-  h4 { font-size: 8pt; font-weight: 700; color: #555; text-transform: uppercase;
-       letter-spacing: 0.5pt; margin: 6pt 0 2pt 0; }
-  h2:first-of-type { margin-top: 0; }
-  p { font-size: 9pt; margin-bottom: 4pt; color: #333; }
-  p.subtitle { text-align: center; font-size: 8.5pt; color: #555; margin-bottom: 2pt; }
-  p.subtitle a { color: #2c3e50; text-decoration: none; }
-  p.subtitle2 { text-align: center; font-size: 8pt; color: #777; margin-bottom: 10pt; }
-  strong { color: #1a1a1a; }
-  a { color: #2c3e50; text-decoration: none; }
-  hr { border: none; border-top: 1pt solid #ddd; margin: 8pt 0; }
-  ul { list-style: none; padding-left: 0; font-size: 8.5pt; margin-bottom: 6pt; }
-  ul li { position: relative; padding-left: 9pt; margin-bottom: 1.5pt; }
-  ul li::before { content: "▸"; position: absolute; left: 0; color: #2c3e50; font-size: 6.5pt; }
-  table { width: 100%; border-collapse: collapse; font-size: 8.5pt; margin-bottom: 6pt; }
-  td { vertical-align: top; padding: 2pt 10pt 2pt 0; }
-  td p, td ul { margin-bottom: 1pt; font-size: 8pt; }
-  td ul { margin-bottom: 0; }
-  td strong { font-size: 8.5pt; }
-  .profile p { text-align: justify; font-size: 9pt; line-height: 1.48; }
-  .ref { text-align: center; font-size: 8pt; color: #999; font-style: italic; margin-top: 8pt; }
-  .role-meta { font-size: 8.5pt; margin-bottom: 2pt; }
-  .role-meta strong { color: #2c3e50; font-weight: 600; }
-  .role-meta em { font-size: 8pt; color: #888; }
-  .role-desc { font-size: 8.5pt; color: #444; margin-bottom: 4pt; }
-  .role-sub { font-size: 8pt; font-weight: 700; color: #555; text-transform: uppercase;
-              letter-spacing: 0.5pt; margin: 5pt 0 2pt 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; transition: color .15s var(--ease); }
+  a:hover { color: #e0bc45; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
 
-html, body { background: #ffffff; color: #1a1a1a; }
-.topbar { max-width: 19.6cm; margin: 0 auto; padding: 16px 8px 8px; font: 13px system-ui, sans-serif; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.topbar a { color: #2c3e50; text-decoration: none; border-bottom: 1px solid #b8c2cc; }
+  /* top nav */
+  .nav {
+    position: sticky; top: 0; z-index: 40;
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    background: rgba(10,10,10,.82);
+    border-bottom: 1px solid transparent;
+    transition: border-color .2s;
+  }
+  .nav.scrolled { border-color: var(--border); }
+  .nav-inner {
+    max-width: var(--max); margin: 0 auto; padding: 12px 22px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .nav-brand { font-weight: 700; letter-spacing: .04em; color: var(--fg); font-size: .92rem; }
+  .nav-brand:hover { color: var(--accent); text-decoration: none; }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .78rem; font-family: var(--mono); }
+  .nav-links a { color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  .nav-links a:hover, .nav-links a.active { color: var(--accent); text-decoration: none; }
+  .nav-toggle {
+    display: none; background: none; border: 1px solid var(--border);
+    color: var(--fg); padding: 6px 10px; border-radius: 4px; font-family: var(--mono); font-size: .75rem; cursor: pointer;
+  }
+
+  /* hero */
+  header.hero { padding: 56px 0 36px; border-bottom: 1px solid var(--border); }
+  .eyebrow {
+    font-family: var(--mono); font-size: .72rem; color: var(--accent);
+    letter-spacing: .14em; text-transform: uppercase; margin-bottom: 14px;
+  }
+  header h1 {
+    font-size: clamp(2rem, 5vw, 2.6rem); font-weight: 700;
+    letter-spacing: -.03em; line-height: 1.1; margin-bottom: 10px;
+  }
+  .subtitle { color: var(--muted); font-size: 1.05rem; margin-bottom: 18px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+  .chip {
+    font-family: var(--mono); font-size: .72rem; color: var(--muted);
+    border: 1px solid var(--border); background: var(--card);
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .links { display: flex; flex-wrap: wrap; gap: 10px 16px; font-size: .88rem; }
+  .links a {
+    color: var(--fg); border-bottom: 1px solid var(--border); padding-bottom: 1px;
+  }
+  .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+  /* sections */
+  section { padding: 44px 0; border-bottom: 1px solid var(--border); }
+  section:last-of-type { border-bottom: none; }
+  h2 {
+    font-size: .85rem; font-weight: 700; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--fg); margin-bottom: 18px;
+    display: flex; align-items: baseline; gap: 12px;
+  }
+  h2::after {
+    content: ""; flex: 1; height: 1px; background: var(--border); position: relative; top: -2px;
+  }
+  h3 { font-size: 1.02rem; font-weight: 600; color: var(--fg); margin: 0 0 6px; }
+  p { color: var(--muted); margin-bottom: 12px; }
+  p.lead { color: var(--fg); font-size: 1.02rem; line-height: 1.7; }
+  p:last-child { margin-bottom: 0; }
+
+  /* detail disclosure */
+  details.block {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; margin-bottom: 12px; overflow: hidden;
+    transition: border-color .2s var(--ease), background .2s var(--ease);
+  }
+  details.block:hover { border-color: #2a2a2a; background: var(--card-hover); }
+  details.block[open] { border-color: var(--accent-dim); }
+  details.block > summary {
+    list-style: none; cursor: pointer; padding: 16px 18px;
+    display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; align-items: start;
+    user-select: none;
+  }
+  details.block > summary::-webkit-details-marker { display: none; }
+  details.block > summary .role-title { font-weight: 600; color: var(--fg); font-size: 1rem; }
+  details.block > summary .role-meta {
+    font-family: var(--mono); font-size: .72rem; color: var(--dim); grid-column: 1;
+  }
+  details.block > summary .hint {
+    font-family: var(--mono); font-size: .68rem; color: var(--dim);
+    letter-spacing: .06em; text-transform: uppercase; align-self: center;
+    transition: color .15s;
+  }
+  details.block[open] > summary .hint { color: var(--accent); }
+  details.block > summary .hint::before { content: "+ "; }
+  details.block[open] > summary .hint::before { content: "– "; }
+  .detail-body { padding: 0 18px 18px; border-top: 1px solid var(--border); }
+  .detail-body > :first-child { margin-top: 14px; }
+  .detail-body ul { list-style: none; margin: 10px 0 0; }
+  .detail-body li {
+    position: relative; padding-left: 14px; margin-bottom: 7px;
+    font-size: .92rem; color: var(--muted);
+  }
+  .detail-body li::before {
+    content: "▸"; position: absolute; left: 0; color: var(--accent-dim); font-size: .7rem; top: 3px;
+  }
+  .detail-label {
+    font-family: var(--mono); font-size: .68rem; letter-spacing: .1em;
+    text-transform: uppercase; color: var(--dim); margin: 14px 0 6px;
+  }
+
+  /* projects */
+  .grid { display: grid; gap: 12px; }
+  .card {
+    display: block; background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 18px; transition: border-color .2s var(--ease), transform .2s var(--ease);
+    color: inherit;
+  }
+  a.card:hover { border-color: var(--accent-dim); text-decoration: none; transform: translateY(-1px); }
+  .card-top { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; margin-bottom: 8px; }
+  .card-title { font-weight: 600; color: var(--fg); }
+  .card-meta { font-family: var(--mono); font-size: .7rem; color: var(--dim); }
+  .card p { font-size: .9rem; margin: 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .tag {
+    font-family: var(--mono); font-size: .68rem; color: var(--muted);
+    background: var(--bg); border: 1px solid var(--border);
+    padding: 2px 8px; border-radius: 4px;
+  }
+
+  /* skills */
+  .skill-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  }
+  .skill-block {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 14px 16px;
+  }
+  .skill-block h4 {
+    font-family: var(--mono); font-size: .68rem; letter-spacing: .1em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 8px;
+  }
+  .skill-block p { font-size: .86rem; margin: 0; line-height: 1.55; }
+
+  /* two col compact */
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+  .mini {
+    font-size: .88rem; color: var(--muted); padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .mini strong { color: var(--fg); display: block; font-size: .92rem; }
+  .mini span { font-family: var(--mono); font-size: .7rem; color: var(--dim); }
+
+  .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .btn {
+    display: inline-block; padding: 9px 16px;
+    border: 1px solid var(--accent); color: var(--accent);
+    font-family: var(--mono); font-size: .78rem; border-radius: 4px;
+    transition: background .15s, color .15s;
+  }
+  .btn:hover { background: var(--accent); color: var(--bg); text-decoration: none; }
+  .btn.ghost { border-color: var(--border); color: var(--muted); }
+  .btn.ghost:hover { border-color: var(--accent); color: var(--accent); background: transparent; }
+
+  .epigraph {
+    margin: 28px 0 0; padding: 18px 20px;
+    border-left: 3px solid var(--accent-dim);
+    background: var(--card); color: var(--muted);
+    font-style: italic; font-size: .92rem; line-height: 1.7;
+  }
+
+  footer {
+    padding: 36px 0 56px; text-align: center;
+    font-size: .8rem; color: var(--dim); font-family: var(--mono);
+  }
+  footer a { color: var(--muted); }
+
+  /* expand all control */
+  .level-bar {
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    margin-bottom: 16px; font-family: var(--mono); font-size: .72rem; color: var(--dim);
+  }
+  .level-bar button {
+    background: var(--card); border: 1px solid var(--border); color: var(--muted);
+    font-family: inherit; font-size: inherit; padding: 4px 10px; border-radius: 4px;
+    cursor: pointer; transition: border-color .15s, color .15s;
+  }
+  .level-bar button:hover, .level-bar button.on {
+    border-color: var(--accent-dim); color: var(--accent);
+  }
+
+  @media (max-width: 680px) {
+    .skill-grid, .two { grid-template-columns: 1fr; }
+    .nav-toggle { display: block; }
+    .nav-links {
+      display: none; position: absolute; left: 0; right: 0; top: 100%;
+      background: rgba(10,10,10,.96); border-bottom: 1px solid var(--border);
+      padding: 12px 22px 16px; flex-direction: column; gap: 10px;
+    }
+    .nav-links.open { display: flex; }
+    header.hero { padding-top: 36px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
 </style>
 </head>
 <body>
-<div class="topbar">
-  <span><a href="../">&larr; taoaieng.io (Home &amp; Consulting)</a></span>
-  <span><a href="../adrian_matias_cv.pdf" download>Download PDF CV</a> &nbsp;·&nbsp; <a href="/principles/">Principles</a> &nbsp;·&nbsp; <a href="/pub/">Writing (/pub)</a></span>
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#top">Adrian Matias</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">menu</button>
+    <div class="nav-links" id="navLinks">
+      <a href="../">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="/pub/">Writing</a>
+      <a href="/principles/">Principles</a>
+      <a href="../adrian_matias_cv.pdf" download="adrian_matias_cv.pdf">PDF</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap" id="top">
+  <header class="hero">
+    <div class="eyebrow">Senior ML &amp; AI Engineer · León, Spain · Remote</div>
+    <h1>Adrian Matias</h1>
+    <p class="subtitle">Problem framing · Production ML · Domain-driven AI &amp; evaluation</p>
+    <div class="chips">
+      <span class="chip">Python · PyTorch · Spark/Databricks</span>
+      <span class="chip">LLMs · RAG · Agents</span>
+      <span class="chip">Domain schemas · Eval · MLOps</span>
+      <span class="chip">11 years</span>
+    </div>
+    <div class="links">
+      <a href="mailto:mat@taoaieng.io">mat@taoaieng.io</a>
+      <a href="https://linkedin.com/in/adrianmatiasdiez" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/adrianmatias" rel="noopener">GitHub</a>
+      <a href="/pub/">Writing (/pub)</a>
+      <a href="/principles/">Principles</a>
+      <a href="https://youtube.com/@notTheTaoWithAdrianMatias" rel="noopener">Podcast</a>
+      <a href="https://x.com/adrian2mat" rel="noopener">X</a>
+      <a href="../adrian_matias_cv.pdf" download="adrian_matias_cv.pdf">CV (PDF)</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="lead">
+      Machine Learning and AI Engineer with 11 years of experience deciding what correct means before building: turning ambiguous business problems into lean software that teams can measure, verify, and run in production. Builds the open-source <a href="https://taoaieng.io/pub/infog/triad/">Sovereign Triad (ini, phi, sah)</a> for AI engineering: structured LLM extraction, Pydantic contracts, deterministic CI gates, custom agent harnesses, and reproducible evaluation.
+    </p>
+    <p>
+      A decade of production ML includes install modeling as DS Technical Lead at Appodeal (about 30% better eCPI in a 2025 Q2 training-window ablation), a client fraud rescue and real-time card-fraud pipeline at Quant AI Lab, and ad ranking at Chartboost. Works directly with clients and executives across consulting, CTO reporting, and freelance delivery; operates a solo AI product (opo) and communicates technical work through teaching, essays, and a solo podcast.
+    </p>
+    <div class="epigraph">
+      Working principle: remove what is not essential.
+    </div>
+    <div class="btn-row">
+      <a class="btn" href="../adrian_matias_cv.pdf" download="adrian_matias_cv.pdf">Download PDF CV</a>
+      <a class="btn ghost" href="/pub/">Read writing &amp; maps</a>
+      <a class="btn ghost" href="#experience">Experience</a>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="level-bar">
+      <span>detail</span>
+      <button type="button" id="expandAll" class="on">expanded</button>
+      <button type="button" id="collapseAll">summary</button>
+    </div>
+
+    <details class="block" open>
+      <summary>
+        <span class="role-title">Senior AI Engineer</span>
+        <span class="hint">detail</span>
+        <span class="role-meta">Big Four firm (via Cavendish) · León, Remote · May 2026 - Sep 2026</span>
+      </summary>
+      <div class="detail-body">
+        <p>One of three senior AI engineers on VET, an internal enterprise software vendor-evaluation platform combining unstructured document ingestion and domain-expert scoring workshops.</p>
+        <div class="detail-label">Key contributions</div>
+        <ul>
+          <li>Contributed to declarative Pydantic output contracts and post-call quote provenance verification over full vendor document context, declining a RAG layer where full text fit inside the prompt budget.</li>
+          <li>Built the Mode 1 workshop-scoring lane: domain-expert workbook parser, vendor matching, band placement, deterministic human-score rollup replacing model scores, and evaluator-divergence summaries; excluded No-Supporting-Data entries from deterministic weighted averages.</li>
+          <li>Anchored business requirements as verifiable repository contracts and added PR-enforced CI gates (contract alias checks, complexity and coverage checks, mutation pilot) to prevent specification drift across AI-assisted development.</li>
+          <li>Shipped in small reviewable PRs with per-tier AI coding cost tracking, reviewing roughly half of teammates' pull requests.</li>
+          <li>Worked on the backend against VET's TypeScript-based frontend, where the typed Pydantic contracts and per-component surface checks aligned with the frontend types.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="block" open>
+      <summary>
+        <span class="role-title">Data Scientist → DS Technical Lead</span>
+        <span class="hint">detail</span>
+        <span class="role-meta">Appodeal · León, Remote · Dec 2024 - Jan 2026</span>
+      </summary>
+      <div class="detail-body">
+        <p>Install-prediction systems for mobile user acquisition: owned the click-install model line from April 2025 and promoted to DS Technical Lead in December 2025.</p>
+        <div class="detail-label">Key contributions</div>
+        <ul>
+          <li>Unified fragmented per-advertiser and per-platform install models into one custom PyTorch attention/transformer architecture over 90-day event history across Android CPI and iOS, delivering about 30% better eCPI in 2025 Q2 (verified via training-window ablation); also cut the Databricks Spark feature pipeline from about 10 hours to two and a half hours.</li>
+          <li>Designed the model around composable projections (feature groups, user embeddings, and frozen affinity-tower tokens entering the transformer) so new data sources integrate as new tokens.</li>
+          <li>Built a Bayesian Gamma/Beta evaluation framework and staged Challenger/Champion promotion protocol to compare candidates on expected business outcomes and risk spread under sparse rewards.</li>
+          <li>Built advertiser cold-start onboarding via cold-advertiser masking ablations and a frozen affinity-tower transfer pilot that lowered eCPI by about a fifth and roughly doubled installs with tighter calibration (controlled single-advertiser pilot).</li>
+          <li>Diagnosed offline/online train-serve parity skew between Databricks Python training and the Rust ONNX serving path via impression-replay validation and automated parity tests.</li>
+          <li>Onboarded junior and senior new hires through recorded technical sessions (AdTech ecosystem, install model and transformer migration, data/feature/deployment pipelines, relationship with win-rate and revenue models, and live test-campaign experimentation) and authored reusable Confluence/wiki onboarding checklist plans.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="block" open>
+      <summary>
+        <span class="role-title">Senior Data Scientist</span>
+        <span class="hint">detail</span>
+        <span class="role-meta">Quant AI Lab · León, Remote · Jul 2024 - Dec 2024</span>
+      </summary>
+      <div class="detail-body">
+        <p>Applied ML delivery, technical scoping, stakeholder alignment, and model productivization for client projects.</p>
+        <div class="detail-label">Key contributions</div>
+        <ul>
+          <li>Co-led with a teammate the rescue of an underperforming client utility-fraud detection and ranking system: fixed data-ingestion, feature-engineering, and AWS EMR/Spark/Athena/S3 pipeline defects, trained a CatBoost ranker (89% out-of-time test AUC-ROC over a 4-month holdout, with confirmed field-inspection hit rate improving from 63% to 84% across roughly 350 inspections vs the prior ensemble), and built supervised residual error inspection isolating a live train/serve feature skew.</li>
+          <li>Built a real-time credit card fraud classifier combining a PyTorch deep autoencoder (HashingVectorizer count features and reconstruction error as anomaly signal) with LightGBM on Dask and FastAPI/Docker/Ray Serve for a client project (separate public sample pipeline with CatBoost and Isolation Forest at <a href="https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class" rel="noopener">ml-sandbox/tx_class</a>).</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="block">
+      <summary>
+        <span class="role-title">Senior Data Scientist</span>
+        <span class="hint">detail</span>
+        <span class="role-meta">Chartboost · León, Remote · Jun 2023 - Jun 2024</span>
+      </summary>
+      <div class="detail-body">
+        <p>Ad ranking, evaluation, and recommender systems on the DSP Ad &amp; Creative Ranking team.</p>
+        <div class="detail-label">Key contributions</div>
+        <ul>
+          <li>Prototyped a two-tower creative ranking model in TensorFlow Ranking and TensorFlow Recommenders and helped shape ad-ranking, Bayesian bandit evaluation, and recommender-system designs.</li>
+          <li>Proposed and implemented an offline bandit simulator using past and future installs under simulated impression exploration and exploitation, and proposed policy-siloed histories to avoid mixing arm exploration across online experiments.</li>
+          <li>Onboarded junior and senior new hires onto the DSP ranking stack and experimentation workflows.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="block">
+      <summary>
+        <span class="role-title">Machine Learning Engineer</span>
+        <span class="hint">detail</span>
+        <span class="role-meta">RavenPack · León, Remote · Mar 2022 - Jan 2023</span>
+      </summary>
+      <div class="detail-body">
+        <p>Text analytics, NLU, and semantic search over large-scale financial news; MLOps and reproducibility.</p>
+        <div class="detail-label">Key contributions</div>
+        <ul>
+          <li>Owned and validated the few-shot personalized search system handed over by the outgoing ML lead (accountable for evaluation feedback loops and production readiness), proposing a decoupled simplification using pretrained sentence-transformers and cosine similarity over accepted and rejected feedback.</li>
+          <li>Co-owned document similarity: designed self-supervised disturbance datasets, sentence-transformers embedding pipelines, and a golden-set retrieval/ranking evaluation harness (mAP@k, NDCG, Spearman) on DVC and ZenML.</li>
+          <li>Built an active-learning proof of concept for learning-to-rank (LightGBM LambdaRank, uncertainty sampling, GroupKFold query-id leakage guards) measuring NDCG@10 gain per acquired label against random baselines.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="block">
+      <summary>
+        <span class="role-title">Earlier roles &amp; freelance</span>
+        <span class="hint">detail</span>
+        <span class="role-meta">2007 - Present · fintech, banking, telecom risk, attribution, forecasting, site engineering, teaching</span>
+      </summary>
+      <div class="detail-body">
+        <div class="two">
+          <div class="mini"><strong>Numbrs</strong> · <em>Machine Learning Engineer</em><span>Aug 2020 - Oct 2021</span>Reporting to the CTO, took ownership of the ML products built by a team of three data scientists: transaction categorization with deep learning and active learning, shadow validation, and multi-country rollout.</div>
+          <div class="mini"><strong>Stratio BD</strong> · <em>Data Scientist</em><span>Aug 2019 - Aug 2020</span>Consulting projects for banking and energy clients: propensity and churn pipelines on Spark; joint work on BERT and graph enterprise email segmentation; Elasticsearch/Flask service.</div>
+          <div class="mini"><strong>DOCOMO Digital</strong> · <em>Data Scientist</em><span>Apr 2017 - Aug 2019</span>Unsupervised fraud detection (behaviour clustering, outlier scoring) and contribution to default-payment scoring on Scala/Spark.</div>
+          <div class="mini"><strong>Digilant</strong> · <em>Machine Learning Engineer</em><span>Jun 2015 - Apr 2017</span>Lead author on Shapley-value multi-touch attribution; Consumer Persona modelling on Scala/Spark, Redshift, and AWS.</div>
+          <div class="mini"><strong>Engineering &amp; Teaching</strong><span>2007 - 2021</span>Tunnel Site Engineer at Obras Subterráneas (2007-2009): NATM rail tunnels on EUR 40-80M projects; site planning and control, drill-and-blast design, crews of up to 20. Teaching at IEBS School (2019-2021, Big Data/ML/AI); maths and science tutoring in London (2011-2015).</div>
+          <div class="mini"><strong>Independent · taoaieng.io</strong><span>Mar 2022 - Present</span>Studio (2026-Present): independent ML/AI consulting, opo, Bell on Google Play, and the Sovereign Triad. Freelance side projects (2022-2025): HOLA print-run forecasting (CatBoost quantile, Beta stockout risk, SHAP, Docker), FAISS semantic search, and PyMC portfolio optimization for a WealthTech firm.</div>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <section id="projects">
+    <h2>Selected Work &amp; Writing</h2>
+    <div class="grid">
+      <a class="card" href="https://taoaieng.io/pub/infog/triad/" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">The Sovereign Triad: ini, phi, sah</span>
+          <span class="card-meta">taoaieng.io/pub/infog/triad</span>
+        </div>
+        <p>Three decoupled open-source Python repositories pointing outward at production ML and agentic engineering under a distill-dont-link architecture: structure (ini), runtime (phi), and judgement (sah).</p>
+        <div class="tags"><span class="tag">Sovereign AI</span><span class="tag">Architecture</span><span class="tag">Open source</span><span class="tag">Agents</span></div>
+      </a>
+
+      <a class="card" href="https://github.com/adrianmatias/phi" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">phi: Open-source agent harness and benchmark</span>
+          <span class="card-meta">github.com/adrianmatias/phi</span>
+        </div>
+        <p>Near-native Python agent harness (2,803-LOC execution kernel, pydantic + rich, zero frameworks): one recursive invoke primitive over an isolated REPL, live AST graph, symbolic error-tail guard, and nine HTTP/CLI backends. Tied #1 of 5 at 5/8 on public Terminal-Bench (n=8, 0 exceptions) at 16% lower cost, #3 of 8 (119/160, tied #1 at 8/8 hard gates) on frozen blind repo audits (R8-J, n=8), with preprint v0.2 and 587 public runs.</p>
+        <div class="tags"><span class="tag">Agent harness</span><span class="tag">LLM-as-a-judge</span><span class="tag">Terminal-Bench</span><span class="tag">Python</span></div>
+      </a>
+
+      <a class="card" href="https://opo.taoaieng.io/" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">opo: Exam preparation product</span>
+          <span class="card-meta">opo.taoaieng.io</span>
+        </div>
+        <p>Live product for three Spanish civil-service exams, built and run alone. Official legislation and past exams are compiled into a cited corpus (no RAG); a diagnostic drives a personalised study plan; Stripe checkout triggers delivery from a self-hosted service with no operator. Each exam is a configuration on one factory; item-bank generation runs as human-gated LangGraph loops; internal tools moved from an MCP server to plain CLI; 14 deterministic CI gates, an end-to-end merge test, and a domain ontology rendered from the code.</p>
+        <div class="tags"><span class="tag">Product</span><span class="tag">Knowledge compilation</span><span class="tag">LangGraph</span><span class="tag">CI gates</span></div>
+      </a>
+
+      <a class="card" href="https://play.google.com/store/apps/details?id=com.dsp.bell" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">Bell: Android interval timer</span>
+          <span class="card-meta">Google Play</span>
+        </div>
+        <p>Live product on Google Play: interval timer with no internet permission, free tier and Pro unlock. Started as a self-client for the DSP project.</p>
+        <div class="tags"><span class="tag">Product</span><span class="tag">Android</span><span class="tag">Live on Play</span></div>
+      </a>
+
+      <a class="card" href="https://github.com/adrianmatias/ini" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">ini: Agentic engineering standard</span>
+          <span class="card-meta">github.com/adrianmatias/ini</span>
+        </div>
+        <p>Plain-file standard and Python CI harness distilled from opo: domain schemas, OOP modular boundaries, an AST-rendered domain ontology, cross-family review, and 13 witness-proven deterministic gates (<code>--prove</code>).</p>
+        <div class="tags"><span class="tag">DDD / Ontology</span><span class="tag">Typed contracts</span><span class="tag">CI gates</span><span class="tag">Python</span></div>
+      </a>
+
+      <a class="card" href="/pub/">
+        <div class="card-top">
+          <span class="card-title">pub: Essays &amp; technical maps</span>
+          <span class="card-meta">taoaieng.io/pub</span>
+        </div>
+        <p>Self-contained technical writing and sourced maps: <em>The Sovereign Triad</em>, <em>phi: One Recursive Primitive Over a Framework</em>, <em>From Ambiguity to a Trusted AI System</em> (ML and agentic deployment playbook), <em>Closing Doors</em> (out-of-fold agent evaluation), <em>The Next Last Bottleneck</em>, <em>ini</em>, and <em>Closed AI vs. Sovereign AI</em>.</p>
+        <div class="tags"><span class="tag">ML systems</span><span class="tag">Evaluation</span><span class="tag">Sovereign AI</span><span class="tag">Architecture</span></div>
+      </a>
+
+      <a class="card" href="https://github.com/adrianmatias/ml-sandbox/tree/master/ragblog" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">RAG Blog System</span>
+          <span class="card-meta">ml-sandbox/ragblog</span>
+        </div>
+        <p>Local-first RAG over a 15-year archive (52 posts, 904 chunks) on a single 16 GB GPU (Ollama, Qwen3, ChromaDB), evaluated with Ragas against a cloud frontier model.</p>
+        <div class="tags"><span class="tag">RAG</span><span class="tag">Evaluation</span><span class="tag">Local AI</span><span class="tag">Python</span></div>
+      </a>
+
+      <a class="card" href="https://github.com/adrianmatias/sah" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">sah: Engineering-judgement graph</span>
+          <span class="card-meta">github.com/adrianmatias/sah</span>
+        </div>
+        <p>Zero-dependency Markdown and pure-stdlib BM25 claim graph (formerly wit): 129 nodes, 378 typed edges, 65 tensions, 12 question themes, 15 graph gates and 13 code gates queried by agents before open-world decisions.</p>
+        <div class="tags"><span class="tag">Knowledge graph</span><span class="tag">BM25</span><span class="tag">Agents</span><span class="tag">Markdown</span></div>
+      </a>
+
+      <a class="card" href="https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">Credit Card Fraud Classifier</span>
+          <span class="card-meta">ml-sandbox/tx_class</span>
+        </div>
+        <p>Real-time fraud detection API combining CatBoost classification with Isolation Forest anomaly scoring. FastAPI, Docker, RayServe.</p>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Docker</span><span class="tag">Anomaly</span><span class="tag">RayServe</span></div>
+      </a>
+
+      <a class="card" href="https://github.com/adrianmatias/the-real-mle-challenge" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">The Real MLE Challenge</span>
+          <span class="card-meta">github.com/adrianmatias/the-real-mle-challenge</span>
+        </div>
+        <p>Dev-to-production ML refactor: typed schemas, inference pipelines, price-prediction API, Docker, and automated checks.</p>
+        <div class="tags"><span class="tag">MLOps</span><span class="tag">FastAPI</span><span class="tag">Docker</span><span class="tag">Python</span></div>
+      </a>
+
+      <a class="card" href="https://youtube.com/@notTheTaoWithAdrianMatias" rel="noopener" target="_blank">
+        <div class="card-top">
+          <span class="card-title">not the tao: Podcast</span>
+          <span class="card-meta">YouTube</span>
+        </div>
+        <p>Solo series on simplicity, ML systems, local AI, and ontology.</p>
+        <div class="tags"><span class="tag">Podcast</span><span class="tag">ML</span><span class="tag">Ontology</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-grid">
+      <div class="skill-block">
+        <h4>ML &amp; Deep Learning</h4>
+        <p>PyTorch (transformers, embeddings, autoencoders, transfer learning), LightGBM, CatBoost, TensorFlow Ranking, Bayesian evaluation and bandits, ranking and recommender systems, forecasting, fraud and anomaly detection, active learning, NLP (sentence-transformers, BERT, FAISS)</p>
+      </div>
+      <div class="skill-block">
+        <h4>LLMs &amp; Agentic Systems</h4>
+        <p>Agent harnesses (Python REPL, AST execution graph, composable hooks), structured extraction (Pydantic), quote provenance verification, LLM-as-a-judge benchmarks, rubric-based LLM evaluation, BM25 knowledge graphs, LangGraph, MCP/CLI harnesses, golden sets, hidden-fold benchmarks, local inference (Ollama, llama.cpp, Qwen)</p>
+      </div>
+      <div class="skill-block">
+        <h4>Data &amp; Production Systems</h4>
+        <p>Python, TypeScript (frontend integration), SQL, Scala, PySpark, Databricks, Polars, Dask, ONNX train/serve parity, FastAPI, Ray Serve, PostgreSQL, Elasticsearch, Docker, MLflow, GitHub Actions, AWS (S3, EMR, Athena, SQS, DynamoDB), Azure/AKS</p>
+      </div>
+      <div class="skill-block">
+        <h4>Architecture, Engineering &amp; Delivery</h4>
+        <p>Problem framing, Domain-Driven Design, typed wire contracts, AST-checked ontologies, deterministic CI correctness gates, mutation testing, reproducible pipelines, code review, technical onboarding and knowledge transfer</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education &amp; courses</h2>
+    <div class="two">
+      <div class="mini"><strong>MSc Geological Engineering</strong><span>University of Oviedo · 2010-2012</span></div>
+      <div class="mini"><strong>Degree in Mining &amp; Energy Engineering</strong><span>University of León · 2012</span></div>
+      <div class="mini"><strong>BSc Mining Engineering</strong><span>University of León · 2003-2007</span></div>
+      <div class="mini"><strong>Selected courses</strong><span>Coursera / MITx</span>Claude Code: Agentic Coding (2026) · MLOps Specialization · Deep Learning Specialization · Structuring ML Projects · PyTorch Siamese Networks · Spark for Scalable ML · FP in Scala · MITx Analytics Edge &amp; Python CS</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="lead">
+      Open to independent ML/AI consulting engagements and selected senior roles. Remote from León, Spain.
+      For fixed-scope consulting offers, fees and booking, visit <a href="../">taoaieng.io</a>.
+    </p>
+    <div class="btn-row">
+      <a class="btn" href="mailto:mat@taoaieng.io">Email</a>
+      <a class="btn ghost" href="https://linkedin.com/in/adrianmatiasdiez" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/adrianmatias" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="../adrian_matias_cv.pdf" download="adrian_matias_cv.pdf">Download PDF CV</a>
+    </div>
+  </section>
+
+  <footer>
+    <p><a href="../">taoaieng.io</a>/cv/ · HTML CV and static PDF download (<code>adrian_matias_cv.pdf</code>)</p>
+    <p><a href="mailto:mat@taoaieng.io">mat@taoaieng.io</a> · León, Spain</p>
+  </footer>
 </div>
-<h1>ADRIAN MATIAS</h1>
-<p class="subtitle">mat@taoaieng.io | +34 654 435 598 | <a href="https://taoaieng.io/">taoaieng.io</a> | <a href="https://taoaieng.io/principles/">principles</a> | <a href="https://taoaieng.io/pub/">pub</a> | <a href="https://github.com/adrianmatias">github</a> | <a href="https://linkedin.com/in/adrianmatiasdiez">linkedin</a></p>
-<p class="subtitle2"><em>León, Spain · Remote</em></p>
-<hr>
-<h2>PROFILE</h2>
-<p class="profile">Machine Learning and AI Engineer with 11 years of experience deciding what correct means before building: turning ambiguous business problems into lean software that teams can measure, verify, and run in production. Builds the open-source <a href="https://taoaieng.io/pub/infog/triad/">Sovereign Triad (ini, phi, sah)</a> for AI engineering: structured LLM extraction, Pydantic contracts, deterministic CI gates, custom agent harnesses, and reproducible evaluation. A decade of production ML includes install modeling as DS Technical Lead at Appodeal (about 30% better eCPI in a 2025 Q2 training-window ablation), a client fraud rescue and real-time card-fraud pipeline at Quant AI Lab, and ad ranking at Chartboost. Works directly with clients and executives across consulting, CTO reporting, and freelance delivery; operates a solo AI product (opo) and communicates technical work through teaching, essays, and a solo podcast.</p>
-<hr>
-<h2>EXPERIENCE</h2>
-<h3>Senior AI Engineer</h3>
-<p><strong>Big Four firm (via Cavendish)</strong> · <a href="https://www.linkedin.com/company/cavendish-professionals/">cavendish-professionals</a> | León, Spain · Remote | May 2026 - Sep 2026</p>
-<p>One of three senior AI engineers on VET, an internal enterprise software vendor-evaluation platform combining unstructured document ingestion and domain-expert scoring workshops.</p>
-<p class="role-sub">KEY CONTRIBUTIONS</p>
-<ul>
-<li>Contributed to declarative Pydantic output contracts and post-call quote provenance verification over full vendor document context, declining a RAG layer where full text fit inside the prompt budget.</li>
-<li>Built the Mode 1 workshop-scoring lane: domain-expert workbook parser, vendor matching, band placement, deterministic human-score rollup replacing model scores, and evaluator-divergence summaries; excluded No-Supporting-Data entries from deterministic weighted averages.</li>
-<li>Anchored business requirements as verifiable repository contracts and added PR-enforced CI gates (contract alias checks, complexity and coverage checks, mutation pilot) to prevent specification drift across AI-assisted development.</li>
-<li>Shipped in small reviewable PRs with per-tier AI coding cost tracking, reviewing roughly half of teammates' pull requests.</li>
-<li>Worked on the backend against VET's TypeScript-based frontend, where the typed Pydantic contracts and per-component surface checks aligned with the frontend types.</li>
-</ul>
-<h3>Data Scientist → DS Technical Lead</h3>
-<p><strong>Appodeal</strong> · <a href="https://appodeal.com">appodeal.com</a> | León, Spain · Remote | Dec 2024 - Jan 2026</p>
-<p>Install-prediction systems for mobile user acquisition: owned the click-install model line from April 2025 and promoted to DS Technical Lead in December 2025.</p>
-<p class="role-sub">KEY CONTRIBUTIONS</p>
-<ul>
-<li>Unified fragmented per-advertiser and per-platform install models into one custom PyTorch attention/transformer architecture over 90-day event history across Android CPI and iOS, delivering about 30% better eCPI in 2025 Q2 (verified via training-window ablation); also cut the Databricks Spark feature pipeline from about 10 hours to two and a half hours.</li>
-<li>Designed the model around composable projections (feature groups, user embeddings, and frozen affinity-tower tokens entering the transformer) so new data sources integrate as new tokens.</li>
-<li>Built a Bayesian Gamma/Beta evaluation framework and staged Challenger/Champion promotion protocol to compare candidates on expected business outcomes and risk spread under sparse rewards.</li>
-<li>Built advertiser cold-start onboarding via cold-advertiser masking ablations and a frozen affinity-tower transfer pilot that lowered eCPI by about a fifth and roughly doubled installs with tighter calibration (controlled single-advertiser pilot).</li>
-<li>Diagnosed offline/online train-serve parity skew between Databricks Python training and the Rust ONNX serving path via impression-replay validation and automated parity tests.</li>
-<li>Onboarded junior and senior new hires through recorded technical sessions (AdTech ecosystem, install model and transformer migration, data/feature/deployment pipelines, relationship with win-rate and revenue models, and live test-campaign experimentation) and authored reusable Confluence/wiki onboarding checklist plans.</li>
-</ul>
-<div class="pgbr"></div>
-<h3>Senior Data Scientist</h3>
-<p><strong>Quant AI Lab</strong> · <a href="https://quant.global">quant.global</a> | León, Spain · Remote | Jul 2024 - Dec 2024</p>
-<p>Applied ML delivery, technical scoping, stakeholder alignment, and model productivization for client projects.</p>
-<p class="role-sub">KEY CONTRIBUTIONS</p>
-<ul>
-<li>Co-led with a teammate the rescue of an underperforming client utility-fraud detection and ranking system: fixed data-ingestion, feature-engineering, and AWS EMR/Spark/Athena/S3 pipeline defects, trained a CatBoost ranker (89% out-of-time test AUC-ROC over a 4-month holdout, with confirmed field-inspection hit rate improving from 63% to 84% across roughly 350 inspections vs the prior ensemble), and built supervised residual error inspection isolating a live train/serve feature skew.</li>
-<li>Built a real-time credit card fraud classifier combining a PyTorch deep autoencoder (HashingVectorizer count features and reconstruction error as anomaly signal) with LightGBM on Dask and FastAPI/Docker/Ray Serve for a client project (separate public sample pipeline with CatBoost and Isolation Forest at <a href="https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class">ml-sandbox/tx_class</a>).</li>
-</ul>
-<h3>Senior Data Scientist</h3>
-<p><strong>Chartboost</strong> · <a href="https://chartboost.com">chartboost.com</a> | León, Spain · Remote | Jun 2023 - Jun 2024</p>
-<p>Ad ranking, evaluation, and recommender systems on the DSP Ad & Creative Ranking team.</p>
-<p class="role-sub">KEY CONTRIBUTIONS</p>
-<ul>
-<li>Prototyped a two-tower creative ranking model in TensorFlow Ranking and TensorFlow Recommenders and helped shape ad-ranking, Bayesian bandit evaluation, and recommender-system designs.</li>
-<li>Proposed and implemented an offline bandit simulator using past and future installs under simulated impression exploration and exploitation, and proposed policy-siloed histories to avoid mixing arm exploration across online experiments.</li>
-<li>Onboarded junior and senior new hires onto the DSP ranking stack and experimentation workflows.</li>
-</ul>
-<h3>Machine Learning Engineer</h3>
-<p><strong>RavenPack</strong> | León, Spain · Remote | Mar 2022 - Jan 2023</p>
-<p>Text analytics, NLU, and semantic search over large-scale financial news; MLOps and reproducibility.</p>
-<p class="role-sub">KEY CONTRIBUTIONS</p>
-<ul>
-<li>Owned and validated the few-shot personalized search system handed over by the outgoing ML lead (accountable for evaluation feedback loops and production readiness), proposing a decoupled simplification using pretrained sentence-transformers and cosine similarity over accepted and rejected feedback.</li>
-<li>Co-owned document similarity: designed self-supervised disturbance datasets, sentence-transformers embedding pipelines, and a golden-set retrieval/ranking evaluation harness (mAP@k, NDCG, Spearman) on DVC and ZenML.</li>
-<li>Built an active-learning PoC for learning-to-rank (LightGBM LambdaRank, uncertainty sampling, GroupKFold query-id leakage guards) measuring NDCG@10 gain per acquired label against random baselines.</li>
-</ul>
-<h4>Earlier Roles & Freelance</h4>
-<table>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><strong>Numbrs</strong> · <em>Machine Learning Engineer</em> <em>Aug 2020 - Oct 2021</em><br>Reporting to the CTO, took ownership of the ML products built by a team of three data scientists: transaction categorization with deep learning and active learning, shadow validation, and multi-country rollout.</td>
-<td><strong>Stratio BD</strong> · <em>Data Scientist</em> <em>Aug 2019 - Aug 2020</em><br>Consulting projects for banking and energy clients: propensity and churn pipelines on Spark; joint work on BERT and graph enterprise email segmentation; Elasticsearch/Flask service.</td>
-</tr>
-<tr>
-<td><strong>DOCOMO Digital</strong> · <em>Data Scientist</em> <em>Apr 2017 - Aug 2019</em><br>Unsupervised fraud detection (behaviour clustering, outlier scoring) and contribution to default-payment scoring on Scala/Spark.</td>
-<td><strong>Digilant</strong> · <em>Machine Learning Engineer</em> <em>Jun 2015 - Apr 2017</em><br>Lead author on Shapley-value multi-touch attribution; Consumer Persona modelling on Scala/Spark, Redshift, and AWS.</td>
-</tr>
-<tr>
-<td><strong>Engineering & Teaching</strong> <em>2007 - 2021</em><br>Tunnel Site Engineer, Obras Subterráneas (2007-2009): NATM rail tunnels (EUR 40-80M), site planning, drill-and-blast, crews up to 20. Teaching at IEBS School (2019-2021, Big Data/ML/AI); maths & science tutoring, London (2011-2015).</td>
-<td><strong>Independent · taoaieng.io</strong> <em>Mar 2022 - Present</em><br>Studio (2026-Present): independent ML/AI consulting, opo, Bell on Play, Sovereign Triad. Side projects (2022-2025): HOLA print-run forecasting (CatBoost quantile, Beta risk, Docker), FAISS search, PyMC portfolio research for a WealthTech firm.</td>
-</tr>
-</table>
-<div class="pgbr"></div>
-<h2>SKILLS</h2>
-<table>
-<tr>
-<td><strong>ML & Deep Learning</strong></td>
-<td><strong>LLMs & Agentic Systems</strong></td>
-</tr>
-<tr>
-<td>PyTorch (transformers, embeddings, autoencoders, transfer learning), LightGBM, CatBoost, TensorFlow Ranking, Bayesian evaluation and bandits, ranking and recommender systems, forecasting, fraud and anomaly detection, active learning, NLP (sentence-transformers, BERT, FAISS)</td>
-<td>Agent harnesses (Python REPL, AST execution graph, composable hooks), structured extraction (Pydantic), quote provenance verification, LLM-as-a-judge benchmarks, rubric-based LLM evaluation, BM25 knowledge graphs, LangGraph, MCP/CLI harnesses, golden sets, hidden-fold benchmarks, local inference (Ollama, llama.cpp, Qwen)</td>
-</tr>
-<tr>
-<td><strong>Data & Production Systems</strong></td>
-<td><strong>Architecture, Engineering & Delivery</strong></td>
-</tr>
-<tr>
-<td>Python, TypeScript (frontend integration), SQL, Scala, PySpark, Databricks, Polars, Dask, ONNX train/serve parity, FastAPI, Ray Serve, PostgreSQL, Elasticsearch, Docker, MLflow, GitHub Actions, AWS (S3, EMR, Athena, SQS, DynamoDB), Azure/AKS</td>
-<td>Problem framing, Domain-Driven Design, typed wire contracts, AST-checked ontologies, deterministic CI correctness gates, mutation testing, reproducible pipelines, code review, technical onboarding and knowledge transfer</td>
-</tr>
-</table>
-<hr>
-<h2>SELECTED PROJECTS & PUBLIC WRITING</h2>
-<ul>
-<li><strong>The Sovereign Triad (ini, phi, sah)</strong> (<a href="https://taoaieng.io/pub/infog/triad/">map</a>): Three decoupled open-source Python repos pointing outward at production ML and agentic engineering under distill-dont-link across structure (<a href="https://github.com/adrianmatias/ini">ini</a>), runtime (<a href="https://github.com/adrianmatias/phi">phi</a>), and judgement (<a href="https://github.com/adrianmatias/sah">sah</a>).</li>
-<li><strong>phi, open-source agent harness, benchmark, and preprint</strong> (<a href="https://github.com/adrianmatias/phi">repo</a>, <a href="https://github.com/adrianmatias/phi/tree/main/paper">preprint v0.2</a>, <a href="https://taoaieng.io/pub/essays/phi/">essay</a>): 2,803-LOC Python execution kernel (pydantic + rich, zero frameworks): one recursive invoke primitive over an isolated REPL, live AST graph, symbolic error-tail guard (c17), and nine HTTP/CLI backends. Tied #1 of 5 at 5/8 on public Terminal-Bench (n=8, 0 exceptions) alongside Microsoft freehand at 16% lower cost, ahead of pi (4/8), terminus-2 (3/8), and opencode (2/8); #3 of 8 (119/160, tied #1 at 8/8 hard gates) on frozen blind repo audits (R8-J, n=8) with c17 cutting turns 45% vs baseline; preprint v0.2 (10-page PDF, LaTeX, CITATION.cff; staged for Zenodo/arXiv), refuted rollbacks (c16), and 587 runs are public.</li>
-<li><strong>sah, engineering-judgement graph (formerly wit)</strong> (<a href="https://github.com/adrianmatias/sah">github.com/adrianmatias/sah</a>): Zero-dependency Markdown and pure-stdlib BM25 claim graph (129 nodes, 378 typed edges, 65 tensions, 12 question themes, 15 graph gates, 13 code gates) queried before open-world decisions; supersedes The Mirror prototype.</li>
-<li><strong>ini, agentic engineering standard</strong> (<a href="https://github.com/adrianmatias/ini">github.com/adrianmatias/ini</a>, <a href="https://taoaieng.io/pub/infog/ini/">map</a>): Plain-file standard and Python CI harness distilled from opo: typed contracts, OOP boundaries, AST-rendered domain ontology, cross-family review, and 13 witness-proven deterministic gates.</li>
-<li><strong>Live solo products (opo & Bell):</strong> <a href="https://opo.taoaieng.io/">opo</a> (compiled Spanish exam-prep packs, diagnostic planner, Stripe-to-delivery automation, 14 CI gates) and <a href="https://play.google.com/store/apps/details?id=com.dsp.bell">Bell</a> (Android interval timer on Google Play, no internet permission, free tier + Pro unlock).</li>
-<li><strong>pub, essays & technical maps</strong> (<a href="https://taoaieng.io/pub/">taoaieng.io/pub</a>): Self-contained technical writing and sourced maps, including <em>The Sovereign Triad</em>, <em>phi: One Recursive Primitive Over a Framework</em>, <em>From Ambiguity to a Trusted AI System</em>, <em>Closing Doors</em>, <em>The Next Last Bottleneck</em>, and <em>Closed AI vs. Sovereign AI</em>.</li>
-<li><strong>RAG Blog, tx_class & the-real-mle-challenge</strong> (<a href="https://github.com/adrianmatias/ml-sandbox/tree/master/ragblog">ragblog</a>, <a href="https://github.com/adrianmatias/ml-sandbox/tree/master/tx_class">tx_class</a>, <a href="https://github.com/adrianmatias/the-real-mle-challenge">mle-challenge</a>): Local RAG (52 posts, 904 chunks, 16 GB GPU, Ollama/Qwen3/Ragas); real-time card-fraud API (CatBoost + Isolation Forest, FastAPI, Docker, Ray Serve); production ML refactor.</li>
-<li><strong>not the tao</strong> (<a href="https://youtube.com/@notTheTaoWithAdrianMatias">youtube.com/@notTheTaoWithAdrianMatias</a>): Solo series on simplicity, ML systems, local AI, and ontology.</li>
-</ul>
-<hr>
-<h2>EDUCATION & SELECTED COURSES</h2>
-<table>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><strong>MSc Geological Engineering</strong> · University of Oviedo (2010-2012) <em>(thesis: finite-element analysis of tunnel supports, Vega del Ciego rail tunnel)</em><br><strong>Degree in Mining & Energy Engineering</strong> · University of León (2012) <em>(final project: drill-and-blast design for the same tunnel)</em><br><strong>BSc Mining Engineering</strong> · University of León (2003-2007)</td>
-<td>Claude Code: Agentic Coding (2026) · MLOps Specialization (2021) · Deep Learning Specialization (2016) · Structuring ML Projects (2018) · PyTorch Siamese Networks (2022) · Apache Spark for Scalable ML (2015) · Functional Programming in Scala (2017) · MITx Analytics Edge &amp; Python CS (2014)</td>
-</tr>
-</table>
-<hr>
-<p class="subtitle2"><em>References available on request</em></p>
+
+<script>
+(function () {
+  const nav = document.getElementById('nav');
+  const toggle = document.getElementById('navToggle');
+  const links = document.getElementById('navLinks');
+  const blocks = () => document.querySelectorAll('details.block');
+
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 8);
+  }, { passive: true });
+
+  toggle.addEventListener('click', () => links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+  const exp = document.getElementById('expandAll');
+  const col = document.getElementById('collapseAll');
+  function setOpen(v) {
+    blocks().forEach(d => { d.open = v; });
+    exp.classList.toggle('on', v);
+    col.classList.toggle('on', !v);
+  }
+  exp.addEventListener('click', () => setOpen(true));
+  col.addEventListener('click', () => setOpen(false));
+
+  // active section highlight
+  const secs = [...document.querySelectorAll('section[id]')];
+  const navAs = [...links.querySelectorAll('a[href^="#"]')];
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const id = e.target.id;
+      navAs.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+    });
+  }, { rootMargin: '-40% 0px -50% 0px', threshold: 0 });
+  secs.forEach(s => io.observe(s));
+})();
+</script>
 </body>
 </html>

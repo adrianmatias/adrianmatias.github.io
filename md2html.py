@@ -215,34 +215,6 @@ def convert(md_text: str) -> str:
 
     return body
 
-def web_html(md):
-    """Standalone web CV with canonical URL, back-to-umbrella nav and root-relative PDF links."""
-    body = convert(md)
-    # In the header paragraph, rewrite adrian_matias_cv.pdf if present; add PDF download link in nav bar
-    return f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<link rel="icon" href="/favicon.ico">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CV · Adrian Matias</title>
-<meta name="description" content="Full curriculum vitae of Adrian Matias, independent ML and AI systems engineer.">
-<link rel="canonical" href="https://taoaieng.io/cv/">
-<style>{CSS}
-html, body {{ background: #ffffff; color: #1a1a1a; }}
-.topbar {{ max-width: 19.6cm; margin: 0 auto; padding: 16px 8px 8px; font: 13px system-ui, sans-serif; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }}
-.topbar a {{ color: #2c3e50; text-decoration: none; border-bottom: 1px solid #b8c2cc; }}
-</style>
-</head>
-<body>
-<div class="topbar">
-  <span><a href="../">&larr; taoaieng.io (Home &amp; Consulting)</a></span>
-  <span><a href="../adrian_matias_cv.pdf" download>Download PDF CV</a> &nbsp;·&nbsp; <a href="/principles/">Principles</a> &nbsp;·&nbsp; <a href="/pub/">Writing (/pub)</a></span>
-</div>
-{body}
-</body>
-</html>"""
-
 def main():
     if len(sys.argv) < 2:
         print("Usage: python3 md2html.py input.md [output.html]", file=sys.stderr)
